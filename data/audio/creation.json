@@ -1,0 +1,540 @@
+{
+  "Ascent": {
+    "seconds": 19,
+    "caption": {
+      "description": "Clean rock climbing foley recorded up close. A puff of chalk then hands rub against a very rough resin hold, a short quiet gap, rubber climbing shoes scrape and plant to push against coarse textured wall, short pause, braided climbing rope pulled quickly across a metal carabiner, two sharp high carabiner clicks. Sparse, dry and natural. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952073
+  },
+  "Brook": {
+    "seconds": 24,
+    "caption": {
+      "description": "Gentle wash of a shallow ornamental stream in a quiet campus garden. Trickling and lightly lapping clear water on uneven small stones, tiny individual droplets and low gurgles, calm slow-flowing, a shallow channel a hand-span deep. Microphones 25 cm over the water, moving gradually from the bright detailed close sound out to a softly moving current two meters away. No fountain spray, no big waterfall, no voices. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952064
+  },
+  "Campus": {
+    "seconds": 41,
+    "caption": {
+      "description": "An authentic stereo recording at a busy outdoor Chinese university footpath in autumn, between classes. The listener is beside a stone walkway, a group of adult students crossing at mid distance, layered footsteps including sneaker scuffs, lightly rustling jackets, soft unrecognizable distant crowd murmur, foliage and occasional distant bicycle tires. Friendly busy atmosphere with a slow ebb and flow, mostly footsteps, no intelligible words, no individual voices, no PA, no bells. Some people pass closer to the recorder then recede, clean sheltered mics. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952062
+  },
+  "Canopy": {
+    "seconds": 29.3,
+    "caption": {
+      "description": "An instrumental interlude for a poetic film about a geology student's morning walk. First low sun breaks through chestnut leaves after a shower. The towering red-brick halls appear upside down in puddles. Compose a beautiful, suspended, fluid, highly expressive chamber score with a sense of memory and shifting perspectives. A luminous, asymmetric, rising four-tone idea passes from a bowed glassy harmonic to warm oboe and strings, falling in reply. Start softly around an open F and C, move through B-flat major and G minor, hover on D at the end. Very free through the opening, gradually becoming a buoyant 90 BPM undercurrent, one elegant short crescendo on the way up a glass facade. Leave enough air at both ends to transition to other scenes. Wide natural stereo concert hall sound, tactile acoustic instruments, supple expressive dynamics, graceful timing. Purely original instrumental music for this film. No singing, voices, spoken words, sound effects, ambience, synth pads, trailer risers or beat track.",
+      "genres": [
+        "cinematic",
+        "contemporary classical",
+        "orchestral"
+      ],
+      "instruments": [
+        "felt piano",
+        "bowed strings",
+        "oboe",
+        "lithophone",
+        "cello"
+      ],
+      "keywords": [
+        "tactile",
+        "luminous",
+        "wistful",
+        "intimate",
+        "lyrical"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 5.4,
+        "label": "Light shaft",
+        "description": "Quietly grow out of stillness. A silver violoncello harmonic, one clear struck singing stone, violins bowing with very little vibrato, a moving glimmer."
+      },
+      {
+        "start": 5.4,
+        "end": 12,
+        "label": "Reflections",
+        "description": "The upper strings begin to unfold into a rich, tender chord. A single lyrical oboe holds a rising question over a theme in little piano ripples."
+      },
+      {
+        "start": 12,
+        "end": 20.6,
+        "label": "Walking",
+        "description": "Lower strings take up a gentle, lively 90 BPM walking rhythm and the oboe answers, with nimble plucked strings between phrases."
+      },
+      {
+        "start": 20.6,
+        "end": 26.2,
+        "label": "The ninth floor",
+        "description": "One bright and surprisingly wide sweep upwards of all bowed strings in harmony, a gentle crest, then suddenly release."
+      },
+      {
+        "start": 26.2,
+        "end": 29.3,
+        "label": "Focus",
+        "description": "An open resonant D is left suspended and dies gently away to silence."
+      }
+    ],
+    "seed": 1952101
+  },
+  "Chain": {
+    "seconds": 13,
+    "caption": {
+      "description": "Tight isolated mechanical foley recorded with a contact mic right on the rear fork of a city commuter bicycle. The wheel is spinning fast. Smooth and even pedal rotation for the whole take with the regular silvery fluttering tickety-tick of small chain links engaging the gear sprocket every revolution. No other sounds, an acoustically dead silent workshop, no voices, no birds, no bell, no wind, no water. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952081
+  },
+  "City": {
+    "seconds": 38,
+    "caption": {
+      "description": "Stereo wide exterior ambience atop a mid-rise university building looking onto a broad tree lined city road in Beijing. Far below, layers of vehicles flowing without horns, traffic whooshes are filtered by distance, gentle open rooftop air with soft rustling leaf sounds. Light, broad, continuous and airy. No mic buffeting, birds, sirens, honks, or focused nearby sounds. Clean start and end to crossfade. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952066
+  },
+  "Class": {
+    "seconds": 23,
+    "caption": {
+      "description": "Quiet interior room tone of an occupied university classroom, as heard at the middle desk. Slow gentle air duct hum with short soft interior reflections. Distant soft pencil scribbling, delicate shuffles of papers, the occasional muffled creak of a wooden stool or soft cloth. Simmering quiet and concentration with long calm gaps. No people talking, no clicks or beeps. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952068
+  },
+  "Court": {
+    "seconds": 17,
+    "caption": {
+      "description": "A high fidelity isolated sound-effects reel for an outdoor basketball court. Specific crisp individual effects with quiet gaps. The leather ball and woven net are recorded close and clear in the open air, short reflections from the ground. No background noise or crowd, no voices, no whistle. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952065,
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "description": "Three isolated rich hollow thumps as a basketball is dribbled one bounce at a time on a dry rubber court, quiet between."
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "description": "A single pivoting sneaker squeak on the dry ground, a shoe scuff, a soft slap as the hands catch and grip a basketball."
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "description": "Clean basket. Close crisp swish as a basketball passes through a woven nylon net with a tight whipping snap, no rim hit. Quiet, then one more net swish."
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "description": "Basketball falls to the ground from the basket, pronounced low hollow tonal impact, then bounces lower a few times, each decay slightly softer and closer together."
+      }
+    ]
+  },
+  "Flight": {
+    "seconds": 11,
+    "caption": {
+      "description": "Detailed close field recordings of birds taking off. First a few dry rapid, fluttering wing beats of a single magpie taking off and flying past us, a pause, then a loose group of magpies launching to the air together with papery wing flaps. Muted outdoor stone courtyard acoustic, very short echo. No bird calls, no large whoosh. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952070
+  },
+  "Footpath": {
+    "seconds": 17,
+    "caption": {
+      "description": "Professional isolated studio foley for close-up student footsteps. A pair of ordinary soft rubber sneakers walking on large stone sidewalk tiles. Single walker, subtle heel-to-toe impacts and a little gritty scuff at each toe. Dry mono-compatible stereo near the ground. Quiet gaps. First four seconds are individual steps with one second between. Then a continuous natural walking cadence, some lightly scuffed steps, slowing to a stop. No background, no room echo or fabric rustle. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952061
+  },
+  "Grove": {
+    "seconds": 31,
+    "caption": {
+      "description": "Wind rising very gently in a stand of ginkgo trees and tall bamboo, rustling through many small dry leaves with delicate stereo detail, then calming. Light late autumn afternoon outdoors. Sporadic individual flutters nearby in the foreground, dry leaves scuff on the stone and pass from left to right. Underlying constant soft air, tree crowns high above, sheltered microphone. No chirping birds, voices, vehicles, rain or microphone buffet. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952069
+  },
+  "Halls": {
+    "seconds": 50.6,
+    "caption": {
+      "description": "A tender, playful and cinematic chamber scherzo that feels like walking past sunlit student residences, meeting old friends. For an original instrumental score about memory, rocks and a university in Beijing. Singular asymmetric rising four-note question in piano answered by a falling phrase in bowed strings, nimble wind players, expressive passing notes, natural rubato around a light two-in-a-bar 92 bpm, subtle 3 against 2 turns. G and D common tones from open fifths to D dorian and G major, some radiantly bittersweet chords. Small orchestra in a resonant room, generous silences, vulnerable solo players over intertwining string lines. No climax, the film has its own later. Wide natural stereo concert hall sound, tactile acoustic instruments, supple expressive dynamics, graceful timing. Purely original instrumental music for this film. No singing, voices, spoken words, sound effects, ambience, synth pads, trailer risers or beat track.",
+      "genres": [
+        "cinematic",
+        "contemporary classical",
+        "orchestral"
+      ],
+      "instruments": [
+        "felt piano",
+        "bowed strings",
+        "cello",
+        "bamboo flute",
+        "pizzicato strings"
+      ],
+      "keywords": [
+        "tactile",
+        "luminous",
+        "wistful",
+        "intimate",
+        "lyrical"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 7,
+        "label": "A doorway",
+        "description": "Begin with a sweet sustained high D, soft woodwind opening like a question, a couple of piano notes in reply."
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "label": "Two friends",
+        "description": "Introduce a graceful and delightfully syncopated pizzicato string dance with one bamboo flute, a quietly bubbling optimism. Interweaving pairs."
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "label": "Red brick",
+        "description": "Lightly bowed strings open the playful idea into a wider beautiful, soaring, harmonised phrase. Warm and clear, a modest swell."
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "label": "Photograph",
+        "description": "Leave a lot of space for a picture. Suspend the beat briefly with a soft resonant piano chord and an audible breath."
+      },
+      {
+        "start": 31,
+        "end": 43,
+        "label": "Home ground",
+        "description": "An especially tender, lyrical falling melody in solo cello answered by a distant flute and soft strings, gently swinging, slowing."
+      },
+      {
+        "start": 43,
+        "end": 50.6,
+        "label": "The road home",
+        "description": "Come to rest with one high sustained D over G. Long rich overtones all the way to silence."
+      }
+    ],
+    "seed": 1952103
+  },
+  "Ledges": {
+    "seconds": 16,
+    "caption": {
+      "description": "Crisp intimate isolated foley of firm rubber rock climbing shoes and bare fingers on a chalky artificial climbing wall with textured hard resin climbing holds. Sparse, separate sounds. Two short taps, a soft finger slap as the hand closes hard around the textured resin, a light rubber scrape and firm weighty shoe landing, a brief very soft release of breath at the end. Very quiet background. No metal, no reverb and no audience. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952083
+  },
+  "Morning": {
+    "seconds": 32,
+    "caption": {
+      "description": "A continuous quiet stereo location sound recording on a leafy university avenue early in an autumn morning in northern China. Gentle moving air in tall broadleaf trees, a few natural near magpie and distant sparrow calls with long uneven gaps, very far soft city road hiss behind foliage, natural stereo depth. The listener stands still on the quiet footpath. Restrained, spacious, realistic, low wind. Seamless steady bed head and tail. Atmosphere only. No speech, no music, no footsteps, no horn, no dramatic sounds."
+    },
+    "seed": 1952001
+  },
+  "Night": {
+    "seconds": 34,
+    "caption": {
+      "description": "Quiet, still evening outdoors in a northern Chinese college garden in early autumn. A few intermittent, quite distant little crickets in the bushes. Realistic slow stereo variations, faint urban rumble on the edge of hearing, a gentle breeze. Subdued sound, peaceful silence around the crickets, no people or birds. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952074
+  },
+  "Nylon": {
+    "seconds": 12,
+    "caption": {
+      "description": "Extreme close stereo foley of the sound of a basketball net. The microphone is underneath the basketball hoop. A clean shot swishes through the cotton net. A short dense whoosh, the lower pitched whumping sigh of air being displaced and the raspy zipping flap of thick braided textile running over rubber lumpiness. Isolated soft longish shhhp swishes in four takes with near silence between each. Nothing else. No metallic rim, impact or floor bounce. No crowd and no squeals. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952084
+  },
+  "Paper": {
+    "seconds": 16,
+    "caption": {
+      "description": "Studio foley on a still desk. Very close, crisp soft slow movement of a pencil across rough field notebook paper. A short pause after five seconds, then several separate single pages of uncoated paper are turned one by one with quiet gaps. A dry maple leaf lightly skitters on the paper near the end. Only these quiet tactile sounds in an otherwise completely silent room. No clock or electronics. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952067
+  },
+  "Path": {
+    "seconds": 19,
+    "caption": {
+      "description": "High-end close-up cinematic foley of slightly scuffing rubber-soled canvas sneakers at a walking pace crossing rain-damp granite flagstones. A heel touches down, gentle gritty brush and a second delicate component as the sole strikes the paving. Unhurried steady human rhythm of about two footsteps each second throughout. The only sounds are the shoes, some soft movement of trouser fabric and fine grit shifting. Dry and present stereo isolated effects, not boomy, not crunchy, no hard clacking heels. No audience, no wind and no speech. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952085
+  },
+  "Score": {
+    "seconds": 179.5,
+    "caption": {
+      "description": "An original wordless orchestral film score, a geologist's first morning on campus recalled from many years later. Extraordinary intimacy opening into panoramic awe, then bittersweet belonging. A recognizable, asymmetric rising four-note idea in the felt piano and tuned singing stones, with a tender falling answer in solo cello. Let that original idea return several times, finally transformed into one spacious, soaring orchestral statement at sunset. Lyrical strings with natural bow texture, warm low woodwind, the breath of a bamboo flute, lightly plucked strings, a few broad French horns, restrained resonant low drums at the summit. Gentle changing harmony, open fifths, suspended ninths, shifting major and minor, around 90 BPM with rubato, double subdivisions for movement. Wide beautiful acoustic stereo recording with real horizontal detail, deep controlled bass, long breathing phrases and great dynamic contrast, soft tails. Music only. Instrumental throughout, no voice or choir, no sound effects, no environmental bed, no trailer risers, no EDM. Make the pauses audible, preserve the climactic crest for the final third, end with a full decay.",
+      "genres": [
+        "cinematic",
+        "contemporary classical",
+        "orchestral"
+      ],
+      "instruments": [
+        "felt piano",
+        "bowed strings",
+        "lithophone",
+        "bamboo flute",
+        "French horn"
+      ],
+      "keywords": [
+        "luminous",
+        "wistful",
+        "cinematic",
+        "intimate",
+        "expansive"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 8.58,
+        "label": "Facet",
+        "description": "Nearly silent, a clear long crystalline ping, cello harmonic. A spare four-note piano question emerging in space, a suspended breath."
+      },
+      {
+        "start": 8.58,
+        "end": 27.42,
+        "label": "First sunlight",
+        "description": "A warm rising chord opens onto a wide morning view. Express the opening question lyrically over a gentle 90 BPM piano undercurrent and velvet strings. A tiny breath before a bird takes off."
+      },
+      {
+        "start": 27.42,
+        "end": 45.25,
+        "label": "Across the courtyard",
+        "description": "Lift the music through flute and high divided strings, playfully catch two walking footsteps with soft plucks, sweep upward then thin away to isolated tones."
+      },
+      {
+        "start": 45.25,
+        "end": 53.42,
+        "label": "Thin section",
+        "description": "Very quiet, spacious harmonic overtones, muted piano and high glass resonance, long gaps between notes. Near silence just before the water."
+      },
+      {
+        "start": 53.42,
+        "end": 64.04,
+        "label": "Leaf",
+        "description": "A soft descending note, a very tender cello answer in a new key. A delicate new motion grows from a held tone."
+      },
+      {
+        "start": 64.04,
+        "end": 79.25,
+        "label": "In motion",
+        "description": "Light rhythmic pizzicato and syncopated low strings propel us forward, leave a tiny gap just before 67s, then an airy fast flowing string figure for the bike ride."
+      },
+      {
+        "start": 79.25,
+        "end": 94.67,
+        "label": "Reading room",
+        "description": "Pull back to hushed supple cello and clipped piano notes, echoing the first phrase with long air between. Crescendo through an arpeggio in harp and strings."
+      },
+      {
+        "start": 94.67,
+        "end": 117.58,
+        "label": "The map opens",
+        "description": "Broad luminous pulse, violins and low horn in counterpoint, beautiful unhurried view. Turn playfully towards warm chamber music, a syncopated dance over pizzicato."
+      },
+      {
+        "start": 117.58,
+        "end": 139.58,
+        "label": "Friends",
+        "description": "Let a small bright memory of the theme in flute and piano appear between gentle bows. Gradually deepen the bass. A pickup of rising repeated strings contracts to a momentary hush."
+      },
+      {
+        "start": 139.58,
+        "end": 145.58,
+        "label": "Finding a hold",
+        "description": "An urgent dry drum pulse, climbing low string pattern and widening harmonies, a last intake of breath, tension."
+      },
+      {
+        "start": 145.58,
+        "end": 157.25,
+        "label": "Over the ridge",
+        "description": "The biggest emotional release, breathtaking widescreen orchestral reprise. Sweeping full high strings in long melodic arcs soaring above brass chords, warm horns, rolling low drum and cymbal bloom. Crest at 153 and let the orchestra fall away."
+      },
+      {
+        "start": 157.25,
+        "end": 166,
+        "label": "Lamplight",
+        "description": "The falling answer, a soft cello and far piano notes take over. Quiet movement like a wheel coming to rest."
+      },
+      {
+        "start": 166,
+        "end": 171.75,
+        "label": "What remains",
+        "description": "Intimate breathing silence between single soft piano notes as if recalling the first page."
+      },
+      {
+        "start": 171.75,
+        "end": 179.5,
+        "label": "West hills",
+        "description": "One last warm and deeply moving string chord with the opening four-note idea returning very simply above it. Finish playing by 177, let the final resonant stone and piano decay to silence."
+      }
+    ],
+    "seed": 1952053
+  },
+  "Stage": {
+    "seconds": 14,
+    "caption": {
+      "description": "Quiet foley studio close mic. Soft mechanical sounds of metal instrument parts on a desk. First rotate a fine knurled, weighted collar around a round microscope stage, slight dry brushing of metal against felt and one tiny detent click, pause, rotate in reverse. At the end a glass slide gently placed on the microscope and a small spring clamp snapping into place. Distinct miniature sounds separated by quiet air. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952071
+  },
+  "Structure": {
+    "seconds": 18.7,
+    "caption": {
+      "description": "A short orchestral bridge for red brick geology workshops and experimental drilling towers caught in the sun. Pure instrumental film music. The camera floats beside the rooftops then dives back to a basketball. A tactile ensemble of pizzicato cellos, low bass clarinet, stone percussion and rippling harp in open harmony, answering a delicate motif in felt piano. An irregular, inquisitive three plus three plus two figure, a little offbeat, nimble and quietly exciting, around 91 bpm, breathing room between individual sounds, solo virtuoso acoustic instrumentalists. A soft suspended fourth over E turns towards open fifths in G. Wide natural stereo concert hall sound, tactile acoustic instruments, supple expressive dynamics, graceful timing. Purely original instrumental music for this film. No singing, voices, spoken words, sound effects, ambience, synth pads, trailer risers or beat track.",
+      "genres": [
+        "cinematic",
+        "contemporary classical",
+        "orchestral"
+      ],
+      "instruments": [
+        "bass clarinet",
+        "pizzicato strings",
+        "harp",
+        "singing stones",
+        "felt piano"
+      ],
+      "keywords": [
+        "tactile",
+        "luminous",
+        "wistful",
+        "intimate",
+        "lyrical"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "Threshold",
+        "description": "A few resonant ringing harmonics, the bass clarinet gently answers the harp. No drums."
+      },
+      {
+        "start": 4,
+        "end": 12,
+        "label": "Practice",
+        "description": "Short, bouncing string figures build momentum like footsteps, joined by the occasional glint of struck singing stones."
+      },
+      {
+        "start": 12,
+        "end": 16.5,
+        "label": "Flight",
+        "description": "A very short joyous swell in bowed strings leading to a single striking, low pluck. Cut to silence."
+      },
+      {
+        "start": 16.5,
+        "end": 18.7,
+        "label": "Air",
+        "description": "Just the last warm tail dissipating into silence."
+      }
+    ],
+    "seed": 1952102
+  },
+  "Track": {
+    "seconds": 15,
+    "caption": {
+      "description": "Pro sports foley recorded up close to the ground. Pairs of running spikes touching down and releasing quickly from an outdoor rubber running track at an accelerating sprint. The sharp transient, the scrape of the spikes and the weighty hollow low thump of the shoe heard in detail. A sequence of single footfalls with moments of quiet air in between. No whistles or audience, no soundtrack. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952086
+  },
+  "Tyres": {
+    "seconds": 24,
+    "caption": {
+      "description": "Very realistic stereo audio only. Standing beside a damp road, one small electric car approaches from far to our left and goes past from left to right, with the broad gentle hiss of car tires on damp asphalt. Empty space for a few seconds as it recedes. Then another more distant vehicle swishes past in the opposite direction. No horn and no rain falling. Isolated distant vehicles in a quiet open-air recording. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952082
+  },
+  "Water": {
+    "seconds": 15,
+    "caption": {
+      "description": "Single rain droplets falling from tree leaves into a still shallow pond, very close and clearly separated. Tiny resonant hollow plips. Then one larger drop with a low round plop, and after a pause the soft splash of a leaf touching the surface, barely moving water. Field recorder on shore. No continuous stream or wind. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952072
+  },
+  "Wheels": {
+    "seconds": 26,
+    "caption": {
+      "description": "Realistic close-up recording beside the drivetrain of a common city bicycle with smooth rubber tires traveling steadily on fine asphalt, chain under the pedaling force, very light mechanical detail, tires roll over a few short paving seams. In the last eight seconds the rider stops pedaling and coasts with a soft whir of freewheel ratchet, rolling to a stop. Intimate low moving perspective with the bike, shielded from the wind. Clean fields of nearby chain, spokes, tires and gear sounds. No bells, no other traffic. Only realistic stereo production sound. No music, no narration, no discernible speech. Preserve the transients and natural decays."
+    },
+    "seed": 1952063
+  },
+  "Wingwind": {
+    "seconds": 13.8,
+    "seed": 1952137,
+    "caption": {
+      "description": "Original realistic stereo film sound effect. A breath of air through golden ginkgo leaves after a shower, heard from the size of a dewdrop. The first two seconds are hushed, a tiny glistening rustle close to the left ear as a single leaf sways. At 2.5 seconds a distinct dry leaf shivers and springs back, gentle and textural. Then a rising breeze sends the foliage fluttering brightly across the stereo field. At 4 to 6 seconds we fly backwards through the branches with a powerful, rounded, very smooth low airy rush. By 7.4 seconds it opens into the wide tranquil expanse above an autumn city. Soft spacious high wind carried away, with a long natural tail. Rich natural bass, no rumble or microphone buffeting. No music, no electronic tones, no drone engine, no speech, no vocals, no water splashes."
+    }
+  },
+  "Lift": {
+    "seconds": 20.4,
+    "seed": 195333,
+    "caption": {
+      "description": "Isolated, natural, fluid stereo air movement past a gliding camera soaring from a footpath above rooftops and descending again, for a film sound designer. The movement feels broad and very deep, a soft ribbon of clean air with a little swirl at the edges and a subtle intermittent whistle. Spatial, alive, airy. Restrained perspective, no harsh microphone buffeting. Air alone, no people, no drones, no other mechanical sounds, no thunder, no music."
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 2.9,
+        "description": "Near quiet, then a quick leafy slip of air that passes on the left as the camera glides beyond a tree."
+      },
+      {
+        "start": 2.9,
+        "end": 10.8,
+        "description": "A sustained, slowly deepening breeze, airy upper harmonics and rounded low whoosh, growing richer in the open."
+      },
+      {
+        "start": 10.8,
+        "end": 16.8,
+        "description": "The air spreads from right to left and rushes by faster and fuller in one graceful swell as the camera descends."
+      },
+      {
+        "start": 16.8,
+        "end": 20.4,
+        "description": "The low rush swiftly tapers down, one soft right-side flutter of fabric-like air, quiet at the end."
+      }
+    ]
+  },
+  "Arc": {
+    "seconds": 19.3,
+    "caption": {
+      "description": "An entirely original instrumental orchestral film score cue for an unbroken flight through the stone gate of a university at sunset. A wistful anticipation blooming into great exhilaration, with a nearly weightless end. Acoustic scoring stage in very clear spacious stereo. One long singing line, a quick undercurrent from moving bows beneath a slow pulse, expressive players. G minor into radiant B flat major add nine, returning to a quiet open fifth on G and D. 84 bpm in four. Instrumental only. No voices, sound effects, trailer impacts or drums.",
+      "genres": [
+        "orchestral",
+        "film score"
+      ],
+      "instruments": [
+        "chamber strings",
+        "French horns",
+        "harp",
+        "piano",
+        "bass clarinet"
+      ],
+      "keywords": [
+        "soaring",
+        "wistful",
+        "luminous",
+        "kinetic",
+        "lyrical"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 3.6,
+        "description": "A low open G with faint bass clarinet and cellos, almost hidden. Fast even bowed ripples gather air. A delicate climbing piano gesture."
+      },
+      {
+        "start": 3.6,
+        "end": 10.7,
+        "description": "Violas and violins arc upwards in a continuous arching melody as the whole campus comes into view. Horns enter warmly behind them and harp catches the light in quick broken chords. Widen and build with momentum."
+      },
+      {
+        "start": 10.7,
+        "end": 14.9,
+        "description": "Glorious melodic crest over a wide rich B-flat harmony, full legato violins, cellos still surging below and two horns in harmony with the tune. A long breath of release."
+      },
+      {
+        "start": 14.9,
+        "end": 19.3,
+        "description": "Pull away rapidly until only a single resonant high piano D and a hovering open fifth over G remain. The room goes almost silent before the end."
+      }
+    ],
+    "seed": 19531724
+  }
+}

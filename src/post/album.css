@@ -1,0 +1,65 @@
+
+/* The trim box is 840 × 594 pt. Camera views keep their 16:9 frame. The plan is 2:1. */
+@font-face{font-family:Book;src:url(../data/fonts/NotoSansCJKsc-Medium.otf)}
+@font-face{font-family:Note;src:url(../data/fonts/Iansui-Regular.ttf)}
+@font-face{font-family:Brush;src:url(../data/fonts/MaShanZheng.ttf)}
+@font-face{font-family:Index;src:url(../data/fonts/DejaVuSerif.ttf)}
+@page{size:1120px 792px;margin:0}
+:root{color-scheme:light;--paper:#f3f0e7;--base:#112b2d;--note:#516765;--clay:#a63723}
+*{box-sizing:border-box}
+html,body,h1,h2,p,figure,figcaption{padding:0;margin:0}
+body{background:#243234;color:var(--base);font:16px/1.58 Book,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{position:relative;width:1120px;height:792px;margin:22px auto;background:var(--paper);break-after:page;break-inside:avoid;overflow:hidden}
+section:last-of-type{break-after:auto}
+section.dark{--paper:#102526;--base:#fbf5e8;--note:#c3d5d1;--clay:#eeb56a;color:var(--base)}
+section.night{--paper:#111f2b;--base:#f6f3ef;--note:#b2c1d1;--clay:#edbd82;color:var(--base)}
+a{color:inherit;text-decoration:none}
+a.image{display:block}
+a.screen:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+h1,h2,h3{font-weight:400}
+header,footer,.line,.label{display:flex;align-items:center;justify-content:space-between}
+header,footer{letter-spacing:.12em;color:var(--note);font-size:13px;position:absolute;left:46px;right:46px}
+header{top:29px} footer{bottom:23px}
+.tag{display:inline-flex;align-items:center;gap:14px}
+.tag:before{content:"";display:block;width:27px;height:3px;background:var(--clay)}
+em,i{font:normal 12px/1.4 Index,Book;letter-spacing:.055em;color:var(--clay)}
+i{font-size:15px}
+h2{font:400 45px/1.3 Note,Book;letter-spacing:.04em}
+figcaption{color:var(--note);font-size:15px;line-height:1.42;display:flex;gap:9px;flex-wrap:wrap;align-items:baseline;justify-content:space-between;padding-top:7px}
+figcaption span{letter-spacing:.025em}
+.photograph .base{height:162px;display:flex;gap:21px;align-items:center;padding:0 46px 15px}
+.photograph .base div{flex:0 0 39%}
+.photograph .base p{font-size:17px;line-height:1.8;text-wrap:balance}
+.photograph h2{font-size:41px}
+.photograph i{font-size:13px;position:absolute;bottom:21px;right:46px}
+.photograph .base em{letter-spacing:.12em;font-size:13px}
+.pairs{display:grid;position:absolute;top:87px;left:46px;right:46px;grid-template-columns:1fr 1fr;gap:18px 22px}
+.pairs figure{min-width:0}
+.panel header b{font:normal 31px/1.2 Note,Book;letter-spacing:.04em;color:var(--base)}
+.panel header .heading{display:flex;align-items:center;gap:20px}
+.panel footer{bottom:22px}
+.trio .layout{display:grid;position:absolute;top:84px;left:46px;right:46px;grid-template-columns:662px 340px;gap:26px}
+.trio .aside{display:flex;flex-direction:column;gap:24px}
+.aside figcaption em{font-size:11px;letter-spacing:.015em}
+.trio .prose{margin-top:32px;max-width:636px}
+.trio p{margin-top:15px;font-size:18px;line-height:1.73;text-wrap:pretty}
+.trio h2{font-size:40px}
+.trio .aside .hint{margin-top:4px;border-top:1px solid currentColor;padding-top:13px;line-height:1.8;font-size:15px;color:var(--note)}
+.front .folio{height:162px;display:flex;align-items:center;justify-content:space-between;padding:0 56px 5px 43px}
+.front h1{font:400 76px/1.2 Brush;letter-spacing:.03em;display:flex;gap:15px;align-items:center}
+.seal{font:400 19px/1.09 Brush;display:inline-block;color:#fff2d6;background:#b04029;letter-spacing:0;text-align:center;padding:5px 5px 4px;border-radius:4px;outline:1px solid #fcdfaf;outline-offset:-3px}
+.front .school{text-align:right;font:400 23px/1.55 Note,Book}
+.front small{display:block;color:var(--clay);font:400 14px/2.1 Book;letter-spacing:.18em}
+.front .school small:last-child{letter-spacing:.02em;font-size:16px;line-height:1.65}
+.front .identity{height:37px;display:flex;flex-direction:column;position:absolute;top:28px;left:46px}
+.imprint img{aspect-ratio:2/1;position:absolute;top:91px;left:46px;width:604px}
+.imprint h2{font-size:34px;margin-bottom:13px}
+.imprint .notes{position:absolute;top:82px;right:46px;width:383px}
+.imprint .notes p{line-height:1.82;font-size:16px;margin-bottom:12px}
+.imprint .plan{position:absolute;left:46px;top:411px;width:604px}
+.imprint .credits{position:absolute;top:522px;left:46px;right:46px;padding-top:18px;border-top:1px solid var(--note);font:normal 13px/1.58 Book;color:var(--note)}
+.credits p{margin:0 0 10px}
+.credits strong{font-weight:400;color:var(--base);margin-right:1em}
+@media print{section{margin:0}body{background:transparent}}

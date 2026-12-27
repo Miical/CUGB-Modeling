@@ -1,0 +1,33 @@
+{
+  "application": "4.5.9 LTS",
+  "original_bytes": 1482061291,
+  "source_rebuild_bytes": 1482039503,
+  "original_sha256": "0cb65ef70219761ce779a1f10a20540217d0bd8bdae83eb316ead31984d600ef",
+  "rebuild_sha256": "1547955c82ef06baa6e18791a6663762e6947fb0ab3664fdc41c00adc912b954",
+  "same_fields_excluding": [
+    "bytes",
+    "checked_against_disk"
+  ],
+  "identical_resource_hashes": true,
+  "same_shots_table": true,
+  "same_glyphs": true,
+  "same_embedded_texts": true,
+  "equal_selected_block_data": true,
+  "checked_blocks": 44837,
+  "block_table_sha256": "b7aecb4f932bba5ecbac2bd00fb55bf96677299e61cef15ca812cf3a21957f01",
+  "fingerprint_code_sha256": "2e4eac13a93ec1099c93bc497ef21432dd2ea968fd647e776528193e368b63d8",
+  "relocated_scene_sha256": "0cb65ef70219761ce779a1f10a20540217d0bd8bdae83eb316ead31984d600ef",
+  "relocated_frames": {
+    "0237.png": "8d38ec115f0fa96a89cd1d8dee39ae2320a6ea131af4b0703870b8b4f611073d",
+    "1737.png": "5df0a935aad047f52c558501aa7a6df28234ca23912a733f2da459853f4baa8b",
+    "3210.png": "357134ab962c42bbd36ebe564affe681abc715cff77ff1644aa9f65b92f6cf3f",
+    "4197.png": "9b0b782302adbdcdcabbc3cd9ad3ac0abff592a4f3eb59da93d09d1489f51746",
+    "4671.png": "1002918c1a8a762199c331cce04ef0b9007a197080235d4dacfb5913c6ba522b",
+    "5348.png": "4c15ea87bb735563bb4443e6fb61e4c7fb895f6c5f5200f0d6f1f73637150825",
+    "5831.png": "511113c49bc1fc0887dd211121000b45b864e4fcc44f700039684cdd43e7e322",
+    "A05-0375.png": "c244a940c395b77c38abbaa077cc84883713e46e70658a810c0191bf07ed9d74",
+    "B01-3210.png": "bd6daa9f89a4add765f216ce919db7189d954068c509fe7e2c3a448ed6fca7d3",
+    "R302-3210.png": "eda21674f16bd83b59ddc1d4d179e9d2fdfc9d7a78bea7b0c44e53ddbeabd73f"
+  },
+  "render_metadata": "still-metadata.tsv"
+}

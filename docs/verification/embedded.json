@@ -1,0 +1,25 @@
+{
+  "blender": "4.5.9 LTS",
+  "checked": "2026-12-27T19:12:19+08:00",
+  "name": "北地.blend",
+  "scenes": [
+    "01 · 去往山河的路 · 学院路校区",
+    "02 · 取景 · 校园静帧",
+    "03 · 总图 · 正北俯视"
+  ],
+  "takes": 67,
+  "frames": 5874,
+  "table_hash": "de980868eff838bf093ecf941869c13c63d5ee3a5cad73db2d482daa02122213",
+  "resources": {
+    "//data/credits.png": "c51b737c1a7f7ed62965d9865ac7918644dbe0fca42dbbe2f7d63194fed45b10",
+    "//data/steps0.png": "c5561554b6fef7cc495444007e1fc00bc55002462018f2b7a8a6934bfd0e5091",
+    "//data/steps2022.png": "1996b93e5f2781bcb8f4b567562763c3d8be52ecddf718293b8780aac3480989",
+    "//data/title.png": "0e0bffa09132ae157ab4e29fc466f4706c005df8970c93274e389f2a0f977218",
+    "//data/fonts/DejaVuSerif.ttf": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe",
+    "//data/fonts/Iansui-Regular.ttf": "6e6340d80d618a42b48ade9370c34fa37a8210750c6fbc8efe65f23716538a2b",
+    "//data/fonts/MaShanZheng.ttf": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+    "//data/fonts/NotoSansCJKsc-Medium.otf": "ca094f6b0001fb048ca39ddd797a0cdb0179e1e55c6561e111c49c3e6a61d7b7"
+  },
+  "loose_files_in_search_path": [],
+  "external_libraries": 0
+}

@@ -1,0 +1,119 @@
+{
+  "hardware": "Linux Blender 4.5.9 x86_64, CPU, 32 samples, OIDN",
+  "ordinary_pages": true,
+  "embree": 40400,
+  "library_sha256": "a855be6c22bd433fa61ffb8aa203141e75244c269fc0aee1af8f5841e8e04a62",
+  "scope": "Selected frames only, low resolution. RGB compared with Lanczos resampling of 512 maximum / .008 OptiX masters.",
+  "runs": [
+    {
+      "case": 1,
+      "scene": "01 · 去往山河的路 · 学院路校区 samples 32 scale 25 motion True",
+      "paired": false,
+      "relocated": false,
+      "restored": 15,
+      "frames": [
+        {
+          "frame": "0375",
+          "shape": [
+            270,
+            480,
+            3
+          ],
+          "cpu_sha256": "34dc06e5c0a5e2198872bf603fd5c20ef16cc2dd6b1e3531c745be79ea2a078b",
+          "gpu_sha256": "a2bc3eed805257eae426869bb940c98ff7a75c92ba9c96ae88fbb20e8d3de67b",
+          "rgb_mae": 5.3612060546875,
+          "correlation": 0.985968
+        },
+        {
+          "frame": "0376",
+          "shape": [
+            270,
+            480,
+            3
+          ],
+          "cpu_sha256": "b413dbcbe84ef8e4aadfe1a1096576f3448d87e7fe4608e8cdef5c8b02421b13",
+          "gpu_sha256": "aea6e2364df29d3aecf2c169060829e867eddd481c466a8e6aa27bb3d310a896",
+          "rgb_mae": 5.3587141036987305,
+          "correlation": 0.986225
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "scene": "02 · 取景 · 校园静帧 samples 32 scale 25 motion False",
+      "paired": false,
+      "relocated": false,
+      "restored": 15,
+      "frames": [
+        {
+          "frame": "A05-0375",
+          "shape": [
+            270,
+            480,
+            3
+          ],
+          "cpu_sha256": "1ed8f9a17b69f0265291e10ed5383b9030581af27af967a8fef23d6ffa754328",
+          "gpu_sha256": "6978826a11691a50aeb31df07817705d476b9c735f587478d87067969163f34e",
+          "rgb_mae": 5.441507339477539,
+          "correlation": 0.985945
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "scene": "03 · 总图 · 正北俯视 samples 32 scale 25 motion False",
+      "paired": false,
+      "relocated": false,
+      "restored": 15,
+      "frames": [
+        {
+          "frame": "B01-3210",
+          "shape": [
+            480,
+            960,
+            3
+          ],
+          "cpu_sha256": "52bb772edeef43554878b1b7ddb08bc02a653493ea2038d1d78f81f8f18dca0a",
+          "gpu_sha256": "d86e4f74e1f41f47a0d6b4570510e125845de0d778e474743732732655871012",
+          "rgb_mae": 4.18714714050293,
+          "correlation": 0.988233
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "scene": "01 · 去往山河的路 · 学院路校区 samples 32 scale 25 motion True",
+      "paired": true,
+      "relocated": true,
+      "restored": 15,
+      "frames": [
+        {
+          "frame": "0375",
+          "shape": [
+            270,
+            480,
+            3
+          ],
+          "cpu_sha256": "d9d62b2fbeec15356c6b6f2f0d04c2acbd2362dd8c50a57f78cfda719db5dc1a",
+          "gpu_sha256": "a2bc3eed805257eae426869bb940c98ff7a75c92ba9c96ae88fbb20e8d3de67b",
+          "rgb_mae": 5.3612060546875,
+          "correlation": 0.985968,
+          "matched_individual_cpu": true
+        },
+        {
+          "frame": "0376",
+          "shape": [
+            270,
+            480,
+            3
+          ],
+          "cpu_sha256": "0f5a960f6ab882160edd74697b3b8557e497ab9efbfaf7a521b6782d41c89eb1",
+          "gpu_sha256": "aea6e2364df29d3aecf2c169060829e867eddd481c466a8e6aa27bb3d310a896",
+          "rgb_mae": 5.3587141036987305,
+          "correlation": 0.986225,
+          "matched_individual_cpu": true
+        }
+      ]
+    }
+  ]
+}

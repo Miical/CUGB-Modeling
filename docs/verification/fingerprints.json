@@ -1,0 +1,114 @@
+{
+  "differences": {},
+  "equal": true,
+  "original": {
+    "blender": "4.5.9 LTS",
+    "format": 3,
+    "groups": {
+      "actions": {
+        "count": 1527,
+        "sha256": "e59d7e925a6466160a4f26a1ce789af10e87b41e7ca2de81bbed77c70e20ca64"
+      },
+      "cameras": {
+        "count": 146,
+        "sha256": "92f3425b479b03dde9e8ebf0cfd5aba773af36cf8cdbd254198cdd40d4855143"
+      },
+      "collections": {
+        "count": 285,
+        "sha256": "9b9e129587a325a53e19b495543160f2297d7a75cb1056f80da265022937d8e7"
+      },
+      "curves": {
+        "count": 1639,
+        "sha256": "8a50254a114ad3f5610aedac8e9d4ec1f84e4b64140b17565776a37f8d397b96"
+      },
+      "lights": {
+        "count": 125,
+        "sha256": "18e2970cc07e98500d59ed7c8cdbb5a4892be09f3e04839d96cefee971c2dcf0"
+      },
+      "materials": {
+        "count": 1126,
+        "sha256": "83d854110849f6f8b592617c46070ed0e52e0edd701114bf4773958e3c906837"
+      },
+      "meshes": {
+        "count": 2729,
+        "sha256": "87f79937fd7d96838f4fb0d496a9944b2648a77a1daeb03cbec2767e2d77d2c6"
+      },
+      "objects": {
+        "count": 37134,
+        "sha256": "2408f6c218793579cc4b352d16bc0935f40bc57ec08b3c09ef3f1fec15a81bd9"
+      },
+      "scenes": {
+        "count": 3,
+        "sha256": "f1d5968a0aab180717e66fbdf9efe6b83fd33493b9dfd78a928d7851addd36dd"
+      },
+      "shape_keys": {
+        "count": 119,
+        "sha256": "765f6283a7727627bb14cc395b8a0d7146aba51fdea22530d93711240a501a2d"
+      },
+      "texts": {
+        "count": 3,
+        "sha256": "1b54d5c8733715086f67e5467ea57b037d74c89a18f6f8ace8f2dbc20270e0e6"
+      },
+      "worlds": {
+        "count": 1,
+        "sha256": "77ad50f694e30a04aa8a69a1c4fde42f813ff14377ede6f7fe4c79506e9810ec"
+      }
+    },
+    "sha256": "ce98d4ad57843518774dcac910ab4036196a9f0aa53862bac7a877dd9b58dd71"
+  },
+  "rebuild": {
+    "blender": "4.5.9 LTS",
+    "format": 3,
+    "groups": {
+      "actions": {
+        "count": 1527,
+        "sha256": "e59d7e925a6466160a4f26a1ce789af10e87b41e7ca2de81bbed77c70e20ca64"
+      },
+      "cameras": {
+        "count": 146,
+        "sha256": "92f3425b479b03dde9e8ebf0cfd5aba773af36cf8cdbd254198cdd40d4855143"
+      },
+      "collections": {
+        "count": 285,
+        "sha256": "9b9e129587a325a53e19b495543160f2297d7a75cb1056f80da265022937d8e7"
+      },
+      "curves": {
+        "count": 1639,
+        "sha256": "8a50254a114ad3f5610aedac8e9d4ec1f84e4b64140b17565776a37f8d397b96"
+      },
+      "lights": {
+        "count": 125,
+        "sha256": "18e2970cc07e98500d59ed7c8cdbb5a4892be09f3e04839d96cefee971c2dcf0"
+      },
+      "materials": {
+        "count": 1126,
+        "sha256": "83d854110849f6f8b592617c46070ed0e52e0edd701114bf4773958e3c906837"
+      },
+      "meshes": {
+        "count": 2729,
+        "sha256": "87f79937fd7d96838f4fb0d496a9944b2648a77a1daeb03cbec2767e2d77d2c6"
+      },
+      "objects": {
+        "count": 37134,
+        "sha256": "2408f6c218793579cc4b352d16bc0935f40bc57ec08b3c09ef3f1fec15a81bd9"
+      },
+      "scenes": {
+        "count": 3,
+        "sha256": "f1d5968a0aab180717e66fbdf9efe6b83fd33493b9dfd78a928d7851addd36dd"
+      },
+      "shape_keys": {
+        "count": 119,
+        "sha256": "765f6283a7727627bb14cc395b8a0d7146aba51fdea22530d93711240a501a2d"
+      },
+      "texts": {
+        "count": 3,
+        "sha256": "1b54d5c8733715086f67e5467ea57b037d74c89a18f6f8ace8f2dbc20270e0e6"
+      },
+      "worlds": {
+        "count": 1,
+        "sha256": "77ad50f694e30a04aa8a69a1c4fde42f813ff14377ede6f7fe4c79506e9810ec"
+      }
+    },
+    "sha256": "ce98d4ad57843518774dcac910ab4036196a9f0aa53862bac7a877dd9b58dd71"
+  }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite Miical and OpenAI Codex (AI co-author) for the reconstruction project. The film is credited to Miical. See THIRD_PARTY_NOTICES.md for data and font credits."
+title: "CUGB-Modeling · 去往山河的路"
+type: software
+authors:
+  - name: "Miical"
+  - name: "OpenAI Codex"
+repository-code: "https://github.com/Miical/CUGB-Modeling"
+version: "1.0.0"
+date-released: 2026-12-27
+abstract: "Editable Blender reconstruction of the Xueyuan Road campus of China University of Geosciences, Beijing, with the short film The Road to Mountains and Rivers."
+keywords:
+  - Blender
+  - CUGB
+  - campus
+  - cinematography
+  - procedural modeling
+license-url: "https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE"

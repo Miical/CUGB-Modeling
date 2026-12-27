@@ -1,0 +1,13 @@
+# Optional tools outside Blender, CPython 3.10 on Linux x86-64.
+# Stock Blender 4.5.9 provides the modules needed for build.py and render.py.
+# produce.py only needs the standard library and executables on PATH.
+# Titling, sound, timeline, contact sheets, diagnostics and the offline guide
+Pillow==9.0.1
+numpy==1.26.4
+scipy==1.14.1
+fonttools==4.59.0
+opencv-python-headless==4.10.0.84
+shapely==2.0.7
+# Only for optional map preparation from new input data
+osmium==4.4.0
+mapbox-earcut==1.0.3

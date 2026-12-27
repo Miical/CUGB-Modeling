@@ -1,0 +1,622 @@
+[
+  {
+    "object": "铭 · 学.002",
+    "body": "学",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 490,
+    "back_axis": "back",
+    "thickness_mm": 60.059,
+    "relative_to_back": {
+      "hits": 490,
+      "min_median_max_mm": [
+        -24.832,
+        -19.093,
+        116.953
+      ],
+      "objects": {
+        "铭 · 学.001": 475,
+        "东门 · 南弧石柱、挑梁与背网": 15
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 大.002",
+    "body": "大",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 347,
+    "back_axis": "back",
+    "thickness_mm": 60.059,
+    "relative_to_back": {
+      "hits": 347,
+      "min_median_max_mm": [
+        -22.849,
+        -19.04,
+        116.541
+      ],
+      "objects": {
+        "铭 · 大.001": 327,
+        "东门 · 南弧石柱、挑梁与背网": 20
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 质.002",
+    "body": "质",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 527,
+    "back_axis": "back",
+    "thickness_mm": 60.043,
+    "relative_to_back": {
+      "hits": 527,
+      "min_median_max_mm": [
+        -23.227,
+        -19.055,
+        116.955
+      ],
+      "objects": {
+        "铭 · 质.001": 507,
+        "东门 · 南弧石柱、挑梁与背网": 20
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 地.002",
+    "body": "地",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 554,
+    "back_axis": "back",
+    "thickness_mm": 60.036,
+    "relative_to_back": {
+      "hits": 554,
+      "min_median_max_mm": [
+        -23.246,
+        -19.043,
+        116.955
+      ],
+      "objects": {
+        "铭 · 地.001": 537,
+        "东门 · 南弧石柱、挑梁与背网": 17
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 国.002",
+    "body": "国",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 774,
+    "back_axis": "back",
+    "thickness_mm": 60.036,
+    "relative_to_back": {
+      "hits": 774,
+      "min_median_max_mm": [
+        -24.609,
+        -19.04,
+        116.975
+      ],
+      "objects": {
+        "铭 · 国.001": 742,
+        "东门 · 南弧石柱、挑梁与背网": 32
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 中.002",
+    "body": "中",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 322,
+    "back_axis": "back",
+    "thickness_mm": 60.028,
+    "relative_to_back": {
+      "hits": 322,
+      "min_median_max_mm": [
+        -23.516,
+        -19.005,
+        116.068
+      ],
+      "objects": {
+        "铭 · 中.001": 314,
+        "东门 · 南弧石柱、挑梁与背网": 8
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 学.004",
+    "body": "学",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 490,
+    "back_axis": "back",
+    "thickness_mm": 60.059,
+    "relative_to_back": {
+      "hits": 490,
+      "min_median_max_mm": [
+        -24.86,
+        -19.108,
+        116.933
+      ],
+      "objects": {
+        "铭 · 学.003": 475,
+        "东门 · 北弧石柱、挑梁与背网": 15
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 大.004",
+    "body": "大",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 347,
+    "back_axis": "back",
+    "thickness_mm": 60.059,
+    "relative_to_back": {
+      "hits": 347,
+      "min_median_max_mm": [
+        -22.855,
+        -19.101,
+        116.53
+      ],
+      "objects": {
+        "铭 · 大.003": 328,
+        "东门 · 北弧石柱、挑梁与背网": 19
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 质.004",
+    "body": "质",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 527,
+    "back_axis": "back",
+    "thickness_mm": 60.059,
+    "relative_to_back": {
+      "hits": 527,
+      "min_median_max_mm": [
+        -23.263,
+        -19.108,
+        116.941
+      ],
+      "objects": {
+        "铭 · 质.003": 507,
+        "东门 · 北弧石柱、挑梁与背网": 20
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 地.004",
+    "body": "地",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 554,
+    "back_axis": "back",
+    "thickness_mm": 60.028,
+    "relative_to_back": {
+      "hits": 554,
+      "min_median_max_mm": [
+        -23.236,
+        -19.009,
+        116.993
+      ],
+      "objects": {
+        "铭 · 地.003": 537,
+        "东门 · 北弧石柱、挑梁与背网": 17
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 国.004",
+    "body": "国",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 774,
+    "back_axis": "back",
+    "thickness_mm": 60.028,
+    "relative_to_back": {
+      "hits": 774,
+      "min_median_max_mm": [
+        -24.62,
+        -19.04,
+        116.983
+      ],
+      "objects": {
+        "铭 · 国.003": 742,
+        "东门 · 北弧石柱、挑梁与背网": 32
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 中.004",
+    "body": "中",
+    "group": "学院路东门",
+    "evaluated_frame": 1,
+    "ink_samples": 324,
+    "back_axis": "back",
+    "thickness_mm": 60.036,
+    "relative_to_back": {
+      "hits": 324,
+      "min_median_max_mm": [
+        -24.09,
+        -19.036,
+        116.088
+      ],
+      "objects": {
+        "铭 · 中.003": 315,
+        "东门 · 北弧石柱、挑梁与背网": 9
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 网咖",
+    "body": "网咖",
+    "group": "海业楼",
+    "evaluated_frame": 1,
+    "ink_samples": 333,
+    "back_axis": "back",
+    "thickness_mm": 73.608,
+    "relative_to_back": {
+      "hits": 333,
+      "min_median_max_mm": [
+        63.156,
+        64.697,
+        138.184
+      ],
+      "objects": {
+        "成府路 · 两邻铺面，外侧延长段推定": 333
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 盒子空间",
+    "body": "盒子空间",
+    "group": "海业楼",
+    "evaluated_frame": 1,
+    "ink_samples": 105,
+    "back_axis": "back",
+    "thickness_mm": 39.612,
+    "relative_to_back": {
+      "hits": 105,
+      "min_median_max_mm": [
+        50.43,
+        52.2,
+        52.2
+      ],
+      "objects": {
+        "成府路 · 两邻铺面，外侧延长段推定": 105
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 清    真",
+    "body": "清    真",
+    "group": "海业楼",
+    "evaluated_frame": 1,
+    "ink_samples": 113,
+    "back_axis": "back",
+    "thickness_mm": 25.604,
+    "relative_to_back": {
+      "hits": 113,
+      "min_median_max_mm": [
+        39.2,
+        39.2,
+        39.2
+      ],
+      "objects": {
+        "成府路20-2号 · 三拱与金属对开门": 113
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · I.016",
+    "body": "I",
+    "group": "留影装置",
+    "evaluated_frame": 1,
+    "ink_samples": 400,
+    "back_axis": "down",
+    "thickness_mm": 391.998,
+    "relative_to_back": {
+      "hits": 400,
+      "min_median_max_mm": [
+        -11.0,
+        -11.0,
+        -11.0
+      ],
+      "objects": {
+        "草坪 · I 与爱心装置": 400
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · C.012",
+    "body": "C",
+    "group": "留影装置",
+    "evaluated_frame": 1,
+    "ink_samples": 480,
+    "back_axis": "down",
+    "thickness_mm": 380.005,
+    "relative_to_back": {
+      "hits": 480,
+      "min_median_max_mm": [
+        -10.0,
+        -10.0,
+        -10.0
+      ],
+      "objects": {
+        "草坪 · I 与爱心装置": 480
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · U.004",
+    "body": "U",
+    "group": "留影装置",
+    "evaluated_frame": 1,
+    "ink_samples": 477,
+    "back_axis": "down",
+    "thickness_mm": 380.005,
+    "relative_to_back": {
+      "hits": 477,
+      "min_median_max_mm": [
+        -10.0,
+        -10.0,
+        -10.0
+      ],
+      "objects": {
+        "草坪 · I 与爱心装置": 477
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · G.004",
+    "body": "G",
+    "group": "留影装置",
+    "evaluated_frame": 1,
+    "ink_samples": 565,
+    "back_axis": "down",
+    "thickness_mm": 380.005,
+    "relative_to_back": {
+      "hits": 565,
+      "min_median_max_mm": [
+        -10.0,
+        -10.0,
+        -10.0
+      ],
+      "objects": {
+        "草坪 · I 与爱心装置": 565
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · B",
+    "body": "B",
+    "group": "留影装置",
+    "evaluated_frame": 1,
+    "ink_samples": 750,
+    "back_axis": "down",
+    "thickness_mm": 380.005,
+    "relative_to_back": {
+      "hits": 750,
+      "min_median_max_mm": [
+        -10.0,
+        -10.0,
+        -10.0
+      ],
+      "objects": {
+        "草坪 · I 与爱心装置": 750
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 艰苦朴素.055",
+    "body": "艰\n苦\n朴\n素",
+    "group": "中北路 · 银灰弯臂和道旗",
+    "evaluated_frame": 1,
+    "ink_samples": 77,
+    "back_axis": "back",
+    "thickness_mm": 3.632,
+    "relative_to_back": {
+      "hits": 77,
+      "min_median_max_mm": [
+        7.622,
+        7.683,
+        7.683
+      ],
+      "objects": {
+        "双幅丝网 · 北地蓝.052": 77
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 15",
+    "body": "15",
+    "group": "学十五楼",
+    "evaluated_frame": 1,
+    "ink_samples": 578,
+    "back_axis": "back",
+    "thickness_mm": 25.597,
+    "relative_to_back": {
+      "hits": 578,
+      "min_median_max_mm": [
+        1.587,
+        3.201,
+        3.201
+      ],
+      "objects": {
+        "学十五 · 封廊、北墙与三侧入口": 578
+      }
+    },
+    "in_front": {
+      "hits": 59,
+      "min_median_max_mm": [
+        192.87,
+        234.212,
+        279.347
+      ],
+      "objects": {
+        "国槐2 · 近.038": 59
+      }
+    }
+  },
+  {
+    "object": "铭 · 后来，我走过很多山。",
+    "body": "后来，我走过很多山。",
+    "group": "野簿",
+    "evaluated_frame": 6200,
+    "ink_samples": 65,
+    "back_axis": "back",
+    "thickness_mm": 0.01,
+    "relative_to_back": {
+      "hits": 65,
+      "min_median_max_mm": [
+        0.064,
+        0.077,
+        0.077
+      ],
+      "objects": {
+        "实习簿 · 弯曲内页.001": 63,
+        "实习簿 · 版线": 2
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  },
+  {
+    "object": "铭 · 最常梦见的，还是这条路。",
+    "body": "最常梦见的，还是这条路。",
+    "group": "野簿",
+    "evaluated_frame": 6200,
+    "ink_samples": 73,
+    "back_axis": "back",
+    "thickness_mm": 0.01,
+    "relative_to_back": {
+      "hits": 73,
+      "min_median_max_mm": [
+        0.064,
+        0.077,
+        0.077
+      ],
+      "objects": {
+        "实习簿 · 弯曲内页.001": 71,
+        "实习簿 · 版线": 2
+      }
+    },
+    "in_front": {
+      "hits": 0,
+      "min_median_max_mm": [],
+      "objects": {}
+    }
+  }
+]

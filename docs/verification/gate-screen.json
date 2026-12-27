@@ -1,0 +1,444 @@
+{
+  "南门 · 操场外 · 同行 294": {
+    "foot_window": [
+      [
+        4383,
+        4414
+      ],
+      [
+        4659,
+        4756
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4416
+      ],
+      [
+        4659,
+        4756
+      ]
+    ],
+    "deviation_window": [],
+    "candidate": [],
+    "possible_shoe_max_mm": 4.2,
+    "total_max_mm": 4.2,
+    "near": [],
+    "pairs": [],
+    "line_test": {},
+    "distant_test": {
+      "frames": 98,
+      "n": 7938,
+      "feet": 8,
+      "body": 33,
+      "min_blocker": -7.588,
+      "max_px": 0.0,
+      "open_foot_px": 0.0
+    }
+  },
+  "南门 · 操场外 · 同行 295": {
+    "foot_window": [
+      [
+        4383,
+        4414
+      ],
+      [
+        4659,
+        4757
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4416
+      ],
+      [
+        4659,
+        4757
+      ]
+    ],
+    "deviation_window": [],
+    "candidate": [],
+    "possible_shoe_max_mm": 0.0,
+    "total_max_mm": 0.0,
+    "near": [],
+    "pairs": [
+      [
+        0.5025,
+        "南门 · 操场外 · 同行 299",
+        4480,
+        false
+      ]
+    ],
+    "line_test": {},
+    "distant_test": {
+      "frames": 99,
+      "n": 8019,
+      "feet": 15,
+      "body": 31,
+      "min_blocker": -7.589,
+      "max_px": 0.0,
+      "open_foot_px": 0.0
+    }
+  },
+  "南门 · 操场外 · 同行 296": {
+    "foot_window": [
+      [
+        4383,
+        4410
+      ],
+      [
+        4656,
+        4770
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4413
+      ],
+      [
+        4656,
+        4771
+      ]
+    ],
+    "deviation_window": [],
+    "candidate": [],
+    "possible_shoe_max_mm": 0.0,
+    "total_max_mm": 0.0,
+    "near": [
+      [
+        0.2525,
+        "南门 · 门柱与通道",
+        4459,
+        false
+      ]
+    ],
+    "pairs": [],
+    "line_test": {},
+    "distant_test": {
+      "frames": 116,
+      "n": 9396,
+      "feet": 9,
+      "body": 28,
+      "min_blocker": -7.264,
+      "max_px": 0.0,
+      "open_foot_px": 0.0
+    }
+  },
+  "南门 · 操场外 · 同行 297": {
+    "foot_window": [
+      [
+        4383,
+        4418
+      ],
+      [
+        4657,
+        4766
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4420
+      ],
+      [
+        4657,
+        4766
+      ]
+    ],
+    "deviation_window": [],
+    "candidate": [],
+    "possible_shoe_max_mm": 0.0,
+    "total_max_mm": 0.0,
+    "near": [],
+    "pairs": [
+      [
+        0.4896,
+        "南门 · 操场外 · 同行 299",
+        4544,
+        false
+      ]
+    ],
+    "line_test": {},
+    "distant_test": {
+      "frames": 110,
+      "n": 8910,
+      "feet": 57,
+      "body": 72,
+      "min_blocker": -10.93,
+      "max_px": 0.0,
+      "open_foot_px": 0.0
+    }
+  },
+  "南门 · 操场外 · 同行 298": {
+    "foot_window": [
+      [
+        4383,
+        4419
+      ],
+      [
+        4657,
+        4766
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4420
+      ],
+      [
+        4657,
+        4766
+      ]
+    ],
+    "deviation_window": [
+      [
+        4742,
+        4746
+      ]
+    ],
+    "candidate": [
+      [
+        4742,
+        4746
+      ]
+    ],
+    "possible_shoe_max_mm": 69.0,
+    "total_max_mm": 69.0,
+    "near": [
+      [
+        0.01,
+        "南门 · 门柱与通道",
+        4743,
+        true
+      ]
+    ],
+    "pairs": [],
+    "line_test": {
+      "frames": 5,
+      "n": 405,
+      "feet": 0,
+      "body": 0,
+      "min_blocker": 1.982,
+      "max_px": 0.4632,
+      "open_foot_px": null
+    },
+    "distant_test": {
+      "frames": 110,
+      "n": 8910,
+      "feet": 39,
+      "body": 58,
+      "min_blocker": -11.334,
+      "max_px": 0.4632,
+      "open_foot_px": 0.0
+    }
+  },
+  "南门 · 操场外 · 同行 299": {
+    "foot_window": [
+      [
+        4383,
+        4412
+      ],
+      [
+        4657,
+        4766
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4413
+      ],
+      [
+        4657,
+        4766
+      ]
+    ],
+    "deviation_window": [
+      [
+        4824,
+        4844
+      ]
+    ],
+    "candidate": [],
+    "possible_shoe_max_mm": 10.817,
+    "total_max_mm": 92.0,
+    "near": [],
+    "pairs": [
+      [
+        0.4896,
+        "南门 · 操场外 · 同行 297",
+        4544,
+        false
+      ],
+      [
+        0.5025,
+        "南门 · 操场外 · 同行 295",
+        4480,
+        false
+      ]
+    ],
+    "line_test": {},
+    "distant_test": {
+      "frames": 110,
+      "n": 8910,
+      "feet": 91,
+      "body": 105,
+      "min_blocker": -15.36,
+      "max_px": 0.0364,
+      "open_foot_px": 0.0364
+    }
+  },
+  "南门 · 操场外 · 同行 300": {
+    "foot_window": [
+      [
+        4383,
+        4399
+      ],
+      [
+        4654,
+        4778
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4400
+      ],
+      [
+        4654,
+        4778
+      ]
+    ],
+    "deviation_window": [
+      [
+        4439,
+        4844
+      ]
+    ],
+    "candidate": [
+      [
+        4654,
+        4778
+      ]
+    ],
+    "possible_shoe_max_mm": 126.0,
+    "total_max_mm": 126.0,
+    "near": [],
+    "pairs": [],
+    "line_test": {
+      "frames": 125,
+      "n": 10125,
+      "feet": 0,
+      "body": 45,
+      "min_blocker": -19.454,
+      "max_px": 1.8052,
+      "open_foot_px": null
+    },
+    "distant_test": {
+      "frames": 125,
+      "n": 10125,
+      "feet": 0,
+      "body": 45,
+      "min_blocker": -19.454,
+      "max_px": 1.8052,
+      "open_foot_px": null
+    }
+  },
+  "南门 · 操场外 · 同行 301": {
+    "foot_window": [
+      [
+        4383,
+        4400
+      ],
+      [
+        4654,
+        4778
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4401
+      ],
+      [
+        4654,
+        4778
+      ]
+    ],
+    "deviation_window": [
+      [
+        4439,
+        4844
+      ]
+    ],
+    "candidate": [
+      [
+        4654,
+        4778
+      ]
+    ],
+    "possible_shoe_max_mm": 86.0,
+    "total_max_mm": 86.0,
+    "near": [],
+    "pairs": [],
+    "line_test": {
+      "frames": 125,
+      "n": 10125,
+      "feet": 0,
+      "body": 41,
+      "min_blocker": -18.091,
+      "max_px": 1.2528,
+      "open_foot_px": null
+    },
+    "distant_test": {
+      "frames": 125,
+      "n": 10125,
+      "feet": 0,
+      "body": 41,
+      "min_blocker": -18.091,
+      "max_px": 1.2528,
+      "open_foot_px": null
+    }
+  },
+  "南门 · 操场外 · 同行 302": {
+    "foot_window": [
+      [
+        4383,
+        4423
+      ],
+      [
+        4661,
+        4750
+      ]
+    ],
+    "body_window": [
+      [
+        4383,
+        4425
+      ],
+      [
+        4661,
+        4750
+      ]
+    ],
+    "deviation_window": [],
+    "candidate": [],
+    "possible_shoe_max_mm": 0.0,
+    "total_max_mm": 0.0,
+    "near": [],
+    "pairs": [],
+    "line_test": {},
+    "distant_test": {
+      "frames": 90,
+      "n": 7290,
+      "feet": 0,
+      "body": 7,
+      "min_blocker": -6.658,
+      "max_px": 0.0,
+      "open_foot_px": null
+    }
+  }
+}

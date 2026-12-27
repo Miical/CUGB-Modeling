@@ -1,0 +1,36 @@
+{
+  "name": "CUGB-Modeling",
+  "version": "1.0.0",
+  "title": "去往山河的路",
+  "title_en": "The Road to Mountains and Rivers",
+  "subject": "中国地质大学（北京）学院路校区三维重建",
+  "subject_en": "Xueyuan Road campus, China University of Geosciences, Beijing",
+  "author": "Miical",
+  "authors": [
+    {"name": "Miical", "role": "Project lead and creative director"},
+    {"name": "OpenAI Codex", "role": "AI co-author for research, modeling, camera animation, editing, sound and verification"}
+  ],
+  "year": 2026,
+  "license": "LicenseRef-MITNC-1.0",
+  "license_name": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "license_file": "LICENSE",
+  "third_party_notices": "THIRD_PARTY_NOTICES.md",
+  "license_scope": "Original contributions by Miical. Third-party works retain their separate terms.",
+  "software": "Blender 4.5.9 LTS",
+  "frames": 5874,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "duration_seconds": 244.75,
+  "shots": 67,
+  "film": "CUGB-Tour.mp4",
+  "clean": "CUGB-Tour-Clean.mp4",
+  "campus": "CUGB-Campus.blend",
+  "edit": "CUGB-Edit.blend",
+  "collections": "CUGB-Collections.blend",
+  "views": "data/CUGB-Views.blend",
+  "credits": [
+    {"shot": 4, "full_opacity_frames": [207, 280], "graphic": "data/title.png"},
+    {"shot": 67, "full_opacity_frames": [5762, 5874], "graphic": "data/credits.png"}
+  ]
+}

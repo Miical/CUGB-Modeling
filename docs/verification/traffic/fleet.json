@@ -1,0 +1,34 @@
+{
+  "cars": 628,
+  "active": 571,
+  "models": 21,
+  "poses": 1156610,
+  "frames": 5874,
+  "camera_count": 67,
+  "lanes": [
+    165367,
+    229117,
+    179869,
+    182342,
+    237480,
+    162435
+  ],
+  "neighbours": 736830,
+  "swept_conflicts": 0,
+  "minimum_separation_m": 0.2082127182701332,
+  "swept_margin_m": 0.06707374832907355,
+  "max_dy_m": 0.507080078125,
+  "paint_limit_m_above_asphalt": 0.012,
+  "ignored_paint_triangles": 3831,
+  "corridor_triangles": 9648262,
+  "road_triangles": 907,
+  "tested_proximity": 46863,
+  "minimum_roadside_clearance_m": 0.10678463315304043,
+  "tires": 4626440,
+  "asphalt_checks": 23132200,
+  "missed_wheels": 0,
+  "z_range_m": [
+    9.313225746154785e-10,
+    9.313225746154785e-10
+  ]
+}

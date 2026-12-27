@@ -1,0 +1,43 @@
+{
+  "blender": "4.5.9 LTS",
+  "actor": "图书馆 · 携簿上阶",
+  "regions": [
+    [
+      2819,
+      2927
+    ],
+    [
+      5327,
+      5428
+    ]
+  ],
+  "interval": 0.125,
+  "frames": 1690,
+  "mesh_vertices": 13005,
+  "shapes": 433,
+  "method": "Stair profiles, leg and shoe positions at eighth-frames. Stance drift uses the middle part of each supporting step.",
+  "min_max_mm": {
+    "body vs treads": [
+      -0.4669434726238819,
+      169.3813607692718
+    ],
+    "shoe error": [
+      0.0008399104640583021,
+      10.875476033870902
+    ],
+    "stance": [
+      -0.3100442700088024,
+      0.016868114471435547
+    ],
+    "body error": [
+      0.007267003763832287,
+      12.92073948085563
+    ],
+    "stance error": [
+      0.0008399104640583021,
+      0.15088335021281332
+    ]
+  },
+  "max_contact_drift_mm": 0.30775666679153296,
+  "over_limit": 0
+}

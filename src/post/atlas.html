@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Miical">
+<title>学院路二十九号 · 逐栋看校园</title>
+<style>
+*{box-sizing:border-box}body{--ink:#1c373a;--light:#f6f3ea;--green:#125047;--note:#56675f;margin:0;background:var(--light);color:var(--ink);font:16px/1.58 "Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1530px;padding:1.6em 4vw 2.2em;margin:auto}
+h1,h2,h3,p,ul,figure{margin:0}a{color:inherit;text-decoration-color:#6b8072;text-underline-offset:4px}a:hover{color:#a14c36}
+input,select,button{font:inherit;color:inherit}button,select{cursor:pointer}
+button{background:none;border:none}button:hover{color:var(--green);background:#e4e4d7}
+:focus-visible{outline:3px solid #dd8832;outline-offset:-2px}
+header{display:flex;align-items:center;justify-content:space-between;border-top:4px solid var(--ink);margin:0 0 1.25em;padding-top:1em;gap:1em}
+header p,.kicker{font-size:.86em;letter-spacing:.14em;color:var(--note)}
+h1{font-size:clamp(1.25em,2.65vw,2.35em);font-family:"Noto Serif CJK SC","Songti SC",serif;letter-spacing:.04em}
+h1 span{font-weight:400;color:#8f503b;font-size:.66em}
+.rail{display:flex;gap:1em;align-items:center;font-size:.88em}
+#counter,#time,#raw,#area,#match{font-variant-numeric:tabular-nums}
+#counter{font-size:1.28em;font-family:Georgia,serif;letter-spacing:.07em}
+.rail button,#go{padding:.27em .86em;border:1px solid #799086}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(294px,27%,376px);gap:2em}
+.viewer{position:relative;overflow:hidden;aspect-ratio:16/9;background:#132a30}
+.viewer img{position:absolute;width:100%;height:100%;display:block;inset:0}
+#mask{pointer-events:none}
+#switch[aria-pressed=true]{background:#163e3c;color:#ffe49c}
+#ortho{z-index:2;position:absolute;inset:0;background:#132a30;overflow:hidden}
+#overview{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#tip{position:absolute;pointer-events:none;top:.73em;left:.75em;max-width:82%;font-size:.89em;background:#102429e8;color:#ffdf9a;padding:.26em .8em;box-shadow:0 1px 4px #0004}
+#navplan{padding:.45em .85em;justify-content:space-between}
+#navplan button{border:1px solid #bacac885;color:#fbf6dc;padding:.15em .68em;min-width:2.25em}
+#navplan button:hover{background:#345550}
+#navplan div{display:flex;gap:.36em}
+#scale{display:block;position:absolute;bottom:.67em;left:.75em;border:solid #fff4d2;border-width:0 2px 2px;color:white;line-height:1.1;padding:0 0 .17em;text-shadow:0 0 3px #101516;text-align:center;font-size:.8em;pointer-events:none;background:#071a1e70;white-space:nowrap}
+#north{position:absolute;right:.75em;top:.8em;text-align:center;color:#fff2d3;pointer-events:none;background:#13262bcc;padding:.18em .43em;font-size:.79em}
+#north svg{display:block;width:1.45em}
+img[hidden],*[hidden]{display:none!important}
+figcaption{min-height:2.85em;display:flex;justify-content:space-between;align-items:center;color:#d8dfdc;background:#20373a;font-size:.85em;padding:0 1.15em;flex-wrap:wrap;gap:.55em}
+#toggle{display:flex;gap:.35em;align-items:center;cursor:pointer;color:#ffe49c}input[type=checkbox]{accent-color:#fbd89a}
+#info{padding-top:1.2em;display:grid;grid-template-columns:minmax(0,1fr) 29%;gap:1.5em;align-items:start}
+h2{font-size:clamp(1.25em,1.86vw,1.81em);line-height:1.35;margin:.3em 0}
+#copy{font-size:1.01em}#subtitle{margin-bottom:.58em;font-weight:550;color:#8f503b}
+#map{background:#1b3138;color:#ffe19d;position:relative}
+#map svg{display:block;width:100%}
+.footnote,#meta{color:var(--note);font-size:.82em}
+#meta{margin-top:.92em;word-break:break-word;line-height:1.72}
+#clip,#timeline,#projection,#collection{display:inline-block;margin-top:.62em;font-size:.9em;margin-right:.75em}
+#supplement{padding:.85em 0;margin-top:.55em;border-top:1px solid #a5b2a8}
+#supplement summary{cursor:pointer;font-weight:600;color:var(--green)}
+#supplement .still{position:relative;aspect-ratio:16/9;background:#253632;margin:.65em auto;overflow:hidden}
+#supplement img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#supplement .line{display:flex;flex-wrap:wrap;gap:.55em 1.2em;align-items:center;margin:.65em 0;font-size:.9em}
+#supplement .line label{cursor:pointer}
+#supplement .line input{accent-color:var(--green)}
+#supplement .line a{margin-left:auto}
+#supplement p{margin-top:.5em;max-width:60em}
+aside{display:flex;flex-direction:column;min-height:0;height:clamp(530px,56vw,890px)}
+#box{display:flex;gap:.55em}
+#box>*{min-width:0;background:#fffdf7;border:1px solid #92a99b;padding:.43em .6em}
+#q{width:100%;flex:1}
+#match{font-size:.8em;letter-spacing:.09em;color:var(--note);margin:.73em 0}
+#list{overflow-y:auto;flex:1;border-top:1px solid #809288;border-bottom:1px solid #809288;scrollbar-color:#94a698 #e8e5da}
+#list button{display:grid;grid-template-columns:4.3em 1fr;gap:.5em;align-items:baseline;padding:.62em .54em;width:100%;text-align:left;border-bottom:1px solid #c8cfc1;line-height:1.4}
+#list span{font: .83em/1.4 ui-monospace,monospace;color:#6c756c}
+#list button.chosen{background:var(--ink);color:white}
+#list button.chosen span{color:#eac07b}
+#list small{display:block;font-size:.78em;opacity:.77;padding-top:.24em}
+footer{margin:2em 0 0;border-top:1px solid #94a69a;padding-top:.9em;display:grid;grid-template-columns:2.2fr 1fr;gap:1.25em}
+#empty{color:#ffe49c;margin:auto;padding:14% 8%;text-align:center}
+@media(max-width:930px){main{padding:1em 3vw}.grid{grid-template-columns:1fr;gap:1em}aside{height:23em}#list{display:grid;grid-template-columns:1fr 1fr}#info{grid-template-columns:1fr minmax(149px,24%);gap:1em}header{flex-wrap:wrap}footer{grid-template-columns:1fr}}
+@media(max-width:540px){body{font-size:14px}#list{display:block}#info{display:block}#map{margin-top:.7em}#map svg{height:148px}.rail{width:100%;justify-content:space-between}figcaption{padding:.55em .9em;line-height:1.45;gap:.3em}#info{padding-top:.8em}#counter{font-size:1.1em}.kicker{letter-spacing:.07em}}
+
+#references{font-size:.92em;margin-top:1.3em;border-top:1px solid #a4b0a1}
+#references summary{color:var(--green);cursor:pointer;font-weight:500}
+#references>summary{padding:.7em .2em}
+#references>summary:hover{background:#eeebdf}
+#references h3{font-size:1.05em;margin:0 0 .36em}
+#references h3 span{font-family:Georgia,serif;font-weight:400;color:#9a492f}
+.observation{padding:.9em .5em .8em 1em;border-left:2px solid #baac89;background:#f1ede2;margin-top:.5em}
+.observation p{font-size:.98em;margin-bottom:.38em}
+.observation .caution{color:#84432e}
+.observation summary{margin-top:.65em}
+.ids{font-size:.83em;color:var(--note);overflow-wrap:anywhere}
+.origin{display:grid;grid-template-columns:4.4em 1fr;gap:.6em;border-top:1px solid #d9d9c9;padding:.54em 0 .3em;margin-top:.43em}
+.origin>span{font-family:monospace;color:var(--note)}
+.origin>div{overflow-wrap:anywhere}
+.byline{font-size:.81em;color:var(--note);margin-top:.18em}
+#related{font-size:.86em;display:flex;align-items:baseline;gap:.5em;margin-top:.85em;flex-wrap:wrap}
+#related button{border:1px solid #809580;padding:.28em .7em}
+#reset{font-size:.9em;background:#e8e5d7;margin-bottom:.6em;padding:.62em .9em}
+#trace{color:#ffdc96;accent-color:#ffe4a1;display:flex;align-items:center;gap:.35em;cursor:pointer;white-space:nowrap}
+#studio{padding:.9em 1.15em;background:#eae8dc;font-size:.91em}
+#scrub{accent-color:#145245;width:100%;height:2em;cursor:ew-resize;margin:.18em 0}
+#walkhead{display:flex;gap:.8em;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#walkhead>div{display:flex;align-items:baseline;gap:.7em}
+#walkhead button{border:1px solid #769184;font-size:.88em;padding:.2em .62em}
+#readframe{font-variant-numeric:tabular-nums;white-space:nowrap}
+#walkcopy{margin-bottom:.28em}#walkfine{font-size:.89em;color:var(--note)}
+#navplan>span{font-size:.93em}
+@media(max-width:770px){
+    #navplan{flex-direction:column;align-items:stretch}
+    #navplan>div{justify-content:flex-start;flex-wrap:wrap}
+    #navplan>span{display:none}
+    #walkhead>div{flex-wrap:wrap}
+}
+</style>
+<main>
+<header>
+<div><p>中国地质大学（北京）　学院路校区</p>
+<h1>逐栋看校园 <span>《去往山河的路》</span></h1></div>
+<div class="rail"><button id="switch" aria-pressed="false" hidden>全校找楼</button><button id="prev">上一个</button><span id="counter"></span><button id="next">下一个</button></div>
+</header>
+<noscript>开启浏览器脚本可切换建筑轮廓，也可直接打开<a href="../post/coverage.tsv">逐栋核对表</a>。</noscript>
+<div class="grid">
+<section>
+<figure>
+<div class="viewer"><img id="photo" alt="" hidden><img id="mask" alt="" hidden><p id="empty" hidden></p>
+<div id="ortho" hidden>
+<canvas id="overview" aria-label="学院路校区模型正投影，可点击建筑或使用列表定位"></canvas>
+<span id="tip"></span><span id="scale"></span>
+<span id="north">北<svg viewBox="0 0 22 31"><path d="M11 1L1 30 11 25 21 30Z" fill="#fff4d2"/><path d="M11 1V25L21 30Z" fill="#d5a959"/></svg></span>
+</div></div>
+<figcaption id="navframe"><span id="raw"></span><label id="toggle"><input type="checkbox" id="check" checked>标出可见部分</label><span id="area"></span></figcaption>
+<figcaption id="navplan" hidden>
+<span>点楼体 · 拖动或缩放</span>
+<label id="trace" hidden><input type="checkbox" id="track">看机位</label>
+<div><button id="zout" aria-label="缩小">−</button><button id="zin" aria-label="放大">＋</button><button id="focus">定位</button><button id="fit">总览</button><button id="still">看片中帧</button></div>
+</figcaption>
+</figure>
+<div id="studio" hidden>
+<div id="walkhead"><b id="movecam"></b><div><span id="readframe"></span><button id="startpath">看起点</button><button id="centerpath">代表帧</button></div></div>
+<input type="range" id="scrub" aria-label="沿本镜摄影机路线查看，左为入镜，右为出镜" step="1">
+<p id="walkcopy"></p><p id="walkfine"></p>
+</div>
+<div id="info">
+<article aria-live="polite">
+<div class="kicker" id="category"></div>
+<h2 id="heading"></h2>
+<p id="subtitle"></p>
+<p id="copy"></p>
+<div id="meta"></div>
+<a id="clip" target="_blank" rel="noopener">在有声片中查看这一段 ↗</a>
+<a id="timeline" href="../../index.html" target="_blank" rel="noopener">按镜头查看 ↗</a>
+<a id="collection" target="_blank" rel="noopener">单独看模型 ↗</a>
+<a id="projection" href="../projection/index.html" target="_blank" rel="noopener" hidden>航片选点 ↗</a>
+<div id="related" hidden></div>
+</article>
+<div id="location"><div id="map"><!-- campus --></div><div class="footnote">图示为模型位置，上方近似正北。</div></div>
+</div>
+<details id="supplement" hidden>
+<summary>补充取景 <span id="moreN"></span></summary>
+<p class="footnote">同一三维工程的其他视角，未剪入正片。几何仍含估计。图中取景范围不计入上面的正片占比。</p>
+<div id="views"></div>
+</details>
+<details id="references">
+<summary id="noteSummary">查资料与取舍</summary>
+<p class="footnote">下列说明可离线查阅。日期随来源记录，可能早于或晚于画面拍摄日。带箭头的网页需联网，由你选择打开。部分旧链接可能失效。</p>
+<div id="notes"></div>
+</details>
+</section>
+<aside>
+<div id="box"><input type="search" id="q" placeholder="查楼名、镜号或组号" aria-label="查楼名、镜号或组号"><select aria-label="按展示方式筛选" id="scope"><option value="">全部</option></select></div>
+<p id="match"></p>
+<button id="reset" hidden>清空条件，重新查找</button><div id="list"></div>
+</aside>
+</div>
+<footer class="footnote"><p>代表帧取自无地点字幕版。浅金轮廓按同帧相机与静态模型估算，透明窗、运动人物和叶隙会造成偏差。占比含屋顶，室内场景不估外墙面积。图中简化轮廓来自底图，与补建、更新后的楼体会有出入。组号对应工程核对表，楼号与用途以实景资料为准。时间为分、秒、帧，每秒 24 帧。</p>
+<p><a href="../post/coverage.tsv">逐栋核对表</a>　<a href="../post/places.tsv">地名与资料编号</a><br>© OpenStreetMap contributors · ODbL 1.0<br>openstreetmap.org/copyright</p></footer>
+</main>
+<script>
+"use strict";
+const rows=/* records */;
+const plan=/* ortho */;
+const el=id=>document.getElementById(id), txt=(id,s)=>el(id).textContent=s, menu=el('list');
+const show=id=>el(id).hidden=false, hide=id=>el(id).hidden=true;
+/* reader */
+const extraViews=/* extra angles */;
+function more(r){
+    const list=extraViews[r.code]||[], panel=el('supplement');
+    const target=el('views');
+    panel.open=!!list.length&&el('scope').value==='extra';panel.hidden=!list.length;target.replaceChildren();
+    if(!list.length)return;
+    txt('moreN',' · '+list.map(v=>v.key+' '+v.label).join('　'));
+    for(const angle of list){
+        const title=angle.key+' · '+angle.label;
+        const bar=element('div','','line'),caption=element('p',angle.note);
+        const toggle=element('label'),box=element('input'),open=element('a','查看原图 ↗');
+        const area=element('div','','still'),im=element('img'),cover=element('img');
+        im.alt=title;cover.alt='';im.loading='lazy';cover.loading='lazy';
+        open.href='../../stills/'+angle.key+'.png';open.target='_blank';open.rel='noopener';
+        im.src=open.href;cover.src='frames/'+angle.tile;
+        box.type='checkbox';box.checked=true;box.onchange=()=>cover.hidden=!box.checked;
+        toggle.append(box,document.createTextNode(' 标出楼体'));
+        bar.append(element('b',title),toggle,open);
+        area.append(im,cover);
+        const note=element('p','补图中约占 '+angle.pct.toFixed(2)+'%　·　机位高度约 '+angle.alt+' 米　·　'+angle.lens+' mm　·　场景 02 的第 '+angle.f+' 帧','footnote');
+        target.append(bar,area,caption,note);
+    }
+}
+let current=null, filtered=[], onSelect=()=>{};
+for(const opt of new Set(rows.map(r=>r.status))) el('scope').add(new Option(opt,opt));
+if(Object.keys(extraViews).length)el('scope').add(new Option('有补图','extra'));
+function activate(r,follow=false) {
+    if (!r) return;
+    current=r;
+    const i=filtered.indexOf(r), code=r.code;
+    txt('counter',String(i+1).padStart(2,'0')+' / '+filtered.length);
+    txt('category',r.kind+'　·　'+r.status+'　·　组号 '+code);
+    txt('heading',r.desc);
+    txt('subtitle',r.title? '片中标注　'+r.title+(r.sub?'　'+r.sub:''):'未单独标注');
+    txt('copy',r.details);
+    txt('meta', (r.first?(r.title?'标注时段 ':'所在镜头 ')+r.clock+' 至 '+r.end+'　':'')+'资料 '+r.basis);
+    if(r.frame) {
+        txt('raw','镜头 '+r.shots+'　/　代表帧 '+r.frame+'　/　'+r.when);
+        el('photo').src='frames/'+r.frame+'.jpg';
+        el('photo').alt=r.desc+' 场景帧';
+        el('clip').href='../../CUGB-Tour.mp4#t='+((r.first-1)/24).toFixed(3)+','+(r.last/24).toFixed(3);
+        show('photo'); show('clip'); hide('empty');
+        if(r.area){
+            el('mask').src='frames/'+r.key+'.png';
+            el('mask').hidden=!el('check').checked;show('toggle');
+            txt('area','约占画面 '+Number(r.area).toFixed(2)+'%');
+        }else{
+            hide('mask');hide('toggle');txt('area','室内场景');
+        }
+    }else{
+        hide('photo');hide('mask');hide('clip');hide('toggle');
+        txt('area','');txt('raw','未选取代表帧');txt('empty',r.details);
+        show('empty');
+    }
+    if (r.x===null) hide('location');
+    else{
+        show('location');
+        el('pin').setAttribute('transform','translate('+r.x+','+r.y+')');
+    }
+    for (const b of menu.children) {
+        const selected=b.dataset.key===r.key;
+        b.classList.toggle('chosen',selected);b.setAttribute('aria-pressed',String(selected));
+        if(selected && follow){
+            const y=b.getBoundingClientRect().top-menu.getBoundingClientRect().top;
+            if(y<0 || y+b.offsetHeight>menu.clientHeight)
+                menu.scrollTop+=y-menu.clientHeight*.37;
+        }
+    }
+    el('timeline').href='../../index.html'+(r.frame?'#frame-'+r.frame:'');
+    txt('timeline',r.frame?'看片页 · 代表帧 ↗':'返回看片页 ↗');
+    const anchor=({'门01':38,229:2,447:8,301:14,1035:17,380:19,296:22,378:29,295:32})[code];
+    el('collection').href='../blocks/index.html#'+encodeURIComponent(code);
+    el('projection').hidden=!anchor;
+    el('projection').href='../projection/index.html#'+(anchor||8);
+    sourceList(r);companions(r);more(r);onSelect(r);
+}
+function filter(){
+    let query=el('q').value.trim().toLowerCase(), subset=el('scope').value;
+    const ranks=new Map(rows.map(r=>[r,rankRecord(r,query)]));
+    const rank=r=>ranks.get(r);
+    filtered=rows.filter(r=>(!subset||r.status===subset||subset==='extra'&&extraViews[r.code])&&rank(r)<4).sort((a,b)=>rank(a)-rank(b));
+    if(subset==='extra'&&!query)filtered.sort((a,b)=>extraViews[a.code][0].key.localeCompare(extraViews[b.code][0].key));
+    menu.replaceChildren();el('reset').hidden=filtered.length>0;
+    txt('match',filtered.length?'对应 '+new Set(filtered.map(v=>v.code)).size+' 组　/　'+filtered.length+' 条记录':'无匹配记录，请更改关键词');
+    for (const r of filtered){
+        const b=document.createElement('button'), n=document.createElement('span'), t=document.createElement('div'), m=document.createElement('small');
+        b.dataset.key=r.key;n.textContent=r.shots||'—';
+        t.textContent=r.desc.includes(' · 模型 ')?r.desc:r.desc.split(' · ')[0];
+        m.textContent=(r.title?r.status+'　'+r.title:r.status)+(extraViews[r.code]?'　+补图':'');
+        t.append(m);b.append(n,t);menu.append(b);
+        b.onclick=()=>{activate(r);if(window.innerWidth<=930)el('photo').parentElement.scrollIntoView({block:'start'});};
+    }
+    if(filtered.length)activate(filtered.includes(current)&&rank(current)===rank(filtered[0])?current:filtered[0],true);
+    else {txt('counter','0 / 0');txt('match','未匹配，保留上次所选的画面。');}
+}
+function move(j){if(filtered.length)activate(filtered[(filtered.indexOf(current)+j+filtered.length)%filtered.length],true);}
+el('reset').onclick=()=>{el('q').value='';el('scope').value='';filter();el('q').focus();};
+el('q').oninput=filter;el('scope').onchange=filter;
+el('check').onchange=()=>el('mask').hidden=!current.area||!el('check').checked;
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+document.addEventListener('keydown',e=>{
+    if(e.target.matches('input,select'))return;
+    if(e.key==='ArrowLeft')move(-1);
+    if(e.key==='ArrowRight')move(1);
+});
+/* viewer */
+filter();
+function visitCard(){
+    if(!location.hash)return;
+    let key;
+    try{key=decodeURIComponent(location.hash.slice(1))}catch(e){return}
+    const r=rows.find(o=>o.key===key);
+    if(!r)return;
+    if(!filtered.includes(r)){
+        el('q').value='';el('scope').value='';filter();
+    }
+    activate(r,true);
+}
+visitCard();
+window.addEventListener('hashchange',visitCard);
+</script>
+</html>

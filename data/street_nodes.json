@@ -1,0 +1,428 @@
+{
+ "1499686364": [
+  {
+   "highway": "bus_stop",
+   "name": "北京语言大学",
+   "public_transport": "platform"
+  },
+  -238.04,
+  194.55
+ ],
+ "1499686365": [
+  {
+   "highway": "bus_stop",
+   "name": "北京语言大学",
+   "public_transport": "platform"
+  },
+  -285.98,
+  213.33
+ ],
+ "1499687418": [
+  {
+   "highway": "bus_stop",
+   "name": "中国地质大学",
+   "public_transport": "platform"
+  },
+  199.04,
+  196.63
+ ],
+ "1499687421": [
+  {
+   "highway": "bus_stop",
+   "name": "中国地质大学",
+   "public_transport": "platform"
+  },
+  178.27,
+  213.99
+ ],
+ "1755858496": [
+  {
+   "highway": "bus_stop",
+   "name": "北京语言大学",
+   "public_transport": "platform"
+  },
+  -221.66,
+  194.95
+ ],
+ "1755858497": [
+  {
+   "highway": "bus_stop",
+   "name": "北京语言大学",
+   "public_transport": "platform"
+  },
+  -303.79,
+  214.0
+ ],
+ "1827417333": [
+  {
+   "barrier": "gate",
+   "name": "中国地质大学中北门"
+  },
+  17.61,
+  186.58
+ ],
+ "5771614609": [
+  {
+   "barrier": "gate"
+  },
+  -280.45,
+  -273.58
+ ],
+ "5920349970": [
+  {
+   "barrier": "gate",
+   "name": "中国地质大学东北门"
+  },
+  229.28,
+  184.05
+ ],
+ "5920349971": [
+  {
+   "barrier": "gate",
+   "name": "中国地质大学东门"
+  },
+  399.72,
+  -147.42
+ ],
+ "5920349973": [
+  {
+   "barrier": "gate",
+   "name": "中国地质大学西北门"
+  },
+  -403.87,
+  181.16
+ ],
+ "6081415443": [
+  {
+   "name": "我的超市",
+   "shop": "supermarket"
+  },
+  -300.12,
+  -89.81
+ ],
+ "8093495289": [
+  {
+   "name": "成府路口南",
+   "public_transport": "stop_position"
+  },
+  441.63,
+  -86.36
+ ],
+ "8093518683": [
+  {
+   "barrier": "gate"
+  },
+  -645.67,
+  -22.78
+ ],
+ "8093518695": [
+  {
+   "barrier": "gate"
+  },
+  -605.31,
+  222.3
+ ],
+ "8093518720": [
+  {
+   "name": "北京语言大学",
+   "public_transport": "stop_position"
+  },
+  -303.77,
+  209.04
+ ],
+ "8093518721": [
+  {
+   "name": "北京语言大学",
+   "public_transport": "stop_position"
+  },
+  -285.08,
+  208.86
+ ],
+ "8093518722": [
+  {
+   "name": "北京语言大学",
+   "public_transport": "stop_position"
+  },
+  -238.71,
+  199.01
+ ],
+ "8093518723": [
+  {
+   "name": "北京语言大学",
+   "public_transport": "stop_position"
+  },
+  -221.22,
+  199.13
+ ],
+ "9070331846": [
+  {
+   "barrier": "gate"
+  },
+  11.82,
+  -266.44
+ ],
+ "9285406281": [
+  {
+   "highway": "traffic_signals"
+  },
+  -653.18,
+  184.08
+ ],
+ "9285406282": [
+  {
+   "highway": "traffic_signals"
+  },
+  -678.75,
+  197.57
+ ],
+ "9285406284": [
+  {
+   "highway": "traffic_signals"
+  },
+  -642.01,
+  207.04
+ ],
+ "9720586257": [
+  {
+   "highway": "bus_stop",
+   "name": "成府路口南",
+   "public_transport": "platform"
+  },
+  452.73,
+  -67.64
+ ],
+ "9720618795": [
+  {
+   "name": "成府路口南",
+   "public_transport": "stop_position"
+  },
+  423.81,
+  -70.05
+ ],
+ "9720618796": [
+  {
+   "highway": "bus_stop",
+   "name": "成府路口南",
+   "public_transport": "platform"
+  },
+  414.12,
+  -70.75
+ ],
+ "9720618797": [
+  {
+   "name": "成府路口南",
+   "public_transport": "stop_position"
+  },
+  423.92,
+  -92.1
+ ],
+ "9720618798": [
+  {
+   "highway": "bus_stop",
+   "name": "成府路口南",
+   "public_transport": "platform"
+  },
+  414.41,
+  -91.99
+ ],
+ "9720618799": [
+  {
+   "highway": "bus_stop",
+   "name": "成府路口南",
+   "public_transport": "platform"
+  },
+  452.11,
+  -85.43
+ ],
+ "9720618800": [
+  {
+   "name": "成府路口南",
+   "public_transport": "stop_position"
+  },
+  441.62,
+  -67.31
+ ],
+ "9907403366": [
+  {
+   "highway": "bus_stop",
+   "name": "展春园西路北口",
+   "public_transport": "platform"
+  },
+  -670.12,
+  131.84
+ ],
+ "9907403367": [
+  {
+   "highway": "bus_stop",
+   "name": "展春园西路北口",
+   "public_transport": "platform"
+  },
+  -650.16,
+  84.51
+ ],
+ "9911253505": [
+  {
+   "highway": "traffic_signals"
+  },
+  465.4,
+  218.39
+ ],
+ "9911253506": [
+  {
+   "highway": "traffic_signals"
+  },
+  465.03,
+  210.35
+ ],
+ "9911253507": [
+  {
+   "highway": "traffic_signals"
+  },
+  442.36,
+  184.65
+ ],
+ "9911253509": [
+  {
+   "highway": "traffic_signals"
+  },
+  394.98,
+  200.86
+ ],
+ "9911253510": [
+  {
+   "highway": "traffic_signals"
+  },
+  393.87,
+  192.0
+ ],
+ "9911253512": [
+  {
+   "highway": "traffic_signals"
+  },
+  453.02,
+  182.33
+ ],
+ "9911317519": [
+  {
+   "highway": "traffic_signals"
+  },
+  24.36,
+  208.02
+ ],
+ "9911317520": [
+  {
+   "highway": "traffic_signals"
+  },
+  8.83,
+  200.69
+ ],
+ "9911317521": [
+  {
+   "highway": "traffic_signals"
+  },
+  -393.19,
+  208.06
+ ],
+ "9911317522": [
+  {
+   "highway": "traffic_signals"
+  },
+  -414.04,
+  198.13
+ ],
+ "9997500190": [
+  {
+   "name": "中国地质大学",
+   "public_transport": "stop_position"
+  },
+  177.89,
+  207.25
+ ],
+ "9997500191": [
+  {
+   "name": "中国地质大学",
+   "public_transport": "stop_position"
+  },
+  199.22,
+  200.73
+ ],
+ "11448801965": [
+  {
+   "name": "展春园西路北口",
+   "public_transport": "stop_position"
+  },
+  -653.12,
+  86.35
+ ],
+ "11448801966": [
+  {
+   "name": "展春园西路北口",
+   "public_transport": "stop_position"
+  },
+  -661.32,
+  131.52
+ ],
+ "13001972276": [
+  {
+   "barrier": "gate"
+  },
+  12.45,
+  -129.58
+ ],
+ "13001972290": [
+  {
+   "barrier": "gate"
+  },
+  393.63,
+  -278.6
+ ],
+ "13529209353": [
+  {
+   "barrier": "gate"
+  },
+  -642.91,
+  -86.35
+ ],
+ "13565815485": [
+  {
+   "barrier": "gate"
+  },
+  -396.4,
+  41.34
+ ],
+ "13565815487": [
+  {
+   "barrier": "gate"
+  },
+  -327.29,
+  -33.81
+ ],
+ "13565815488": [
+  {
+   "barrier": "gate"
+  },
+  -529.17,
+  -59.38
+ ],
+ "13565815489": [
+  {
+   "barrier": "gate"
+  },
+  -510.86,
+  -16.07
+ ],
+ "13565822301": [
+  {
+   "barrier": "gate"
+  },
+  -75.72,
+  156.94
+ ],
+ "13583970474": [
+  {
+   "barrier": "gate"
+  },
+  -642.97,
+  -158.95
+ ]
+}

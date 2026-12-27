@@ -1,0 +1,39 @@
+{
+  "sha256": "83a6551e2eb0f82ac483e3b4e12179beaccd1fa8d28e3395f143dcb21757ee72",
+  "source_table": "c2bb5be774ced7b54a5a990c8bfe7f5e87af7ac27171a5f4fb70bf9d3663e5a1",
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "nb_frames": "5874"
+  },
+  "frames": 5874,
+  "columns": [
+    "Mean Rec.709 luma, 0 to 255",
+    "Mean absolute RGB range, 0 to 255"
+  ],
+  "original": [
+    100.097946,
+    35.583063
+  ],
+  "pre_encode": [
+    97.313959,
+    31.905399
+  ],
+  "decoded": [
+    97.414646,
+    31.642435
+  ],
+  "max_abs_mean_difference": [
+    0.29909,
+    1.167377
+  ],
+  "all_channels_zero": 22229685,
+  "all_channels_full": 463055,
+  "total_pixels": 12180326400
+}

@@ -1,0 +1,589 @@
+image_id	source_id	sample	segment_id	last_id	first_sample	last_sample	role	places	observation	group_id	source_date	page_url
+B0000	R303	00:00:00	B0000	B0000	00:00:00	00:00:00	A	逸夫实验楼	东南角上层盾形标识与窄窗	B0000	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0001	R303	00:00:01	B0001	B0002	00:00:01	00:00:02	A	学18楼	南侧阳台、层间横条与底层格栅	B0001	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0002	R303	00:00:02	B0001	B0002	00:00:01	00:00:02	A	学18楼	南侧阳台、层间横条与底层格栅	B0001	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0003	R303	00:00:03	B0003	B0004	00:00:03	00:00:04	B	学18楼/修车点	楼角支架和临时摊点	B0003	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0004	R303	00:00:04	B0003	B0004	00:00:03	00:00:04	B	学18楼/修车点	楼角支架和临时摊点	B0003	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0005	R303	00:00:05	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0006	R303	00:00:06	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0007	R303	00:00:07	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0008	R303	00:00:08	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0009	R303	00:00:09	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0010	R303	00:00:10	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0011	R303	00:00:11	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0012	R303	00:00:12	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0013	R303	00:00:13	B0005	B0013	00:00:05	00:00:13	X	修车点	车轮、人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0014	R303	00:00:14	B0014	B0016	00:00:14	00:00:16	B	篮球场	栏网外绿篱	B0014	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0015	R303	00:00:15	B0014	B0016	00:00:14	00:00:16	B	篮球场	栏网外绿篱	B0014	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0016	R303	00:00:16	B0014	B0016	00:00:14	00:00:16	B	篮球场	栏网外绿篱	B0014	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0017	R303	00:00:17	B0017	B0019	00:00:17	00:00:19	X	修车点	宿舍墙下近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0018	R303	00:00:18	B0017	B0019	00:00:17	00:00:19	X	修车点	宿舍墙下近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0019	R303	00:00:19	B0017	B0019	00:00:17	00:00:19	X	修车点	宿舍墙下近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0020	R303	00:00:20	B0020	B0020	00:00:20	00:00:20	B	修车点	白色柜体与修理架	B0020	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0021	R303	00:00:21	B0021	B0025	00:00:21	00:00:25	B	修车点/校医院	医院背墙及自行车	B0021	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0022	R303	00:00:22	B0021	B0025	00:00:21	00:00:25	B	修车点/校医院	医院背墙及自行车	B0021	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0023	R303	00:00:23	B0021	B0025	00:00:21	00:00:25	B	修车点/校医院	医院背墙及自行车	B0021	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0024	R303	00:00:24	B0021	B0025	00:00:21	00:00:25	B	修车点/校医院	医院背墙及自行车	B0021	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0025	R303	00:00:25	B0021	B0025	00:00:21	00:00:25	B	修车点/校医院	医院背墙及自行车	B0021	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0026	R303	00:00:26	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0027	R303	00:00:27	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0028	R303	00:00:28	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0029	R303	00:00:29	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0030	R303	00:00:30	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0031	R303	00:00:31	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0032	R303	00:00:32	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0033	R303	00:00:33	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0034	R303	00:00:34	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0035	R303	00:00:35	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0036	R303	00:00:36	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0037	R303	00:00:37	B0026	B0037	00:00:26	00:00:37	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0038	R303	00:00:38	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0039	R303	00:00:39	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0040	R303	00:00:40	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0041	R303	00:00:41	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0042	R303	00:00:42	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0043	R303	00:00:43	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0044	R303	00:00:44	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0045	R303	00:00:45	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0046	R303	00:00:46	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0047	R303	00:00:47	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0048	R303	00:00:48	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0049	R303	00:00:49	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0050	R303	00:00:50	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0051	R303	00:00:51	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0052	R303	00:00:52	B0038	B0052	00:00:38	00:00:52	B	学18楼	南门台阶与门侧包板	B0038	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0053	R303	00:00:53	B0053	B0056	00:00:53	00:00:56	B	修车点	林下灯具、金属围栏和红色楼体	B0053	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0054	R303	00:00:54	B0053	B0056	00:00:53	00:00:56	B	修车点	林下灯具、金属围栏和红色楼体	B0053	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0055	R303	00:00:55	B0053	B0056	00:00:53	00:00:56	B	修车点	林下灯具、金属围栏和红色楼体	B0053	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0056	R303	00:00:56	B0053	B0056	00:00:53	00:00:56	B	修车点	林下灯具、金属围栏和红色楼体	B0053	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0057	R303	00:00:57	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0058	R303	00:00:58	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0059	R303	00:00:59	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0060	R303	00:01:00	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0061	R303	00:01:01	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0062	R303	00:01:02	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0063	R303	00:01:03	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0064	R303	00:01:04	B0057	B0064	00:00:57	00:01:04	B	修车点	柜体与背墙	B0057	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0065	R303	00:01:05	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0066	R303	00:01:06	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0067	R303	00:01:07	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0068	R303	00:01:08	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0069	R303	00:01:09	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0070	R303	00:01:10	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0071	R303	00:01:11	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0072	R303	00:01:12	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0073	R303	00:01:13	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0074	R303	00:01:14	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0075	R303	00:01:15	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0076	R303	00:01:16	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0077	R303	00:01:17	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0078	R303	00:01:18	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0079	R303	00:01:19	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0080	R303	00:01:20	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0081	R303	00:01:21	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0082	R303	00:01:22	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0083	R303	00:01:23	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0084	R303	00:01:24	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0085	R303	00:01:25	B0065	B0085	00:01:05	00:01:25	X	修车点	人物和维修工具近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0086	R303	00:01:26	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0087	R303	00:01:27	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0088	R303	00:01:28	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0089	R303	00:01:29	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0090	R303	00:01:30	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0091	R303	00:01:31	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0092	R303	00:01:32	B0086	B0092	00:01:26	00:01:32	B	校医院	红墙、外机与砖地	B0086	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0093	R303	00:01:33	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0094	R303	00:01:34	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0095	R303	00:01:35	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0096	R303	00:01:36	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0097	R303	00:01:37	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0098	R303	00:01:38	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0099	R303	00:01:39	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0100	R303	00:01:40	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0101	R303	00:01:41	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0102	R303	00:01:42	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0103	R303	00:01:43	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0104	R303	00:01:44	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0105	R303	00:01:45	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0106	R303	00:01:46	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0107	R303	00:01:47	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0108	R303	00:01:48	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0109	R303	00:01:49	B0093	B0109	00:01:33	00:01:49	B	修车点	树篱边修车架与停车	B0093	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0110	R303	00:01:50	B0110	B0114	00:01:50	00:01:54	B	校医院	红墙与外机	B0110	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0111	R303	00:01:51	B0110	B0114	00:01:50	00:01:54	B	校医院	红墙与外机	B0110	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0112	R303	00:01:52	B0110	B0114	00:01:50	00:01:54	B	校医院	红墙与外机	B0110	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0113	R303	00:01:53	B0110	B0114	00:01:50	00:01:54	B	校医院	红墙与外机	B0110	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0114	R303	00:01:54	B0110	B0114	00:01:50	00:01:54	B	校医院	红墙与外机	B0110	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0115	R303	00:01:55	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0116	R303	00:01:56	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0117	R303	00:01:57	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0118	R303	00:01:58	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0119	R303	00:01:59	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0120	R303	00:02:00	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0121	R303	00:02:01	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0122	R303	00:02:02	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0123	R303	00:02:03	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0124	R303	00:02:04	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0125	R303	00:02:05	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0126	R303	00:02:06	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0127	R303	00:02:07	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0128	R303	00:02:08	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0129	R303	00:02:09	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0130	R303	00:02:10	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0131	R303	00:02:11	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0132	R303	00:02:12	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0133	R303	00:02:13	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0134	R303	00:02:14	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0135	R303	00:02:15	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0136	R303	00:02:16	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0137	R303	00:02:17	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0138	R303	00:02:18	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0139	R303	00:02:19	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0140	R303	00:02:20	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0141	R303	00:02:21	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0142	R303	00:02:22	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0143	R303	00:02:23	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0144	R303	00:02:24	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0145	R303	00:02:25	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0146	R303	00:02:26	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0147	R303	00:02:27	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0148	R303	00:02:28	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0149	R303	00:02:29	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0150	R303	00:02:30	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0151	R303	00:02:31	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0152	R303	00:02:32	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0153	R303	00:02:33	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0154	R303	00:02:34	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0155	R303	00:02:35	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0156	R303	00:02:36	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0157	R303	00:02:37	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0158	R303	00:02:38	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0159	R303	00:02:39	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0160	R303	00:02:40	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0161	R303	00:02:41	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0162	R303	00:02:42	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0163	R303	00:02:43	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0164	R303	00:02:44	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0165	R303	00:02:45	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0166	R303	00:02:46	B0115	B0166	00:01:55	00:02:46	X	修车点	维修和人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0167	R303	00:02:47	B0167	B0169	00:02:47	00:02:49	B	会议中心	外围柱列与高层，方位待核	B0167	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0168	R303	00:02:48	B0167	B0169	00:02:47	00:02:49	B	会议中心	外围柱列与高层，方位待核	B0167	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0169	R303	00:02:49	B0167	B0169	00:02:47	00:02:49	B	会议中心	外围柱列与高层，方位待核	B0167	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0170	R303	00:02:50	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0171	R303	00:02:51	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0172	R303	00:02:52	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0173	R303	00:02:53	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0174	R303	00:02:54	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0175	R303	00:02:55	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0176	R303	00:02:56	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0177	R303	00:02:57	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0178	R303	00:02:58	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0179	R303	00:02:59	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0180	R303	00:03:00	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0181	R303	00:03:01	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0182	R303	00:03:02	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0183	R303	00:03:03	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0184	R303	00:03:04	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0185	R303	00:03:05	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0186	R303	00:03:06	B0170	B0186	00:02:50	00:03:06	X	-	室内访谈，地点未核		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0187	R303	00:03:07	B0187	B0190	00:03:07	00:03:10	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0188	R303	00:03:08	B0187	B0190	00:03:07	00:03:10	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0189	R303	00:03:09	B0187	B0190	00:03:07	00:03:10	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0190	R303	00:03:10	B0187	B0190	00:03:07	00:03:10	X	修车点	人物近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0191	R303	00:03:11	B0191	B0192	00:03:11	00:03:12	B	生活区	沿路摊位、彩棚	B0191	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0192	R303	00:03:12	B0191	B0192	00:03:11	00:03:12	B	生活区	沿路摊位、彩棚	B0191	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0193	R303	00:03:13	B0193	B0197	00:03:13	00:03:17	B	校医院	外机、白色横带	B0193	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0194	R303	00:03:14	B0193	B0197	00:03:13	00:03:17	B	校医院	外机、白色横带	B0193	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0195	R303	00:03:15	B0193	B0197	00:03:13	00:03:17	B	校医院	外机、白色横带	B0193	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0196	R303	00:03:16	B0193	B0197	00:03:13	00:03:17	B	校医院	外机、白色横带	B0193	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0197	R303	00:03:17	B0193	B0197	00:03:13	00:03:17	B	校医院	外机、白色横带	B0193	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0198	R303	00:03:18	B0198	B0200	00:03:18	00:03:20	X	修车点	车轮近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0199	R303	00:03:19	B0198	B0200	00:03:18	00:03:20	X	修车点	车轮近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0200	R303	00:03:20	B0198	B0200	00:03:18	00:03:20	X	修车点	车轮近景		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0201	R303	00:03:21	B0201	B0206	00:03:21	00:03:26	B	校医院	院外停车与柜体	B0201	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0202	R303	00:03:22	B0201	B0206	00:03:21	00:03:26	B	校医院	院外停车与柜体	B0201	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0203	R303	00:03:23	B0201	B0206	00:03:21	00:03:26	B	校医院	院外停车与柜体	B0201	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0204	R303	00:03:24	B0201	B0206	00:03:21	00:03:26	B	校医院	院外停车与柜体	B0201	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0205	R303	00:03:25	B0201	B0206	00:03:21	00:03:26	B	校医院	院外停车与柜体	B0201	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0206	R303	00:03:26	B0201	B0206	00:03:21	00:03:26	B	校医院	院外停车与柜体	B0201	2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0207	R303	00:03:27	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0208	R303	00:03:28	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0209	R303	00:03:29	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0210	R303	00:03:30	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0211	R303	00:03:31	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0212	R303	00:03:32	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0213	R303	00:03:33	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0214	R303	00:03:34	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+B0215	R303	00:03:35	B0207	B0215	00:03:27	00:03:35	X	-	校外骑行或位置不明		2026-01-05	https://xinwen.bjd.com.cn/content/s695b1da0d5de6b42d6bcd296.html
+H0000	R023	00:00:00	H0000	H0001	00:00:00	00:00:01	I	体育馆	室内攀岩	H0000	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0001	R023	00:00:01	H0000	H0001	00:00:00	00:00:01	I	体育馆	室内攀岩	H0000	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0002	R023	00:00:02	H0002	H0006	00:00:02	00:00:06	I	逸夫实验楼	博物馆展厅	H0002	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0003	R023	00:00:03	H0002	H0006	00:00:02	00:00:06	I	逸夫实验楼	博物馆展厅	H0002	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0004	R023	00:00:04	H0002	H0006	00:00:02	00:00:06	I	逸夫实验楼	博物馆展厅	H0002	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0005	R023	00:00:05	H0002	H0006	00:00:02	00:00:06	I	逸夫实验楼	博物馆展厅	H0002	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0006	R023	00:00:06	H0002	H0006	00:00:02	00:00:06	I	逸夫实验楼	博物馆展厅	H0002	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0007	R023	00:00:07	H0007	H0007	00:00:07	00:00:07	X	-	字幕转场		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0008	R023	00:00:08	H0008	H0009	00:00:08	00:00:09	A	中北门	门楣、石柱、校内林荫	H0008	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0009	R023	00:00:09	H0008	H0009	00:00:08	00:00:09	A	中北门	门楣、石柱、校内林荫	H0008	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0010	R023	00:00:10	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0011	R023	00:00:11	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0012	R023	00:00:12	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0013	R023	00:00:13	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0014	R023	00:00:14	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0015	R023	00:00:15	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0016	R023	00:00:16	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0017	R023	00:00:17	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0018	R023	00:00:18	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0019	R023	00:00:19	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0020	R023	00:00:20	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0021	R023	00:00:21	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0022	R023	00:00:22	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0023	R023	00:00:23	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0024	R023	00:00:24	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0025	R023	00:00:25	H0010	H0025	00:00:10	00:00:25	I	体育馆	室内攀岩访谈	H0010	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0026	R023	00:00:26	H0026	H0030	00:00:26	00:00:30	X	-	珠峰及野外		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0027	R023	00:00:27	H0026	H0030	00:00:26	00:00:30	X	-	珠峰及野外		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0028	R023	00:00:28	H0026	H0030	00:00:26	00:00:30	X	-	珠峰及野外		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0029	R023	00:00:29	H0026	H0030	00:00:26	00:00:30	X	-	珠峰及野外		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0030	R023	00:00:30	H0026	H0030	00:00:26	00:00:30	X	-	珠峰及野外		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0031	R023	00:00:31	H0031	H0032	00:00:31	00:00:32	I	体育馆	室内访谈	H0031	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0032	R023	00:00:32	H0031	H0032	00:00:31	00:00:32	I	体育馆	室内访谈	H0031	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0033	R023	00:00:33	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0034	R023	00:00:34	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0035	R023	00:00:35	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0036	R023	00:00:36	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0037	R023	00:00:37	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0038	R023	00:00:38	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0039	R023	00:00:39	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0040	R023	00:00:40	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0041	R023	00:00:41	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0042	R023	00:00:42	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0043	R023	00:00:43	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0044	R023	00:00:44	H0033	H0044	00:00:33	00:00:44	X	-	极地、飞行与山野		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0045	R023	00:00:45	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0046	R023	00:00:46	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0047	R023	00:00:47	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0048	R023	00:00:48	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0049	R023	00:00:49	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0050	R023	00:00:50	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0051	R023	00:00:51	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0052	R023	00:00:52	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0053	R023	00:00:53	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0054	R023	00:00:54	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0055	R023	00:00:55	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0056	R023	00:00:56	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0057	R023	00:00:57	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0058	R023	00:00:58	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0059	R023	00:00:59	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0060	R023	00:01:00	H0045	H0060	00:00:45	00:01:00	I	体育馆	室内攀岩墙与展板	H0045	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0061	R023	00:01:01	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0062	R023	00:01:02	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0063	R023	00:01:03	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0064	R023	00:01:04	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0065	R023	00:01:05	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0066	R023	00:01:06	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0067	R023	00:01:07	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0068	R023	00:01:08	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0069	R023	00:01:09	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0070	R023	00:01:10	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0071	R023	00:01:11	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0072	R023	00:01:12	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0073	R023	00:01:13	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0074	R023	00:01:14	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0075	R023	00:01:15	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0076	R023	00:01:16	H0061	H0076	00:01:01	00:01:16	X	-	野外、冰川与极地		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0077	R023	00:01:17	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0078	R023	00:01:18	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0079	R023	00:01:19	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0080	R023	00:01:20	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0081	R023	00:01:21	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0082	R023	00:01:22	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0083	R023	00:01:23	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0084	R023	00:01:24	H0077	H0084	00:01:17	00:01:24	I	逸夫实验楼	博物馆门厅	H0077	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0085	R023	00:01:25	H0085	H0090	00:01:25	00:01:30	X	-	纪录影像		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0086	R023	00:01:26	H0085	H0090	00:01:25	00:01:30	X	-	纪录影像		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0087	R023	00:01:27	H0085	H0090	00:01:25	00:01:30	X	-	纪录影像		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0088	R023	00:01:28	H0085	H0090	00:01:25	00:01:30	X	-	纪录影像		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0089	R023	00:01:29	H0085	H0090	00:01:25	00:01:30	X	-	纪录影像		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0090	R023	00:01:30	H0085	H0090	00:01:25	00:01:30	X	-	纪录影像		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0091	R023	00:01:31	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0092	R023	00:01:32	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0093	R023	00:01:33	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0094	R023	00:01:34	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0095	R023	00:01:35	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0096	R023	00:01:36	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0097	R023	00:01:37	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0098	R023	00:01:38	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0099	R023	00:01:39	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0100	R023	00:01:40	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0101	R023	00:01:41	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0102	R023	00:01:42	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0103	R023	00:01:43	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0104	R023	00:01:44	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0105	R023	00:01:45	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0106	R023	00:01:46	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0107	R023	00:01:47	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0108	R023	00:01:48	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0109	R023	00:01:49	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0110	R023	00:01:50	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0111	R023	00:01:51	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0112	R023	00:01:52	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0113	R023	00:01:53	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0114	R023	00:01:54	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0115	R023	00:01:55	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0116	R023	00:01:56	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0117	R023	00:01:57	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0118	R023	00:01:58	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0119	R023	00:01:59	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0120	R023	00:02:00	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0121	R023	00:02:01	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0122	R023	00:02:02	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0123	R023	00:02:03	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0124	R023	00:02:04	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0125	R023	00:02:05	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0126	R023	00:02:06	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0127	R023	00:02:07	H0091	H0127	00:01:31	00:02:07	I	逸夫实验楼	标本展柜与访谈	H0091	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0128	R023	00:02:08	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0129	R023	00:02:09	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0130	R023	00:02:10	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0131	R023	00:02:11	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0132	R023	00:02:12	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0133	R023	00:02:13	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0134	R023	00:02:14	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0135	R023	00:02:15	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0136	R023	00:02:16	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0137	R023	00:02:17	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0138	R023	00:02:18	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0139	R023	00:02:19	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0140	R023	00:02:20	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0141	R023	00:02:21	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0142	R023	00:02:22	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0143	R023	00:02:23	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0144	R023	00:02:24	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0145	R023	00:02:25	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0146	R023	00:02:26	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0147	R023	00:02:27	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0148	R023	00:02:28	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0149	R023	00:02:29	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0150	R023	00:02:30	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0151	R023	00:02:31	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0152	R023	00:02:32	H0128	H0152	00:02:08	00:02:32	I	逸夫实验楼	恐龙展厅	H0128	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0153	R023	00:02:33	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0154	R023	00:02:34	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0155	R023	00:02:35	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0156	R023	00:02:36	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0157	R023	00:02:37	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0158	R023	00:02:38	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0159	R023	00:02:39	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0160	R023	00:02:40	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0161	R023	00:02:41	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0162	R023	00:02:42	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0163	R023	00:02:43	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0164	R023	00:02:44	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0165	R023	00:02:45	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0166	R023	00:02:46	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0167	R023	00:02:47	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0168	R023	00:02:48	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0169	R023	00:02:49	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0170	R023	00:02:50	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0171	R023	00:02:51	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0172	R023	00:02:52	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0173	R023	00:02:53	H0153	H0173	00:02:33	00:02:53	X	-	珠宝近景		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0174	R023	00:02:54	H0174	H0175	00:02:54	00:02:55	A	田径场	主看台顶蓬、旗帜与大字	H0174	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0175	R023	00:02:55	H0174	H0175	00:02:54	00:02:55	A	田径场	主看台顶蓬、旗帜与大字	H0174	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0176	R023	00:02:56	H0176	H0178	00:02:56	00:02:58	B	田径场	运动场边缘	H0176	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0177	R023	00:02:57	H0176	H0178	00:02:56	00:02:58	B	田径场	运动场边缘	H0176	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0178	R023	00:02:58	H0176	H0178	00:02:56	00:02:58	B	田径场	运动场边缘	H0176	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0179	R023	00:02:59	H0179	H0179	00:02:59	00:02:59	H	攀岩场	室外攀岩墙近景，仅作对照	H0179	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0180	R023	00:03:00	H0180	H0185	00:03:00	00:03:05	X	-	过场画面		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0181	R023	00:03:01	H0180	H0185	00:03:00	00:03:05	X	-	过场画面		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0182	R023	00:03:02	H0180	H0185	00:03:00	00:03:05	X	-	过场画面		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0183	R023	00:03:03	H0180	H0185	00:03:00	00:03:05	X	-	过场画面		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0184	R023	00:03:04	H0180	H0185	00:03:00	00:03:05	X	-	过场画面		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0185	R023	00:03:05	H0180	H0185	00:03:00	00:03:05	X	-	过场画面		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0186	R023	00:03:06	H0186	H0187	00:03:06	00:03:07	I	逸夫实验楼	展厅纵深	H0186	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0187	R023	00:03:07	H0186	H0187	00:03:06	00:03:07	I	逸夫实验楼	展厅纵深	H0186	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0188	R023	00:03:08	H0188	H0188	00:03:08	00:03:08	A	中北门	门楣仰角、下缘构造	H0188	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0189	R023	00:03:09	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0190	R023	00:03:10	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0191	R023	00:03:11	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0192	R023	00:03:12	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0193	R023	00:03:13	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0194	R023	00:03:14	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0195	R023	00:03:15	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0196	R023	00:03:16	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0197	R023	00:03:17	H0189	H0197	00:03:09	00:03:17	I	实验区	科研场景	H0189	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0198	R023	00:03:18	H0198	H0202	00:03:18	00:03:22	X	-	自然景观		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0199	R023	00:03:19	H0198	H0202	00:03:18	00:03:22	X	-	自然景观		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0200	R023	00:03:20	H0198	H0202	00:03:18	00:03:22	X	-	自然景观		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0201	R023	00:03:21	H0198	H0202	00:03:18	00:03:22	X	-	自然景观		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0202	R023	00:03:22	H0198	H0202	00:03:18	00:03:22	X	-	自然景观		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0203	R023	00:03:23	H0203	H0204	00:03:23	00:03:24	A	逸夫实验楼	南面偏西入口、林荫与铺地	H0203	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0204	R023	00:03:24	H0203	H0204	00:03:23	00:03:24	A	逸夫实验楼	南面偏西入口、林荫与铺地	H0203	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0205	R023	00:03:25	H0205	H0206	00:03:25	00:03:26	A	逸夫实验楼	南面偏西入口楼名及铭牌布置	H0205	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0206	R023	00:03:26	H0205	H0206	00:03:25	00:03:26	A	逸夫实验楼	南面偏西入口楼名及铭牌布置	H0205	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0207	R023	00:03:27	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0208	R023	00:03:28	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0209	R023	00:03:29	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0210	R023	00:03:30	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0211	R023	00:03:31	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0212	R023	00:03:32	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0213	R023	00:03:33	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0214	R023	00:03:34	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0215	R023	00:03:35	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0216	R023	00:03:36	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0217	R023	00:03:37	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0218	R023	00:03:38	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0219	R023	00:03:39	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0220	R023	00:03:40	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0221	R023	00:03:41	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0222	R023	00:03:42	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0223	R023	00:03:43	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0224	R023	00:03:44	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0225	R023	00:03:45	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0226	R023	00:03:46	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0227	R023	00:03:47	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0228	R023	00:03:48	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0229	R023	00:03:49	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0230	R023	00:03:50	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0231	R023	00:03:51	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0232	R023	00:03:52	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0233	R023	00:03:53	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0234	R023	00:03:54	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0235	R023	00:03:55	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0236	R023	00:03:56	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0237	R023	00:03:57	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0238	R023	00:03:58	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0239	R023	00:03:59	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0240	R023	00:04:00	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0241	R023	00:04:01	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0242	R023	00:04:02	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0243	R023	00:04:03	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0244	R023	00:04:04	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0245	R023	00:04:05	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0246	R023	00:04:06	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0247	R023	00:04:07	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0248	R023	00:04:08	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0249	R023	00:04:09	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0250	R023	00:04:10	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0251	R023	00:04:11	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0252	R023	00:04:12	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0253	R023	00:04:13	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0254	R023	00:04:14	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0255	R023	00:04:15	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0256	R023	00:04:16	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0257	R023	00:04:17	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0258	R023	00:04:18	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0259	R023	00:04:19	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0260	R023	00:04:20	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0261	R023	00:04:21	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0262	R023	00:04:22	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0263	R023	00:04:23	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0264	R023	00:04:24	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0265	R023	00:04:25	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0266	R023	00:04:26	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0267	R023	00:04:27	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0268	R023	00:04:28	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0269	R023	00:04:29	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0270	R023	00:04:30	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0271	R023	00:04:31	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0272	R023	00:04:32	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0273	R023	00:04:33	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0274	R023	00:04:34	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0275	R023	00:04:35	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0276	R023	00:04:36	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0277	R023	00:04:37	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0278	R023	00:04:38	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0279	R023	00:04:39	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0280	R023	00:04:40	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0281	R023	00:04:41	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0282	R023	00:04:42	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0283	R023	00:04:43	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0284	R023	00:04:44	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0285	R023	00:04:45	H0207	H0285	00:03:27	00:04:45	I	实验区	测试实验、仪器访谈	H0207	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0286	R023	00:04:46	H0286	H0286	00:04:46	00:04:46	A	金石坪	立石序列、红基座及后方灯具	H0286	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0287	R023	00:04:47	H0287	H0288	00:04:47	00:04:48	H	东门	70周年临时装置与弧形门柱	H0287	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0288	R023	00:04:48	H0287	H0288	00:04:47	00:04:48	H	东门	70周年临时装置与弧形门柱	H0287	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0289	R023	00:04:49	H0289	H0290	00:04:49	00:04:50	I	教学区	课堂	H0289	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0290	R023	00:04:50	H0289	H0290	00:04:49	00:04:50	I	教学区	课堂	H0289	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0291	R023	00:04:51	H0291	H0291	00:04:51	00:04:51	B	摇篮路	路树白涂与道旗	H0291	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0292	R023	00:04:52	H0292	H0292	00:04:52	00:04:52	A	摇篮石	题字尺度与朝向	H0292	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0293	R023	00:04:53	H0293	H0293	00:04:53	00:04:53	B	摇篮路	草地与主题标语	H0293	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0294	R023	00:04:54	H0294	H0295	00:04:54	00:04:55	A	学19楼	南院入口、连廊和封窗	H0294	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0295	R023	00:04:55	H0294	H0295	00:04:54	00:04:55	A	学19楼	南院入口、连廊和封窗	H0294	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0296	R023	00:04:56	H0296	H0296	00:04:56	00:04:56	X	-	景石局部，位置待核		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0297	R023	00:04:57	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0298	R023	00:04:58	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0299	R023	00:04:59	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0300	R023	00:05:00	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0301	R023	00:05:01	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0302	R023	00:05:02	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0303	R023	00:05:03	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0304	R023	00:05:04	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0305	R023	00:05:05	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0306	R023	00:05:06	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0307	R023	00:05:07	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0308	R023	00:05:08	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0309	R023	00:05:09	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0310	R023	00:05:10	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0311	R023	00:05:11	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0312	R023	00:05:12	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0313	R023	00:05:13	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0314	R023	00:05:14	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0315	R023	00:05:15	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0316	R023	00:05:16	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0317	R023	00:05:17	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0318	R023	00:05:18	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0319	R023	00:05:19	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0320	R023	00:05:20	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0321	R023	00:05:21	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0322	R023	00:05:22	H0297	H0322	00:04:57	00:05:22	X	-	课堂、人物近景与野外混剪		2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0323	R023	00:05:23	H0323	H0323	00:05:23	00:05:23	B	校园绿化	草坪林荫	H0323	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0324	R023	00:05:24	H0324	H0324	00:05:24	00:05:24	B	摇篮路	路中视角，白色挡栏与西段住宅	H0324	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0325	R023	00:05:25	H0325	H0329	00:05:25	00:05:29	A	教5楼	立面、雕塑与轮廓	H0325	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0326	R023	00:05:26	H0325	H0329	00:05:25	00:05:29	A	教5楼	立面、雕塑与轮廓	H0325	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0327	R023	00:05:27	H0325	H0329	00:05:25	00:05:29	A	教5楼	立面、雕塑与轮廓	H0325	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0328	R023	00:05:28	H0325	H0329	00:05:25	00:05:29	A	教5楼	立面、雕塑与轮廓	H0325	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+H0329	R023	00:05:29	H0325	H0329	00:05:25	00:05:29	A	教5楼	立面、雕塑与轮廓	H0325	2026-09-28	https://peking.bjd.com.cn/content/s6ab9c75ee4b0e42f8f00ea44.html
+T0000	R580	00:00:00	T0000	T0002	00:00:00	00:00:02	H	会议中心	旗杆、西南侧立面和红字版本	R312_010	未知	https://hotels.ctrip.com/hotels/455341.html
+T0001	R580	00:00:01	T0000	T0002	00:00:00	00:00:02	H	会议中心	旗杆、西南侧立面和红字版本	R312_010	未知	https://hotels.ctrip.com/hotels/455341.html
+T0002	R580	00:00:02	T0000	T0002	00:00:00	00:00:02	H	会议中心	旗杆、西南侧立面和红字版本	R312_010	未知	https://hotels.ctrip.com/hotels/455341.html
+T0003	R580	00:00:03	T0003	T0004	00:00:03	00:00:04	B	会议中心	入口雨棚、柱列与红灯笼	R312_012	未知	https://hotels.ctrip.com/hotels/455341.html
+T0004	R580	00:00:04	T0003	T0004	00:00:03	00:00:04	B	会议中心	入口雨棚、柱列与红灯笼	R312_012	未知	https://hotels.ctrip.com/hotels/455341.html
+T0005	R580	00:00:05	T0005	T0006	00:00:05	00:00:06	B	会议中心	西门雨棚、顶部框架与房间行列	R312_011	未知	https://hotels.ctrip.com/hotels/455341.html
+T0006	R580	00:00:06	T0005	T0006	00:00:05	00:00:06	B	会议中心	西门雨棚、顶部框架与房间行列	R312_011	未知	https://hotels.ctrip.com/hotels/455341.html
+T0007	R580	00:00:07	T0007	T0008	00:00:07	00:00:08	I	会议中心	餐厅	T0007	未知	https://hotels.ctrip.com/hotels/455341.html
+T0008	R580	00:00:08	T0007	T0008	00:00:07	00:00:08	I	会议中心	餐厅	T0007	未知	https://hotels.ctrip.com/hotels/455341.html
+T0009	R580	00:00:09	T0009	T0010	00:00:09	00:00:10	I	会议中心	吧台	R312_018	未知	https://hotels.ctrip.com/hotels/455341.html
+T0010	R580	00:00:10	T0009	T0010	00:00:09	00:00:10	I	会议中心	吧台	R312_018	未知	https://hotels.ctrip.com/hotels/455341.html
+T0011	R580	00:00:11	T0011	T0012	00:00:11	00:00:12	I	会议中心	客房外窗一侧	T0011	未知	https://hotels.ctrip.com/hotels/455341.html
+T0012	R580	00:00:12	T0011	T0012	00:00:11	00:00:12	I	会议中心	客房外窗一侧	T0011	未知	https://hotels.ctrip.com/hotels/455341.html
+T0013	R580	00:00:13	T0013	T0014	00:00:13	00:00:14	I	会议中心	客房床头一侧	T0013	未知	https://hotels.ctrip.com/hotels/455341.html
+T0014	R580	00:00:14	T0013	T0014	00:00:13	00:00:14	I	会议中心	客房床头一侧	T0013	未知	https://hotels.ctrip.com/hotels/455341.html
+T0015	R580	00:00:15	T0015	T0016	00:00:15	00:00:16	I	会议中心	客房落地窗	T0015	未知	https://hotels.ctrip.com/hotels/455341.html
+T0016	R580	00:00:16	T0015	T0016	00:00:15	00:00:16	I	会议中心	客房落地窗	T0015	未知	https://hotels.ctrip.com/hotels/455341.html
+T0017	R580	00:00:17	T0017	T0018	00:00:17	00:00:18	I	会议中心	客房床头	T0017	未知	https://hotels.ctrip.com/hotels/455341.html
+T0018	R580	00:00:18	T0017	T0018	00:00:17	00:00:18	I	会议中心	客房床头	T0017	未知	https://hotels.ctrip.com/hotels/455341.html
+T0019	R580	00:00:19	T0019	T0021	00:00:19	00:00:21	H	会议中心	西南立面重复	R312_010	未知	https://hotels.ctrip.com/hotels/455341.html
+T0020	R580	00:00:20	T0019	T0021	00:00:19	00:00:21	H	会议中心	西南立面重复	R312_010	未知	https://hotels.ctrip.com/hotels/455341.html
+T0021	R580	00:00:21	T0019	T0021	00:00:19	00:00:21	H	会议中心	西南立面重复	R312_010	未知	https://hotels.ctrip.com/hotels/455341.html
+V0000	R406	00:00:00	V0000	V0001	00:00:00	00:00:01	I	逸夫实验楼	博物馆标识	V0000	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0001	R406	00:00:01	V0000	V0001	00:00:00	00:00:01	I	逸夫实验楼	博物馆标识	V0000	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0002	R406	00:00:02	V0002	V0003	00:00:02	00:00:03	B	迎新区	林荫与临时横幅	V0002	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0003	R406	00:00:03	V0002	V0003	00:00:02	00:00:03	B	迎新区	林荫与临时横幅	V0002	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0004	R406	00:00:04	V0004	V0004	00:00:04	00:00:04	B	迎新区	临时指示牌	V0004	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0005	R406	00:00:05	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0006	R406	00:00:06	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0007	R406	00:00:07	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0008	R406	00:00:08	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0009	R406	00:00:09	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0010	R406	00:00:10	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0011	R406	00:00:11	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0012	R406	00:00:12	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0013	R406	00:00:13	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0014	R406	00:00:14	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0015	R406	00:00:15	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0016	R406	00:00:16	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0017	R406	00:00:17	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0018	R406	00:00:18	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html
+V0019	R406	00:00:19	V0005	V0019	00:00:05	00:00:19	I	逸夫实验楼	入口与恐龙展厅	V0005	2026-08-29	https://xinwen.bjd.com.cn/content/s6a92e183e4b0e45f3fd6aad0.html

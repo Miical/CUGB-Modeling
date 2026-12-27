@@ -1,0 +1,1206 @@
+{
+  "movie_sha256": "83a6551e2eb0f82ac483e3b4e12179beaccd1fa8d28e3395f143dcb21757ee72",
+  "mix_sha256": "6255a75c00560fdb18bd43fecc3cf3788f2a22cf16c718e0c70f112841ca6859",
+  "audio": {
+    "valid_samples": 11748000,
+    "extra_samples": 672,
+    "peak_abs_error": 4.76837158203125e-07,
+    "mean_abs_error": 1.308472405980865e-07,
+    "frame_lag_correlation": [
+      [
+        1,
+        0,
+        0.999999998
+      ],
+      [
+        38,
+        0,
+        0.999999469
+      ],
+      [
+        56,
+        0,
+        0.999999956
+      ],
+      [
+        72,
+        0,
+        0.999999929
+      ],
+      [
+        73,
+        0,
+        0.999999767
+      ],
+      [
+        140,
+        0,
+        0.999999186
+      ],
+      [
+        141,
+        0,
+        0.999998843
+      ],
+      [
+        169,
+        0,
+        0.999969762
+      ],
+      [
+        170,
+        0,
+        0.999994772
+      ],
+      [
+        237,
+        0,
+        0.999995011
+      ],
+      [
+        332,
+        0,
+        0.999999587
+      ],
+      [
+        333,
+        0,
+        0.999999997
+      ],
+      [
+        368,
+        0,
+        0.999997601
+      ],
+      [
+        433,
+        0,
+        0.999999779
+      ],
+      [
+        581,
+        0,
+        0.999999782
+      ],
+      [
+        1177,
+        0,
+        0.999999563
+      ],
+      [
+        1737,
+        0,
+        0.999983817
+      ],
+      [
+        1772,
+        0,
+        0.999989169
+      ],
+      [
+        1930,
+        0,
+        0.999999488
+      ],
+      [
+        2247,
+        0,
+        0.999999804
+      ],
+      [
+        2915,
+        0,
+        0.999975761
+      ],
+      [
+        3210,
+        0,
+        0.999982868
+      ],
+      [
+        3543,
+        0,
+        0.999999869
+      ],
+      [
+        3863,
+        0,
+        0.999999905
+      ],
+      [
+        4197,
+        0,
+        0.999996462
+      ],
+      [
+        4387,
+        0,
+        0.999994962
+      ],
+      [
+        4407,
+        0,
+        0.999993678
+      ],
+      [
+        4468,
+        0,
+        0.999998184
+      ],
+      [
+        4533,
+        0,
+        0.999999582
+      ],
+      [
+        4575,
+        0,
+        0.999999762
+      ],
+      [
+        4635,
+        0,
+        0.999999468
+      ],
+      [
+        4671,
+        0,
+        0.999999655
+      ],
+      [
+        4752,
+        0,
+        0.999999107
+      ],
+      [
+        4834,
+        0,
+        0.999990603
+      ],
+      [
+        4844,
+        0,
+        0.999999044
+      ],
+      [
+        4845,
+        0,
+        0.999978857
+      ],
+      [
+        4878,
+        0,
+        0.999982921
+      ],
+      [
+        4919,
+        0,
+        0.99998705
+      ],
+      [
+        4989,
+        0,
+        0.999995375
+      ],
+      [
+        5078,
+        0,
+        0.999972177
+      ],
+      [
+        5120,
+        0,
+        0.999981701
+      ],
+      [
+        5253,
+        0,
+        0.999986991
+      ],
+      [
+        5348,
+        0,
+        0.99999942
+      ],
+      [
+        5478,
+        0,
+        0.999995991
+      ],
+      [
+        5656,
+        0,
+        0.999999816
+      ],
+      [
+        5664,
+        0,
+        0.999997907
+      ],
+      [
+        5831,
+        0,
+        0.999999196
+      ],
+      [
+        5869,
+        0,
+        0.999997131
+      ],
+      [
+        5870,
+        0,
+        0.999997131
+      ],
+      [
+        5871,
+        0,
+        0.999997131
+      ],
+      [
+        5872,
+        0,
+        0.999997131
+      ],
+      [
+        5873,
+        0,
+        0.999997131
+      ],
+      [
+        5874,
+        0,
+        0.999997131
+      ]
+    ]
+  },
+  "frames": {
+    "1": {
+      "labels": [],
+      "rgb_mean": 0.19144,
+      "rgb_p99": 2.0,
+      "rgb_peak": 9,
+      "luma_mae": 0.075193,
+      "previous_mae": null,
+      "next_mae": 7.806767,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "0": 0.09439,
+        "1": 7.864654
+      },
+      "native_nearest_offset": 0
+    },
+    "38": {
+      "labels": [],
+      "rgb_mean": 0.263396,
+      "rgb_p99": 2.0,
+      "rgb_peak": 22,
+      "luma_mae": 0.089275,
+      "previous_mae": 9.562732,
+      "next_mae": 9.505116,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 9.664567,
+        "0": 0.11797,
+        "1": 9.611896
+      },
+      "native_nearest_offset": 0
+    },
+    "56": {
+      "labels": [],
+      "rgb_mean": 0.284906,
+      "rgb_p99": 2.0,
+      "rgb_peak": 18,
+      "luma_mae": 0.095656,
+      "previous_mae": 10.013711,
+      "next_mae": 10.397268,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 10.11098,
+        "0": 0.125511,
+        "1": 10.494085
+      },
+      "native_nearest_offset": 0
+    },
+    "72": {
+      "labels": [],
+      "rgb_mean": 0.393766,
+      "rgb_p99": 3.0,
+      "rgb_peak": 20,
+      "luma_mae": 0.11071,
+      "previous_mae": 9.160339,
+      "next_mae": 9.336558,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 9.299775,
+        "0": 0.150178,
+        "1": 9.478976
+      },
+      "native_nearest_offset": 0
+    },
+    "73": {
+      "labels": [],
+      "rgb_mean": 0.398876,
+      "rgb_p99": 3.0,
+      "rgb_peak": 20,
+      "luma_mae": 0.109853,
+      "previous_mae": 9.337601,
+      "next_mae": 9.552986,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 9.478438,
+        "0": 0.147957,
+        "1": 9.69802
+      },
+      "native_nearest_offset": 0
+    },
+    "140": {
+      "labels": [],
+      "rgb_mean": 0.761576,
+      "rgb_p99": 6.0,
+      "rgb_peak": 28,
+      "luma_mae": 0.129028,
+      "previous_mae": 13.971921,
+      "next_mae": 13.842184,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 16.06954,
+        "0": 0.198346,
+        "1": 15.98266
+      },
+      "native_nearest_offset": 0
+    },
+    "141": {
+      "labels": [],
+      "rgb_mean": 0.823006,
+      "rgb_p99": 7.0,
+      "rgb_peak": 31,
+      "luma_mae": 0.130795,
+      "previous_mae": 13.844074,
+      "next_mae": 13.84213,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 15.983919,
+        "0": 0.202306,
+        "1": 15.971914
+      },
+      "native_nearest_offset": 0
+    },
+    "169": {
+      "labels": [],
+      "rgb_mean": 0.699739,
+      "rgb_p99": 6.0,
+      "rgb_peak": 26,
+      "luma_mae": 0.124414,
+      "previous_mae": 11.73105,
+      "next_mae": 11.659862,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 14.765773,
+        "0": 0.191738,
+        "1": 14.695112
+      },
+      "native_nearest_offset": 0
+    },
+    "170": {
+      "labels": [],
+      "rgb_mean": 0.814924,
+      "rgb_p99": 7.0,
+      "rgb_peak": 28,
+      "luma_mae": 0.12939,
+      "previous_mae": 11.663542,
+      "next_mae": 11.556952,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 14.695639,
+        "0": 0.198843,
+        "1": 14.576727
+      },
+      "native_nearest_offset": 0
+    },
+    "237": {
+      "labels": [],
+      "rgb_mean": 0.672021,
+      "rgb_p99": 6.0,
+      "rgb_peak": 35,
+      "luma_mae": 0.124275,
+      "previous_mae": 6.845656,
+      "next_mae": 6.811242,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 10.182587,
+        "0": 0.188266,
+        "1": 10.181919
+      },
+      "native_nearest_offset": 0
+    },
+    "332": {
+      "labels": [],
+      "rgb_mean": 0.683411,
+      "rgb_p99": 6.0,
+      "rgb_peak": 29,
+      "luma_mae": 0.123873,
+      "previous_mae": 6.341265,
+      "next_mae": 56.87281,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 11.178433,
+        "0": 0.189193,
+        "1": 58.684819
+      },
+      "native_nearest_offset": 0
+    },
+    "333": {
+      "labels": [],
+      "rgb_mean": 0.55371,
+      "rgb_p99": 7.0,
+      "rgb_peak": 37,
+      "luma_mae": 0.098202,
+      "previous_mae": 56.868324,
+      "next_mae": 3.923457,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 58.68223,
+        "0": 0.139281,
+        "1": 6.316201
+      },
+      "native_nearest_offset": 0
+    },
+    "368": {
+      "labels": [
+        "东门"
+      ],
+      "rgb_mean": 0.470903,
+      "rgb_p99": 6.0,
+      "rgb_peak": 37,
+      "large_change_pixels": 2681,
+      "label_luma_mae": 0.04998,
+      "luma_mae": 0.096335,
+      "previous_mae": 5.102716,
+      "next_mae": 5.254275,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 7.868059,
+        "0": 0.136695,
+        "1": 8.002465
+      },
+      "native_nearest_offset": 0
+    },
+    "433": {
+      "labels": [
+        "东门"
+      ],
+      "rgb_mean": 0.242404,
+      "rgb_p99": 3.0,
+      "rgb_peak": 21,
+      "luma_mae": 0.082515,
+      "previous_mae": 10.591181,
+      "next_mae": 10.773696,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 11.766101,
+        "0": 0.104986,
+        "1": 11.889902
+      },
+      "native_nearest_offset": 0
+    },
+    "581": {
+      "labels": [
+        "冬旭广场"
+      ],
+      "rgb_mean": 0.274667,
+      "rgb_p99": 3.0,
+      "rgb_peak": 26,
+      "large_change_pixels": 4939,
+      "label_luma_mae": 0.05568,
+      "luma_mae": 0.084066,
+      "previous_mae": 3.702847,
+      "next_mae": 3.586867,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 4.968581,
+        "0": 0.1134,
+        "1": 4.867695
+      },
+      "native_nearest_offset": 0
+    },
+    "1177": {
+      "labels": [
+        "教二楼"
+      ],
+      "rgb_mean": 0.602787,
+      "rgb_p99": 6.0,
+      "rgb_peak": 26,
+      "large_change_pixels": 1420,
+      "label_luma_mae": 0.06127,
+      "luma_mae": 0.1101,
+      "previous_mae": 7.844174,
+      "next_mae": 7.785247,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 11.389789,
+        "0": 0.16599,
+        "1": 11.338023
+      },
+      "native_nearest_offset": 0
+    },
+    "1737": {
+      "labels": [
+        "科研楼九层"
+      ],
+      "rgb_mean": 0.184035,
+      "rgb_p99": 2.0,
+      "rgb_peak": 12,
+      "large_change_pixels": 7725,
+      "label_luma_mae": 0.02434,
+      "luma_mae": 0.062677,
+      "previous_mae": 11.653996,
+      "next_mae": 12.052524,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 11.952283,
+        "0": 0.081904,
+        "1": 12.341021
+      },
+      "native_nearest_offset": 0
+    },
+    "1772": {
+      "labels": [],
+      "rgb_mean": 0.172989,
+      "rgb_p99": 2.0,
+      "rgb_peak": 17,
+      "luma_mae": 0.0626,
+      "previous_mae": 16.55176,
+      "next_mae": 17.12949,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 17.037047,
+        "0": 0.078887,
+        "1": 17.594142
+      },
+      "native_nearest_offset": 0
+    },
+    "1930": {
+      "labels": [
+        "淼园"
+      ],
+      "rgb_mean": 0.55148,
+      "rgb_p99": 6.0,
+      "rgb_peak": 31,
+      "large_change_pixels": 2430,
+      "label_luma_mae": 0.06914,
+      "luma_mae": 0.110725,
+      "previous_mae": 20.069035,
+      "next_mae": 20.350208,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 21.747985,
+        "0": 0.158921,
+        "1": 22.07631
+      },
+      "native_nearest_offset": 0
+    },
+    "2247": {
+      "labels": [
+        "南翼楼"
+      ],
+      "rgb_mean": 0.85271,
+      "rgb_p99": 7.0,
+      "rgb_peak": 25,
+      "large_change_pixels": 4029,
+      "label_luma_mae": 0.1102,
+      "luma_mae": 0.134383,
+      "previous_mae": 14.957222,
+      "next_mae": 14.930038,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 19.313095,
+        "0": 0.218337,
+        "1": 19.271923
+      },
+      "native_nearest_offset": 0
+    },
+    "2915": {
+      "labels": [],
+      "rgb_mean": 0.401783,
+      "rgb_p99": 4.0,
+      "rgb_peak": 24,
+      "luma_mae": 0.08946,
+      "previous_mae": 3.990617,
+      "next_mae": 3.86132,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 5.845217,
+        "0": 0.117314,
+        "1": 5.591818
+      },
+      "native_nearest_offset": 0
+    },
+    "3210": {
+      "labels": [
+        "学院路校区"
+      ],
+      "rgb_mean": 0.722244,
+      "rgb_p99": 6.0,
+      "rgb_peak": 26,
+      "large_change_pixels": 4183,
+      "label_luma_mae": 0.14726,
+      "luma_mae": 0.128657,
+      "previous_mae": 3.007454,
+      "next_mae": 2.970702,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 5.945125,
+        "0": 0.202393,
+        "1": 5.901881
+      },
+      "native_nearest_offset": 0
+    },
+    "3543": {
+      "labels": [],
+      "rgb_mean": 0.816528,
+      "rgb_p99": 8.0,
+      "rgb_peak": 37,
+      "luma_mae": 0.116296,
+      "previous_mae": 15.932577,
+      "next_mae": 16.155439,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 18.997715,
+        "0": 0.182702,
+        "1": 19.182366
+      },
+      "native_nearest_offset": 0
+    },
+    "3863": {
+      "labels": [
+        "地大餐饮中心"
+      ],
+      "rgb_mean": 0.393929,
+      "rgb_p99": 4.0,
+      "rgb_peak": 31,
+      "luma_mae": 0.097346,
+      "previous_mae": 8.675255,
+      "next_mae": 8.862678,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 10.800271,
+        "0": 0.135368,
+        "1": 10.998648
+      },
+      "native_nearest_offset": 0
+    },
+    "4197": {
+      "labels": [
+        "南侧家属区"
+      ],
+      "rgb_mean": 0.437674,
+      "rgb_p99": 3.0,
+      "rgb_peak": 15,
+      "large_change_pixels": 4110,
+      "label_luma_mae": 0.04574,
+      "luma_mae": 0.109298,
+      "previous_mae": 10.596783,
+      "next_mae": 10.479422,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 11.943034,
+        "0": 0.15119,
+        "1": 11.832677
+      },
+      "native_nearest_offset": 0
+    },
+    "4387": {
+      "labels": [
+        "南门"
+      ],
+      "rgb_mean": 0.48772,
+      "rgb_p99": 5.0,
+      "rgb_peak": 26,
+      "large_change_pixels": 37,
+      "label_luma_mae": 0.13514,
+      "luma_mae": 0.102477,
+      "previous_mae": 6.702971,
+      "next_mae": 6.861852,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 7.981237,
+        "0": 0.141943,
+        "1": 8.116739
+      },
+      "native_nearest_offset": 0
+    },
+    "4407": {
+      "labels": [
+        "南门"
+      ],
+      "rgb_mean": 0.537495,
+      "rgb_p99": 6.0,
+      "rgb_peak": 40,
+      "large_change_pixels": 1239,
+      "label_luma_mae": 0.0573,
+      "luma_mae": 0.098958,
+      "previous_mae": 14.735301,
+      "next_mae": 14.027947,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 15.92984,
+        "0": 0.14451,
+        "1": 15.233869
+      },
+      "native_nearest_offset": 0
+    },
+    "4468": {
+      "labels": [
+        "西操场"
+      ],
+      "rgb_mean": 0.489905,
+      "rgb_p99": 4.0,
+      "rgb_peak": 23,
+      "luma_mae": 0.141767,
+      "previous_mae": 6.325548,
+      "next_mae": 6.382878,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 7.174174,
+        "0": 0.19089,
+        "1": 7.240619
+      },
+      "native_nearest_offset": 0
+    },
+    "4533": {
+      "labels": [
+        "西操场"
+      ],
+      "rgb_mean": 0.536843,
+      "rgb_p99": 4.0,
+      "rgb_peak": 27,
+      "large_change_pixels": 11132,
+      "label_luma_mae": 0.11328,
+      "luma_mae": 0.12358,
+      "previous_mae": 10.841528,
+      "next_mae": 10.973488,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 12.561866,
+        "0": 0.174944,
+        "1": 12.65796
+      },
+      "native_nearest_offset": 0
+    },
+    "4575": {
+      "labels": [],
+      "rgb_mean": 0.446156,
+      "rgb_p99": 4.0,
+      "rgb_peak": 21,
+      "luma_mae": 0.113665,
+      "previous_mae": 12.834529,
+      "next_mae": 12.79,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 13.93935,
+        "0": 0.155389,
+        "1": 13.860411
+      },
+      "native_nearest_offset": 0
+    },
+    "4635": {
+      "labels": [
+        "教学区上空"
+      ],
+      "rgb_mean": 0.361353,
+      "rgb_p99": 3.0,
+      "rgb_peak": 15,
+      "large_change_pixels": 2521,
+      "label_luma_mae": 0.09004,
+      "luma_mae": 0.105872,
+      "previous_mae": 9.991235,
+      "next_mae": 9.905371,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 10.839035,
+        "0": 0.141018,
+        "1": 10.736754
+      },
+      "native_nearest_offset": 0
+    },
+    "4671": {
+      "labels": [
+        "教学区上空"
+      ],
+      "rgb_mean": 0.402822,
+      "rgb_p99": 3.0,
+      "rgb_peak": 17,
+      "large_change_pixels": 2324,
+      "label_luma_mae": 0.04045,
+      "luma_mae": 0.10571,
+      "previous_mae": 7.63196,
+      "next_mae": 7.544506,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 8.593261,
+        "0": 0.143437,
+        "1": 8.535125
+      },
+      "native_nearest_offset": 0
+    },
+    "4752": {
+      "labels": [],
+      "rgb_mean": 0.485758,
+      "rgb_p99": 4.0,
+      "rgb_peak": 28,
+      "luma_mae": 0.11365,
+      "previous_mae": 6.377176,
+      "next_mae": 6.357662,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 7.49547,
+        "0": 0.163139,
+        "1": 7.454709
+      },
+      "native_nearest_offset": 0
+    },
+    "4834": {
+      "labels": [],
+      "rgb_mean": 0.24286,
+      "rgb_p99": 4.0,
+      "rgb_peak": 33,
+      "luma_mae": 0.055656,
+      "previous_mae": 10.787623,
+      "next_mae": 10.794946,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 10.943183,
+        "0": 0.083025,
+        "1": 10.945188
+      },
+      "native_nearest_offset": 0
+    },
+    "4844": {
+      "labels": [],
+      "rgb_mean": 0.207307,
+      "rgb_p99": 4.0,
+      "rgb_peak": 31,
+      "luma_mae": 0.047616,
+      "previous_mae": 8.401875,
+      "next_mae": 45.555183,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 8.551757,
+        "0": 0.069276,
+        "1": 45.663914
+      },
+      "native_nearest_offset": 0
+    },
+    "4845": {
+      "labels": [],
+      "rgb_mean": 0.212098,
+      "rgb_p99": 4.0,
+      "rgb_peak": 36,
+      "luma_mae": 0.051474,
+      "previous_mae": 45.556435,
+      "next_mae": 0.895478,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 45.66403,
+        "0": 0.076548,
+        "1": 1.202777
+      },
+      "native_nearest_offset": 0
+    },
+    "4878": {
+      "labels": [],
+      "rgb_mean": 0.223175,
+      "rgb_p99": 4.0,
+      "rgb_peak": 44,
+      "luma_mae": 0.046289,
+      "previous_mae": 54.56852,
+      "next_mae": 4.299606,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 54.670071,
+        "0": 0.069687,
+        "1": 4.559041
+      },
+      "native_nearest_offset": 0
+    },
+    "4919": {
+      "labels": [
+        "攀岩场"
+      ],
+      "rgb_mean": 0.213431,
+      "rgb_p99": 4.0,
+      "rgb_peak": 33,
+      "large_change_pixels": 8105,
+      "label_luma_mae": 0.02011,
+      "luma_mae": 0.052222,
+      "previous_mae": 2.039591,
+      "next_mae": 2.048002,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 2.466271,
+        "0": 0.071846,
+        "1": 2.473904
+      },
+      "native_nearest_offset": 0
+    },
+    "4989": {
+      "labels": [
+        "攀岩场"
+      ],
+      "rgb_mean": 0.136257,
+      "rgb_p99": 2.0,
+      "rgb_peak": 17,
+      "large_change_pixels": 7506,
+      "label_luma_mae": 0.07487,
+      "luma_mae": 0.036366,
+      "previous_mae": 46.580517,
+      "next_mae": 5.988704,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 46.668513,
+        "0": 0.05003,
+        "1": 6.211199
+      },
+      "native_nearest_offset": 0
+    },
+    "5078": {
+      "labels": [],
+      "rgb_mean": 0.659203,
+      "rgb_p99": 6.0,
+      "rgb_peak": 23,
+      "luma_mae": 0.125833,
+      "previous_mae": 3.265687,
+      "next_mae": 2.949213,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 5.313549,
+        "0": 0.178596,
+        "1": 4.978181
+      },
+      "native_nearest_offset": 0
+    },
+    "5120": {
+      "labels": [
+        "西操场"
+      ],
+      "rgb_mean": 0.510469,
+      "rgb_p99": 6.0,
+      "rgb_peak": 32,
+      "large_change_pixels": 5562,
+      "label_luma_mae": 0.05663,
+      "luma_mae": 0.099676,
+      "previous_mae": 6.301227,
+      "next_mae": 6.290116,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 7.86212,
+        "0": 0.151303,
+        "1": 7.854239
+      },
+      "native_nearest_offset": 0
+    },
+    "5253": {
+      "labels": [
+        "东西操场"
+      ],
+      "rgb_mean": 0.614811,
+      "rgb_p99": 5.0,
+      "rgb_peak": 20,
+      "large_change_pixels": 632,
+      "label_luma_mae": 0.00475,
+      "luma_mae": 0.114622,
+      "previous_mae": 5.114637,
+      "next_mae": 5.114444,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 6.472532,
+        "0": 0.175339,
+        "1": 6.504711
+      },
+      "native_nearest_offset": 0
+    },
+    "5348": {
+      "labels": [
+        "秋时广场"
+      ],
+      "rgb_mean": 0.193236,
+      "rgb_p99": 2.0,
+      "rgb_peak": 21,
+      "luma_mae": 0.069606,
+      "previous_mae": 8.591813,
+      "next_mae": 8.824853,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 9.776565,
+        "0": 0.087284,
+        "1": 9.987771
+      },
+      "native_nearest_offset": 0
+    },
+    "5478": {
+      "labels": [
+        "摇篮路"
+      ],
+      "rgb_mean": 0.218349,
+      "rgb_p99": 2.0,
+      "rgb_peak": 22,
+      "large_change_pixels": 533,
+      "label_luma_mae": 0.01689,
+      "luma_mae": 0.066512,
+      "previous_mae": 5.227376,
+      "next_mae": 5.234614,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 6.173856,
+        "0": 0.086483,
+        "1": 6.181247
+      },
+      "native_nearest_offset": 0
+    },
+    "5656": {
+      "labels": [],
+      "rgb_mean": 0.243021,
+      "rgb_p99": 4.0,
+      "rgb_peak": 24,
+      "luma_mae": 0.064035,
+      "previous_mae": 1.142215,
+      "next_mae": 1.142238,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 1.595014,
+        "0": 0.083921,
+        "1": 1.594197
+      },
+      "native_nearest_offset": 0
+    },
+    "5664": {
+      "labels": [],
+      "rgb_mean": 0.522473,
+      "rgb_p99": 5.0,
+      "rgb_peak": 18,
+      "luma_mae": 0.111998,
+      "previous_mae": 79.203995,
+      "next_mae": 6.87885,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 79.780524,
+        "0": 0.154427,
+        "1": 8.782033
+      },
+      "native_nearest_offset": 0
+    },
+    "5831": {
+      "labels": [],
+      "rgb_mean": 0.460142,
+      "rgb_p99": 4.0,
+      "rgb_peak": 21,
+      "luma_mae": 0.112569,
+      "previous_mae": 2.895239,
+      "next_mae": 2.836134,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 4.796131,
+        "0": 0.157663,
+        "1": 4.74909
+      },
+      "native_nearest_offset": 0
+    },
+    "5869": {
+      "labels": [],
+      "rgb_mean": 0.476976,
+      "rgb_p99": 4.0,
+      "rgb_peak": 22,
+      "luma_mae": 0.112847,
+      "previous_mae": 0.63821,
+      "next_mae": 0.575008,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 1.111654,
+        "0": 0.156767,
+        "1": 1.029504
+      },
+      "native_nearest_offset": 0
+    },
+    "5870": {
+      "labels": [],
+      "rgb_mean": 0.474256,
+      "rgb_p99": 4.0,
+      "rgb_peak": 22,
+      "luma_mae": 0.112153,
+      "previous_mae": 0.573634,
+      "next_mae": 0.518642,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 1.028487,
+        "0": 0.15655,
+        "1": 0.934321
+      },
+      "native_nearest_offset": 0
+    },
+    "5871": {
+      "labels": [],
+      "rgb_mean": 0.473068,
+      "rgb_p99": 4.0,
+      "rgb_peak": 21,
+      "luma_mae": 0.113773,
+      "previous_mae": 0.518704,
+      "next_mae": 0.515123,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 0.934394,
+        "0": 0.156695,
+        "1": 0.885432
+      },
+      "native_nearest_offset": 0
+    },
+    "5872": {
+      "labels": [],
+      "rgb_mean": 0.476417,
+      "rgb_p99": 4.0,
+      "rgb_peak": 22,
+      "luma_mae": 0.113248,
+      "previous_mae": 0.51338,
+      "next_mae": 0.440903,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 0.885083,
+        "0": 0.156868,
+        "1": 0.766613
+      },
+      "native_nearest_offset": 0
+    },
+    "5873": {
+      "labels": [],
+      "rgb_mean": 0.468567,
+      "rgb_p99": 4.0,
+      "rgb_peak": 21,
+      "luma_mae": 0.113403,
+      "previous_mae": 0.441412,
+      "next_mae": 0.439421,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 0.766643,
+        "0": 0.156077,
+        "1": 0.762331
+      },
+      "native_nearest_offset": 0
+    },
+    "5874": {
+      "labels": [],
+      "rgb_mean": 0.464896,
+      "rgb_p99": 4.0,
+      "rgb_peak": 20,
+      "luma_mae": 0.11189,
+      "previous_mae": 0.436998,
+      "next_mae": null,
+      "nearest_offset": 0,
+      "native_mae_by_offset": {
+        "-1": 0.761759,
+        "0": 0.155315
+      },
+      "native_nearest_offset": 0
+    }
+  },
+  "proxy": false
+}

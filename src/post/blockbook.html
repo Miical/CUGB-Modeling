@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Miical">
+<title>学院路二十九号 · 校园模型册</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f3eb;--ink:#163a38;--pine:#174e48;--quiet:#506963;--wire:#ced3c9;--rust:#974b34;font:16px/1.66 system-ui,"Noto Sans CJK SC",sans-serif;background:var(--paper);color:var(--ink)}
+body,h1,h2,h3,p,ul,figure,dl,dd{margin:0}main{max-width:1650px;margin:auto;padding:28px clamp(18px,4vw,72px) 36px}
+header,nav,.actions,.buttons,.unit,.caption{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-top:4px solid var(--ink);padding:18px 0 24px}
+h1,h2,#count{font-family:"Noto Serif CJK SC","Songti SC",serif;font-weight:650;line-height:1.36}
+h1{font-size:clamp(1.7rem,2.45vw,2.6rem);letter-spacing:.055em}h2{font-size:clamp(1.55rem,2.2vw,2.4rem)}
+.eyebrow,dt,small,#where{font-size:.86rem;color:var(--quiet)}.eyebrow{letter-spacing:.18em;margin-bottom:4px}
+.title{display:flex;align-items:center;gap:18px}
+svg{width:64px;display:block}
+nav{gap:22px;font-size:.92rem}
+a{color:var(--pine);text-decoration-color:#a4b1a5;text-underline-offset:4px}a:hover{color:var(--rust)}
+input,button,select{font:inherit;color:inherit;border-radius:3px}button,select{cursor:pointer}
+button{border:0;background:none;padding:0}button:hover,.choice{color:var(--rust)}
+:focus-visible{outline:3px solid #cc742b;outline-offset:1px}
+.button,select,#find{border:1px solid #98aca0;background:none;padding:8px 14px;font-size:.9rem;text-decoration:none;line-height:1.6;border-radius:3px}
+.button:hover,.choice{background:#e1e6dc;color:var(--pine)}
+.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.primary:hover{background:#285955;color:white}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,.79fr) minmax(332px,1.01fr);align-items:stretch}
+.grid{gap:clamp(21px,2.2vw,39px)}
+article{align-self:start;padding:14px 0}
+figure{margin:0}
+.picture{display:block;position:relative;aspect-ratio:1;background:#e6e2d9;overflow:hidden}
+.picture img{width:100%;height:100%;object-fit:contain;display:block}
+#number{position:absolute;top:18px;left:19px;background:var(--ink);color:#faf6e9;font:500 14px/2 ui-monospace,monospace;padding:0 11px;border-radius:1px}
+.caption{font-size:.85rem;color:var(--quiet);padding:13px 0;gap:8px}
+.caption a{font-size:.92rem}
+.buttons{justify-content:start;gap:9px}
+.buttons .button{padding:6px 11px}
+#kind{color:var(--rust);font-size:.9rem;letter-spacing:.1em;margin-bottom:12px}
+#subtitle{margin-top:5px;color:var(--quiet)}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;border-block:1px solid var(--wire);padding:17px 0;margin:18px 0}
+dd{font:1.45rem/1.35 Georgia,serif;font-variant-numeric:tabular-nums}
+.copyzone{padding:14px;background:#e8e9df}
+#col{display:block;border:0;background:none;font:600 .95rem/1.7 system-ui,sans-serif;word-break:break-word;user-select:all}
+#copy{font-size:.85rem;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+#details{font-size:.91rem}
+#details p{margin-top:.5em;line-height:1.75}
+#details h3{border-top:1px solid var(--wire);margin:17px 0 9px;padding-top:13px;font-size:.94rem;font-weight:600}
+#details .buttons{margin:12px 0 0}
+.source{margin-top:14px;font-size:.85rem}
+aside{border-left:1px solid var(--wire);padding-left:clamp(13px,1.7vw,30px);height:clamp(540px,75vh,890px);display:flex;flex-direction:column}
+.actions{gap:8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,.71fr)}
+.actions input,.actions select{width:100%;min-width:0}
+#find::placeholder{color:#677a70}
+#where{margin:10px 0 12px;display:flex;align-items:center;justify-content:space-between}
+#count{font-size:1.1rem;font-variant-numeric:tabular-nums}
+#books{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:4px 8px 6px 3px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;gap:12px}
+.tile{display:flex;flex-direction:column;gap:4px;text-align:left;line-height:1.44;font-size:.82rem;border-radius:0;overflow-wrap:anywhere}
+.tile img{width:100%;aspect-ratio:1;display:block}
+.tile[aria-pressed=true] img{outline:3px solid var(--pine);outline-offset:-3px}
+.tile[aria-pressed=true]{color:var(--pine);font-weight:700}
+.tile span{padding:1px 0}
+.tile b{font-weight:inherit;font-size:.72rem;letter-spacing:.05em;color:var(--quiet);display:block}
+.tile[aria-pressed=true] b{color:var(--rust)}
+footer{border-top:1px solid var(--wire);margin-top:28px;padding-top:18px;font-size:.9rem;display:grid;grid-template-columns:1fr 1fr;gap:3vw;color:var(--quiet)}
+footer h3{font-size:.97rem;color:var(--ink);margin-bottom:5px}
+footer p+p{margin-top:.5em}
+[hidden]{display:none!important}
+@media(max-width:1260px){#books{grid-template-columns:1fr 1fr}header{padding-bottom:18px}.grid{grid-template-columns:1fr .92fr .85fr}.buttons{gap:6px}main{padding-inline:3vw}.caption{font-size:.8rem}aside{height:clamp(555px,76vh,730px)}nav{gap:13px}}
+@media(max-width:1050px){.grid{grid-template-columns:1fr 1fr}aside{grid-column:1/-1;grid-row:2;height:545px;padding:16px 0 0;border-left:0;border-top:1px solid var(--wire)}article{padding:0}#books{grid-template-columns:repeat(6,minmax(0,1fr))}.actions{max-width:580px}footer{gap:26px}}
+@media(max-width:640px){main{padding:14px 5vw 20px}.eyebrow{font-size:.77rem}h1{font-size:1.54rem}.title{gap:13px}svg{width:50px}header{gap:14px;padding:13px 0}nav{font-size:.83rem;gap:11px}nav .button{padding:5px 9px;font-size:.83rem}.grid{display:flex;flex-direction:column;gap:13px}aside{height:60vh;width:100%}#books{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#kind{margin-bottom:1px}article{width:100%}.caption{padding:10px 0 6px}dl{grid-template-columns:1fr 1fr 1fr 1fr;gap:6px;margin:13px 0;padding:10px 0}dt{font-size:.77rem}dd{font-size:1.14rem}footer{display:block}footer section+section{margin-top:15px}.unit{gap:5px}}
+@media(prefers-reduced-motion:no-preference){.tile img,.button{transition:filter .17s ease,background .17s ease}.tile:hover img{filter:brightness(1.045)}}
+</style>
+<main>
+<header>
+<div class="title">
+<svg viewBox="0 0 70 68" aria-hidden="true" fill="none" stroke="#1a4843" stroke-linejoin="round" stroke-width="1.5">
+<path d="M3 30 35 11 67 30V46L35 65 3 46ZM3 30 35 49 67 30M35 49V65M3 35 35 54 67 35M3 41 35 60 67 41"/>
+<path fill="#f5f3eb" d="M18 23 44 8 55 14V27L29 42 18 36ZM18 23 29 29 55 14M29 29V42"/>
+<path stroke="#a05534" stroke-width="2.5" d="M33 30 51 20M33 35 51 25"/>
+<path d="M21 28V33L25 35V30Z"/>
+</svg>
+<div><p class="eyebrow">中国地质大学（北京） · 学院路校区</p><h1>校园模型册</h1></div>
+</div>
+<nav aria-label="打开文件"><a href="../../index.html">影片</a><a href="../atlas/index.html">逐栋看校园</a><a href="../verification/blocks.tsv">集合清单</a><a class="button primary" href="../../CUGB-Collections.blend" download>下载模型库</a></nav>
+</header>
+<noscript>要按地点浏览，请开启本地脚本。也可直接在 Blender 中追加模型库内的集合。</noscript>
+<div class="grid">
+<figure id="selected">
+<a class="picture" id="original" target="_blank" rel="noopener"><img id="display" alt=""><span id="number"></span></a>
+<figcaption class="caption">
+<div class="buttons"><button class="button" id="prev" aria-label="上一个模型">← 上一个</button><button class="button" id="next" aria-label="下一个模型">下一个 →</button></div>
+<a id="picture" target="_blank" rel="noopener">看原图 ↗</a>
+</figcaption>
+<p class="eyebrow">独立取景　/　各图比例不同</p>
+</figure>
+<article aria-live="polite" aria-atomic="true">
+<p id="kind"></p><h2 id="name"></h2><p id="subtitle"></p>
+<dl>
+<div><dt>对象</dt><dd id="objs"></dd></div><div><dt>独立网格</dt><dd id="meshes"></dd></div><div><dt>材质</dt><dd id="mats"></dd></div><div><dt>文字</dt><dd id="text"></dd></div>
+</dl>
+<section class="copyzone">
+<div class="unit"><small>Blender 集合名</small><button id="copy">复制名称</button></div>
+<span id="col"></span>
+</section>
+<p class="source">建模代码　<a id="module"></a></p>
+<div id="details"></div>
+</article>
+<aside aria-label="模型目录" id="browse">
+<div class="actions">
+<input type="search" autocomplete="off" placeholder="搜楼名、编号或用途" id="find" aria-label="搜索模型">
+<select id="group" aria-label="筛选类型"><option value="">全部类型</option></select>
+</div>
+<div id="where"><span id="count" aria-live="polite"></span><button id="clear">显示全部</button></div>
+<p id="empty" hidden>没有找到匹配的地点。请试试更短的词或组号。</p>
+<div id="books"></div>
+</aside>
+</div>
+<footer>
+<section><h3>怎样单独编辑一处地点</h3><p>在 Blender 4.5 中选择「文件 → 追加」，进入 <b>CUGB-Collections.blend → Collection</b>，用上面的集合名查找。直接追加会保留校园坐标。选中对象后按小键盘句号可定位。</p><p>在资产浏览器中拖入集合实例时，落点取平面包围盒的中心。要修改单个构件，可关闭「作为实例」再添加。</p></section>
+<section><h3>读图说明</h3><p>模型库按 90 组校内对象整理，包含校门、共楼空间、室外地点与施工区域。独立取景采用统一底面和棚灯。道路、树木、人物和邻楼请在<a href="../../CUGB-Campus.blend">校园工程</a>中查看。</p><p>组号只在此项目内使用。位置与用途以<a href="../AUDIT.md">重建记录</a>为准。© OpenStreetMap contributors · ODbL 1.0</p></section>
+</footer>
+</main>
+<script>
+'use strict';
+const all=/* entries */;
+const at=id=>document.getElementById(id);
+const text=(id,t)=>{at(id).textContent=t};
+let current=null, shown=all, selectedTile=null;
+function targetHash(){
+ try{return decodeURIComponent(location.hash.slice(1))}catch(e){return ''}
+}
+function image(it){return encodeURIComponent(it.code)+'.png'}
+function link(parent,href,label){
+ const e=document.createElement('a');e.href=href;e.textContent=label;e.className='button';parent.append(e)
+}
+function render(it,{locate=true,replace=true,fromGrid=false}={}){
+ if(!it)return;
+ current=it;
+ if(replace&&location.hash.slice(1)!==encodeURIComponent(it.code)){
+   try{history.replaceState(null,'','#'+encodeURIComponent(it.code))}catch(e){}
+ }
+ const p=it.display.split(' · ');
+ text('number','№  '+it.code);
+ text('kind',it.kind);
+ text('name',p[0]);text('subtitle',p.slice(1).join(' · '));
+ text('objs',it.objects.toLocaleString('zh-CN'));text('meshes',it.unique);text('mats',it.materials);text('text',it.text);
+ at('display').alt=it.display+' · 单独取景';at('display').src=image(it);
+ at('original').href=at('picture').href=image(it);
+ text('col',it.col);text('copy','复制名称');
+ at('module').href='../../src/'+it.module;text('module',it.module);
+ const d=at('details');d.replaceChildren();
+ for(const w of it.appearances){
+   const h=document.createElement('h3'), desc=document.createElement('p'), nav=document.createElement('div');
+   nav.className='buttons';
+   h.textContent=(w.title||'正片记录')+'　·　'+w.status+(w.shots?'　'+w.shots+' 镜':'');
+   desc.textContent=w.desc;d.append(h,desc,nav);
+   link(nav,'../atlas/index.html#'+encodeURIComponent(w.key),'查方位与资料');
+   if(w.frame)link(nav,'../../index.html#frame-'+w.frame,'看片中位置');
+ }
+ if(selectedTile)selectedTile.setAttribute('aria-pressed','false');
+ selectedTile=Array.from(at('books').children).find(x=>x.dataset.code===it.code);
+ if(selectedTile){
+   selectedTile.setAttribute('aria-pressed','true');
+   if(locate){
+     const b=at('books'),t=selectedTile.getBoundingClientRect(),r=b.getBoundingClientRect();
+     if(t.top<r.top||t.bottom>r.bottom)b.scrollTop+=t.top-r.top-12
+   }
+ }
+ if(fromGrid&&matchMedia('(max-width:1050px)').matches)at('selected').scrollIntoView({block:'start'})
+}
+function filter(preferred){
+ const needle=at('find').value.trim().toLowerCase().split(/\s+/);
+ shown=all.filter(it=>(!at('group').value||at('group').value===it.section)&&
+    needle.every(q=>[it.code,it.col,it.kind,it.display,it.module,...it.appearances.map(a=>a.title+' '+a.short)].join(' ').toLowerCase().includes(q)));
+ const b=at('books');b.replaceChildren();b.scrollTop=0;
+ for(const it of shown){
+   const btn=document.createElement('button'),im=document.createElement('img'),name=document.createElement('span'),no=document.createElement('b');
+   btn.type='button';btn.className='tile';btn.dataset.code=it.code;btn.setAttribute('aria-pressed','false');
+   im.src=image(it);im.alt='';im.loading='lazy';name.textContent=it.display.split(' · ')[0];no.textContent=it.code;
+   name.append(no);btn.append(im,name);btn.addEventListener('click',()=>render(it,{locate:false,fromGrid:true}));b.append(btn)
+ }
+ text('count',shown.length+' / '+all.length+' 组');
+ at('empty').hidden=shown.length>0;
+ at('prev').disabled=at('next').disabled=shown.length<2;
+ render(shown.includes(preferred)?preferred:shown[0]);
+}
+function move(n){
+ if(shown.length<2)return;
+ render(shown[(shown.indexOf(current)+n+shown.length)%shown.length])
+}
+function go(){
+ const key=targetHash(), initial=all.find(x=>x.code===key)||all.find(x=>x.code==='229')||all[0];
+ at('group').value='';at('find').value=''; filter(initial)
+}
+for(const key of new Set(all.map(x=>x.section)))at('group').add(new Option(key,key));
+at('next').onclick=()=>move(1);at('prev').onclick=()=>move(-1);
+at('find').oninput=at('group').onchange=()=>filter(current);
+at('clear').onclick=()=>{at('group').value='';at('find').value='';filter(current)};
+at('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(current.col);text('copy','已复制')}
+ catch(e){const s=getSelection(),r=document.createRange();r.selectNodeContents(at('col'));s.removeAllRanges();s.addRange(r);text('copy','已选中，可手动复制')}
+};
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}
+});
+window.addEventListener('hashchange',go);go();
+</script>
+</html>

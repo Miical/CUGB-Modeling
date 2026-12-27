@@ -1,0 +1,50 @@
+{
+  "offline_book": {
+    "assets": 90,
+    "objects": 9668,
+    "linked_observations": 98,
+    "shape": [
+      768,
+      768
+    ],
+    "widths": [
+      1520,
+      1260,
+      1150,
+      1051,
+      1024,
+      861,
+      650,
+      390,
+      320
+    ],
+    "offline": true,
+    "runtime_errors": []
+  },
+  "application": "Blender 4.5.9 LTS",
+  "library_sha256": "739e78acefd00bfb32ab3d70575633d48855b4a64abacc0826c50a02145b0679",
+  "table_sha256": "4d06d83e025819b42f4b7c5dc32b22d37cc7e0bab244d6a4ffdd523fa7a8b475",
+  "append": [
+    "PASS 90 collections 9668 objects 743 meshes 545 materials 5 fonts 0 images"
+  ],
+  "collections": 90,
+  "reopened_local_collections": true,
+  "panels_checked": true,
+  "thumbnail_sizes": [
+    "256×256"
+  ],
+  "original_coordinates": true,
+  "scope": "Named architectural object hierarchies only. Context, surface dressing and historic alternatives are in the main file.",
+  "index_sha256": "4ae192df0ecb3e23f32d233fe18d1a6f4c7a87ffeaa4862adcc0ebcb92c6194b",
+  "source_sha256": "0cb65ef70219761ce779a1f10a20540217d0bd8bdae83eb316ead31984d600ef",
+  "metadata_revision": {
+    "shot": 58,
+    "updated_groups": [
+      "300",
+      "1035"
+    ],
+    "unchanged_asset_fingerprints": 90
+  },
+  "author": "Miical",
+  "credit_scope": "All 90 asset collections, including the Asset Browser author field."
+}

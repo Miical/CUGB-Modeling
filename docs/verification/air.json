@@ -1,0 +1,699 @@
+{
+  "blend": "0cb65ef70219761ce779a1f10a20540217d0bd8bdae83eb316ead31984d600ef",
+  "code": {
+    "survey/visibility.cpp": "93c5e96886f06ca4e173dca8d662b80142899e175dc988ecf0a477c9a317124e",
+    "survey/sight.py": "74397e4b34a6c66cf6796d07b36ea430cce38845d383cb24961a7992faf76aac",
+    "post/aerial.cpp": "eca9ed491684d823036c7bac9454964d8e0595d4c314ea506800630b13e25bd3",
+    "post/airpass.py": "f03f38d9b7e8610ff2a3be863ae75c8901c72821ad81a4c25d707c6576bdfbcf",
+    "post/grade.py": "8fc928203f52d165df9154ad53dd7339d1d4d9eb4a7151b8914bddece4f34df7",
+    "post/printlight.cpp": "62c4d8477789bd9aae553400f124063da37942b48c1cbf20ebd46e61793b239b"
+  },
+  "compiled": {
+    "air.so": "3e4cca15313100c2630c567121de2897fd2a34e1f186172107b06d68673a4a10",
+    "wet.so": "1a14b3c06185a42c9e3db61dce726b5b40762ba9247ce7a3de9dbaba7f50c2f2"
+  },
+  "shots": [
+    {
+      "shot": 4,
+      "first": 170,
+      "last": 332,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8933939933776855,
+        -0.3762824237346649,
+        0.2454766035079956
+      ],
+      "maps_sha256": "9db3259c61420fa9c3ce523836937ae3569aafbf7f9b6e277c4817ad70cac724",
+      "rays_sha256": "2c2ba246d2ef9765203c96e41690c5b02b7699d8d92f0f679d75cfe307d796fd"
+    },
+    {
+      "shot": 5,
+      "first": 333,
+      "last": 418,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8637635111808777,
+        -0.43631836771965027,
+        0.252069354057312
+      ],
+      "maps_sha256": "3ed6ed5629b4bbf914d2702cb3cbc9ac62c3fa320a1aa77b103472601d290256",
+      "rays_sha256": "db1754ec009f82cf0cef5097d85a99fbef7558b84606e2a4d1d8729c325077e5"
+    },
+    {
+      "shot": 6,
+      "first": 419,
+      "last": 469,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8712467551231384,
+        -0.42117711901664734,
+        0.2520693242549896
+      ],
+      "maps_sha256": "3b6b4da621fd6ff85793e0930057846e9f6847616fd0b34c7d485c0c638aede8",
+      "rays_sha256": "7209583865ed577463518ac953d28857d3fbb71770dfa83198a62d34d483dab8"
+    },
+    {
+      "shot": 7,
+      "first": 470,
+      "last": 537,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.877754807472229,
+        -0.4074402451515198,
+        0.252069354057312
+      ],
+      "maps_sha256": "fc90ddb90810301163f88aa9dfd1ccf1e43df8088d6591393b0e3291eb218a7e",
+      "rays_sha256": "a297a7b1445aebfa13ac1be93e8f0219f4f2442c84e94776fad889c4fe72feb9"
+    },
+    {
+      "shot": 8,
+      "first": 538,
+      "last": 609,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8821172118186951,
+        -0.40107467770576477,
+        0.24699902534484863
+      ],
+      "maps_sha256": "ad6d0ba69f01869a47e5b6b6a00824ee68ff0de517caf562e2af53b14059d801",
+      "rays_sha256": "cda1571dc6d337396cc2d2593594449deb9caa6c26dafc3d06766e790f21aba3"
+    },
+    {
+      "shot": 9,
+      "first": 610,
+      "last": 715,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8647852540016174,
+        -0.42928311228752136,
+        0.2605045437812805
+      ],
+      "maps_sha256": "038870fb6317f45a272d2a1c10e45606174d42432efd4fab1590bccf0152fa57",
+      "rays_sha256": "96f3e8c0f9cd9623c25fb15aec853bcdd6d0562f09cc36c72ee4b1f36e7e47e1"
+    },
+    {
+      "shot": 10,
+      "first": 716,
+      "last": 791,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8647852540016174,
+        -0.42928311228752136,
+        0.2605045437812805
+      ],
+      "maps_sha256": "01abd1828350b0f706599253e04da8873a3b5d5a84afa5f54be586a7828c0a2b",
+      "rays_sha256": "eb9d88ae3cf61a294d8f114996e1520748590a262f87445c573bc116b775b2ce"
+    },
+    {
+      "shot": 11,
+      "first": 792,
+      "last": 864,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8252965211868286,
+        -0.4880789816379547,
+        0.28401538729667664
+      ],
+      "maps_sha256": "b7a6d278ffcaefc61350b8c5fdcd974aba8a5eb721454ff5bc29e029b4012c29",
+      "rays_sha256": "6d1e323414e0544a33b70b827650f6e244d4a33456a9378d011652661858e583"
+    },
+    {
+      "shot": 12,
+      "first": 865,
+      "last": 941,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8235697150230408,
+        -0.48705777525901794,
+        0.2907021939754486
+      ],
+      "maps_sha256": "3be2305d83e030852877cd7f36ab8f6caaa5a36948df36618a0954a29d2a25f9",
+      "rays_sha256": "c85ac4e9a51137537b7e018163ded1315dd39974f7fc7b97bce45d07bfb6042b"
+    },
+    {
+      "shot": 13,
+      "first": 942,
+      "last": 1037,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8821172118186951,
+        -0.40107467770576477,
+        0.24699902534484863
+      ],
+      "maps_sha256": "fb9332473c123007ddc5e162d28994af09263c9c064fa5827388dd3ace2c196c",
+      "rays_sha256": "9c6c042bb9ddf2de24c58c56c6548d6760f675c1004e16c306d5fb197e3889df"
+    },
+    {
+      "shot": 14,
+      "first": 1038,
+      "last": 1090,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8347573280334473,
+        -0.4579635262489319,
+        0.3056952655315399
+      ],
+      "maps_sha256": "0bb9a3e3470d2ee66b6459332d8fe12065966131e14a8af342de95d994394eac",
+      "rays_sha256": "39a715eb51ea95c1d0a9480d3c5237782310eb6080baee30735650a06767e514"
+    },
+    {
+      "shot": 15,
+      "first": 1091,
+      "last": 1174,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.7919484376907349,
+        -0.5123344659805298,
+        0.3321611285209656
+      ],
+      "maps_sha256": "fd6ae6183831695a5ab3f2a8e55cbe6c3d52bd0b1bae5884e0c49518a76b6b6f",
+      "rays_sha256": "ff89b99570a3218146aed4593403b5299700f9b556dcd25a7540c42b317a702f"
+    },
+    {
+      "shot": 16,
+      "first": 1175,
+      "last": 1235,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.7821915745735168,
+        -0.5196868181228638,
+        0.3436596691608429
+      ],
+      "maps_sha256": "5dfe0dbbb6d37d253c8479c0cf1f55bf819cec3bd4a19aab3ac89e775af64732",
+      "rays_sha256": "911363bedb779285e6b930382718116bfcf351ee3a96b3068bbc76c3854ea1dc"
+    },
+    {
+      "shot": 17,
+      "first": 1236,
+      "last": 1294,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.7565737962722778,
+        -0.5219252705574036,
+        0.3939419388771057
+      ],
+      "maps_sha256": "8ce98de017accec548ad1ebf3be8ae48e70c696ef0361cf926b5b741da4fe143",
+      "rays_sha256": "a277df54e22e0b234f133711eaa446aad7fb1549451db4ccdf78ed7607a55080"
+    },
+    {
+      "shot": 18,
+      "first": 1295,
+      "last": 1368,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.6715307831764221,
+        -0.4675871431827545,
+        0.5748118758201599
+      ],
+      "maps_sha256": "62222c3327a07539bc14a42480caf9dfa74f4c497eed4a20f39a6d97ee24d0d2",
+      "rays_sha256": "2751e90a5e156895d5a184cd1f61bde8f663b1ffbd37a7b4de40825a97004aaa"
+    },
+    {
+      "shot": 19,
+      "first": 1369,
+      "last": 1473,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.6714897155761719,
+        -0.4675156772136688,
+        0.5749179720878601
+      ],
+      "maps_sha256": "282270a3399168d427ec9ac0781398591dbb55196b7fc90dd5e6895b505a9d4f",
+      "rays_sha256": "42f1be08f954407e1c9fb4bf6e673db3c98703c2e2bd3f593323aae7cd1fb5d0"
+    },
+    {
+      "shot": 20,
+      "first": 1474,
+      "last": 1544,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.6291488409042358,
+        -0.6075618863105774,
+        0.48480963706970215
+      ],
+      "maps_sha256": "248f60991419ad97d93d2b2917345b3c482b3f657095164c0eff362ce950c5fa",
+      "rays_sha256": "6f9b6d7c2d42a0c1777e62dc682f5bacb27be0faa165d044e8a387cb267ba0c2"
+    },
+    {
+      "shot": 21,
+      "first": 1545,
+      "last": 1652,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.6291488409042358,
+        -0.6075618863105774,
+        0.48480963706970215
+      ],
+      "maps_sha256": "9dc35573e9a8a81561c19e3efdfab5a887e70c9b7e6e70e39901373b359da980",
+      "rays_sha256": "e227c3de4db4c60656b89d855c166ffc6a7574c218dc1c4bd9168c634af33b16"
+    },
+    {
+      "shot": 26,
+      "first": 1849,
+      "last": 2014,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8075262308120728,
+        -0.4114551246166229,
+        0.42261815071105957
+      ],
+      "maps_sha256": "c5a7d8779eaba6920d6c3497bd8aafe3496fe522af47886800a576ed8cb65c88",
+      "rays_sha256": "932af3b2369e3d66da46b5020ac669a5dbc7e59b7da98dcc9e1b7c499888208e"
+    },
+    {
+      "shot": 27,
+      "first": 2015,
+      "last": 2151,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.8757580518722534,
+        -0.20218467712402344,
+        0.4383711814880371
+      ],
+      "maps_sha256": "73ec37c6c76e8651da58880324d0dccafbc7407cfd036678d588ae73e2df95bc",
+      "rays_sha256": "b7c88eb9af97ef77a197a5c4dcc1077ac16fd514f409051f8fc27abe96b3ed4b"
+    },
+    {
+      "shot": 28,
+      "first": 2152,
+      "last": 2207,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.5563696026802063,
+        -0.6400300860404968,
+        0.5299193263053894
+      ],
+      "maps_sha256": "2682175d3779ae80ef789b77a321e14ff5018ce1c23507b1647553c3fba7795a",
+      "rays_sha256": "32205621d66fb06170df668e31c1e4fac278f4be4d22564dbfff08bbc6a513e6"
+    },
+    {
+      "shot": 29,
+      "first": 2208,
+      "last": 2256,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.5249377489089966,
+        -0.6718896627426147,
+        0.5224985480308533
+      ],
+      "maps_sha256": "44110d021f2eda7a61688d616f03d24b8fa636c5f10a7bdb1b84d95432423996",
+      "rays_sha256": "20bc086d73e10d93697719d2c1d3949e65e763f1de4cf53f2cd0b9db39320acd"
+    },
+    {
+      "shot": 30,
+      "first": 2257,
+      "last": 2360,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.5249377489089966,
+        -0.6718896627426147,
+        0.5224985480308533
+      ],
+      "maps_sha256": "a75be4823113ccdf6fedae2b9172ab93ab1e4308fb5734f34bf8d904400c534e",
+      "rays_sha256": "f66e6ecfeb872a51557e6265ec91bc618c3780b02ad37cb43fac582ecc813073"
+    },
+    {
+      "shot": 31,
+      "first": 2361,
+      "last": 2402,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.5249377489089966,
+        -0.6718896627426147,
+        0.5224985480308533
+      ],
+      "maps_sha256": "1cbc3be97e979e20f62d93b355ec091313e137347ed8131ce9d521a34575e16b",
+      "rays_sha256": "4d88212f8e1e4f56f606f79c2abb1a2a4cb558d901be1dfdd14d134aa87863bf"
+    },
+    {
+      "shot": 32,
+      "first": 2403,
+      "last": 2442,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.4984701871871948,
+        -0.6860853433609009,
+        0.5299193263053894
+      ],
+      "maps_sha256": "504925a972d51431def9008d68fb4946de4232c8411796923853b5ee12186905",
+      "rays_sha256": "8fc8ebc11d6a591fc4588c967b0acf99c3337379ade5f6849386a671c2da8dd5"
+    },
+    {
+      "shot": 35,
+      "first": 2483,
+      "last": 2551,
+      "light": "晨光 · 东南",
+      "direction": [
+        0.17481981217861176,
+        -0.7572278380393982,
+        0.6293204426765442
+      ],
+      "maps_sha256": "16a840e24d5da5b1ef7462c120ea702cbbc7ab623f902b095d1d7f7e10b9917d",
+      "rays_sha256": "56b3e3edd59aab242f9418aa89c53d9d89b00be3956559c363142d3178c7f268"
+    },
+    {
+      "shot": 37,
+      "first": 2607,
+      "last": 2738,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.8637742400169373,
+        -0.29742130637168884,
+        0.4067366421222687
+      ],
+      "maps_sha256": "8770ddbf1613db1ea11269b478d80b72e82086dc314dc9412189d12bef04959d",
+      "rays_sha256": "6246686fa517bc40937c3c6bae3874870f41c6c482f2b5c76b447dea874ecdff"
+    },
+    {
+      "shot": 38,
+      "first": 2739,
+      "last": 2818,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.7537921667098999,
+        -0.48951834440231323,
+        0.4383711814880371
+      ],
+      "maps_sha256": "e6e7958963e0b2358ae5b10c4fbfd9449e3f3be7884523bf844ae7411e5f610e",
+      "rays_sha256": "99a708709e0a702184e909442fb2070eccf299e98fbdc288f982b8c1ce33c7ac"
+    },
+    {
+      "shot": 39,
+      "first": 2819,
+      "last": 2927,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.7537921667098999,
+        -0.48951834440231323,
+        0.4383711814880371
+      ],
+      "maps_sha256": "fccc4b87b2375218ee58e8816bc6d52afca4c127ad949a7ab7d043906cb9d9a1",
+      "rays_sha256": "2b3011ec1924d3a184fdfdf62c52910a0c351ff8442ddaeb9ca1edd924a3dc1a"
+    },
+    {
+      "shot": 41,
+      "first": 3009,
+      "last": 3075,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.78902667760849,
+        -0.47409501671791077,
+        0.3907310962677002
+      ],
+      "maps_sha256": "a7a36a1b76ac7780a20bac4f0c8a625beb5c85d258f415c4ed8baad3ccd0f3d6",
+      "rays_sha256": "38ff4b07c1641a6b5896d140a8d763d650d2c0ea001af87bbcd4a37077f08d06"
+    },
+    {
+      "shot": 42,
+      "first": 3076,
+      "last": 3142,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.78902667760849,
+        -0.47409501671791077,
+        0.3907310962677002
+      ],
+      "maps_sha256": "a5bf3a4ee90bafd1f280e44611b232969ad002f44f9f51a638260aa723e75480",
+      "rays_sha256": "c5fd2d7ca7fdce829a9b62211063c3b2f58c85a98ec964bb4a4eade3eb8a121f"
+    },
+    {
+      "shot": 44,
+      "first": 3192,
+      "last": 3340,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.7238095998764038,
+        -0.5454296469688416,
+        0.42261824011802673
+      ],
+      "maps_sha256": "2ea57fcce1617f857fa6aac2351c5c07b205a23ae3c1cd9b3f5f152364ce6157",
+      "rays_sha256": "798381f173fbdacf729d40da212aee063040e065670d980c1bc8d1419c2fdba0"
+    },
+    {
+      "shot": 45,
+      "first": 3341,
+      "last": 3457,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.7573635578155518,
+        -0.5108482241630554,
+        0.4067366421222687
+      ],
+      "maps_sha256": "a9b357e6c2a3a418ea4596aedfdbf9962476bb655ca6241ace6b0a260cd5af3e",
+      "rays_sha256": "7bd5910ff24b9e73b4990e0389d9badaf0a723304ce5a3d55b8c115888cd7be5"
+    },
+    {
+      "shot": 46,
+      "first": 3458,
+      "last": 3546,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.3834080696105957,
+        -0.7861030101776123,
+        0.48480963706970215
+      ],
+      "maps_sha256": "bc76956c12d85075923c6b5e0236acfd359ee5f7e2d022dd6dcbac8928ef4c3e",
+      "rays_sha256": "2cb50fc97cd2b03395d806ba0c5eb728f20f194516a4cf5c4ebce05bbe4c71f9"
+    },
+    {
+      "shot": 47,
+      "first": 3547,
+      "last": 3601,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.27906638383865356,
+        -0.8104676604270935,
+        0.5150381326675415
+      ],
+      "maps_sha256": "f5ef769bc353268df5cea9c3e425f1f12c147a0b0644dc5e35f24fdcdda12264",
+      "rays_sha256": "d2502e4e3c6c1d474d3eeff56eefb644bb82a2ef33ad743545469885ab58dcb8"
+    },
+    {
+      "shot": 48,
+      "first": 3602,
+      "last": 3681,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.44603610038757324,
+        -0.7423287034034729,
+        0.5
+      ],
+      "maps_sha256": "38f6dea9070d419a5e8dfe5e0a7cb10b675c007c4bd8e9150ff9307078ee65de",
+      "rays_sha256": "4a129e74b2166492b33ecc4a6a36efcba8639917e1f7fb091b65dc53d5259623"
+    },
+    {
+      "shot": 49,
+      "first": 3682,
+      "last": 3790,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.7198836207389832,
+        -0.562434732913971,
+        0.4067366421222687
+      ],
+      "maps_sha256": "9ac994ba649ef4e7cfe482a062ee1febd231b69c28059ddcaed49ab91f099519",
+      "rays_sha256": "9b67a55fbe806960bd2a77c7d5c014b4faef0e764a39dc667d98cee2ccd8c478"
+    },
+    {
+      "shot": 50,
+      "first": 3791,
+      "last": 3859,
+      "light": "晨光 · 东南",
+      "direction": [
+        -0.6788966059684753,
+        -0.6112812161445618,
+        0.4067366421222687
+      ],
+      "maps_sha256": "774feb71b8e2a70965f77bdb1ecdeed9de508c5ccd10ec22bc1a78b99632b4e9",
+      "rays_sha256": "5729a8b224d34330526283403ecd68eb18c49a47b64df97f2c1d24b210b1a684"
+    },
+    {
+      "shot": 51,
+      "first": 3860,
+      "last": 3924,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.8508427739143372,
+        -0.41498374938964844,
+        0.32226571440696716
+      ],
+      "maps_sha256": "4a9b019805ed2927e80aab79e20f8fc9eb60b3cc546f0635f557bd00362e5205",
+      "rays_sha256": "a90872ae5689b3ea7887d8c8f0b3a929124e59c52672452d01beaf321999f9c8"
+    },
+    {
+      "shot": 52,
+      "first": 3925,
+      "last": 3993,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.8508427739143372,
+        -0.41498374938964844,
+        0.32226571440696716
+      ],
+      "maps_sha256": "42e7d0110acc2c81a97dc63bb4a448919f676f1032bae620002f717a140d4c30",
+      "rays_sha256": "6d9361ee11ebd2e29c57943774a1651bc988a14e4ce58ae9d9b1cc7aebbff516"
+    },
+    {
+      "shot": 53,
+      "first": 3994,
+      "last": 4051,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.8517134189605713,
+        -0.41442227363586426,
+        0.3206845819950104
+      ],
+      "maps_sha256": "4a248fe1cddd7ae1aa3a6909fcf2981d099b6258de8980999bba12f41d77d90c",
+      "rays_sha256": "37af1fda3f7c2dbb6f089406290803174d09a7b2dfbb57b091aff632d4d19669"
+    },
+    {
+      "shot": 54,
+      "first": 4052,
+      "last": 4120,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.857658326625824,
+        -0.41047489643096924,
+        0.3097299635410309
+      ],
+      "maps_sha256": "33d5b5e63ec2e0741910abf53ce3d50c810240f9fa5c93f29f0982d4eda592ad",
+      "rays_sha256": "4cda7fbbf0b8ed009c07c9692a4bef6c1489958c574d7504a3949344e83934dd"
+    },
+    {
+      "shot": 55,
+      "first": 4121,
+      "last": 4245,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.8871892690658569,
+        -0.3874918222427368,
+        0.25049033761024475
+      ],
+      "maps_sha256": "4f9697442d3c079011043e889b8ed44431eb7a24c12e1b0e3a8e723fa437d9f1",
+      "rays_sha256": "04d32275854dccb64aee0ac4fb3fda092d6a085131ff56fc459e8bb9dfe52943"
+    },
+    {
+      "shot": 56,
+      "first": 4246,
+      "last": 4305,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.8933291435241699,
+        -0.3818700611591339,
+        0.23693545162677765
+      ],
+      "maps_sha256": "8a4c6676b54ddec0f30153073db35d5e7fe4c23d2c5f575fbd202d22dd28d1b4",
+      "rays_sha256": "6804d8d265b680861278badc505b5d99fe0afc0d1c00b29de5469c2c1b4a3fe6"
+    },
+    {
+      "shot": 57,
+      "first": 4306,
+      "last": 4382,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9048206210136414,
+        -0.3703621029853821,
+        0.21007493138313293
+      ],
+      "maps_sha256": "d65b4023708a0335ffa2170b47d4bb7021f1ad89b0986921d58e8aa3ba77b5f6",
+      "rays_sha256": "31a9c1433f17abb58e001184f912a53b4c722ac112a1bf85194863b6c1e874e3"
+    },
+    {
+      "shot": 58,
+      "first": 4383,
+      "last": 4844,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9165039658546448,
+        -0.3570769727230072,
+        0.18032366037368774
+      ],
+      "maps_sha256": "ea90908d181dd1ab7da031826e08720408a066745f32de3494e399778930a442",
+      "rays_sha256": "fd649be5b58f923538d64f3348b735ab043855f7f783a81e48b378222d973978"
+    },
+    {
+      "shot": 61,
+      "first": 4989,
+      "last": 5081,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9323397278785706,
+        -0.33561980724334717,
+        0.13454408943653107
+      ],
+      "maps_sha256": "d0e99bfff4390ce7dc336a30fec374217488f9ffb10e504121f6a603b1917931",
+      "rays_sha256": "4527804d2417453dec02f3650569710dc820adf332d43f0e7335576333796e12"
+    },
+    {
+      "shot": 62,
+      "first": 5082,
+      "last": 5165,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9380847811698914,
+        -0.3264898657798767,
+        0.11576442420482635
+      ],
+      "maps_sha256": "643ad5ec0f3d802e255a4bae5f52d764d7148ee5b02bdd08563225743e5f2758",
+      "rays_sha256": "124ea3bec671101019e6bf927ed97770aed2765da9104338a2251c1a90082040"
+    },
+    {
+      "shot": 63,
+      "first": 5166,
+      "last": 5326,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9505566358566284,
+        -0.30285564064979553,
+        0.06870728731155396
+      ],
+      "maps_sha256": "9625ed9f12d193304dabaa9b624718ba70d82e0035a1c8533e452f5abe042f60",
+      "rays_sha256": "838e81f3bbb029245d1bf3d68b6316429503660aedce1edb4bf85778d74bafff"
+    },
+    {
+      "shot": 64,
+      "first": 5327,
+      "last": 5428,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9552115201950073,
+        -0.2920374572277069,
+        0.04780379682779312
+      ],
+      "maps_sha256": "3a4d52f0ab2abd5631db4db5712f5ffc12cb892daa0a3e73db4b5635ebbfabda",
+      "rays_sha256": "e1eb5586d8bbe5e624d2eb7c74ebe5af341120c3f77dc1e68a4310e8080f3a54"
+    },
+    {
+      "shot": 65,
+      "first": 5429,
+      "last": 5536,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9552115201950073,
+        -0.2920374572277069,
+        0.04780379682779312
+      ],
+      "maps_sha256": "90543f003c0fab5f0c95b83740401decf02cb9643b87703471c2e4885c4bbdd9",
+      "rays_sha256": "bd5701d2a22529290fd8374c5dd59d8030842f072718e518a1e49e1573c331ea"
+    },
+    {
+      "shot": 67,
+      "first": 5664,
+      "last": 5874,
+      "light": "夕光 · 西南",
+      "direction": [
+        -0.9552115201950073,
+        -0.2920374572277069,
+        0.04780379682779312
+      ],
+      "maps_sha256": "c71792444ab94c69490bdace7bbadc241b33c5a5d6670efab91e894aced429a7",
+      "rays_sha256": "0c3276e023433e016028e3760bb2bbfb1e4ed1649f10e0dcf2d226acb27073c2"
+    }
+  ],
+  "fields": 5013,
+  "width": 416,
+  "height": 234,
+  "identical_maps": true,
+  "identical_views": true,
+  "mesh_report": "SIGHT mesh 2634 instances 32685 tagged 8096 roots 90 tris 35615316 time 10.09"
+}

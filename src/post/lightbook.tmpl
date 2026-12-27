@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Miical">
+<title>光与空气 · 去往山河的路</title>
+<style>
+:root{color-scheme:dark;--veil:#b2bfc3;--sand:#eccb94;--ice:#acddd7;--ink:#0b1319;--rule:#37434b;--pos:50%;font:15px/1.65 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:#eeeae3}a{text-decoration:none;color:var(--ice);text-underline-offset:.3em}a:hover{text-decoration:underline}
+h1,h2,nav,figure,p,dl,dt,dd{margin:0}main{width:min(96%,1820px);margin:auto;padding:0 clamp(4px,1vw,20px) 45px}
+header,.pair,.bar,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:20px 0 15px;border-bottom:1px solid var(--rule)}h1,h2{font:500 clamp(23px,2vw,36px)/1.35 "Songti SC",STSong,"Noto Serif CJK SC",serif;letter-spacing:.07em}
+.brow{letter-spacing:.12em;color:var(--sand);font-size:13px}
+h1{display:flex;align-items:center;gap:16px}h1 svg{width:43px;color:var(--sand)}header a,footer,aside,summary{font-size:14px}
+button{background:none;border:1px solid transparent;color:inherit;cursor:pointer;padding:.46rem .68rem;font:inherit}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--ice);outline-offset:2px}button:hover{color:white;background:#1a2630}
+nav{display:grid;grid-template-columns:repeat(7,1fr);padding:5px 0 16px;gap:6px}
+nav button{display:flex;gap:12px;align-items:baseline;justify-content:center;border-bottom:2px solid var(--rule);color:var(--veil);padding:.7rem .3rem}
+nav button[aria-current=true]{color:var(--sand);border-bottom-color:var(--sand)}
+.num,dd,small{font:500 13px/1.55 ui-monospace,Menlo,monospace;letter-spacing:.035em}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,23vw,355px);gap:clamp(20px,2.4vw,45px)}
+figure{position:relative;width:100%;aspect-ratio:16/9;background:#090e13;overflow:hidden;isolation:isolate;user-select:none;--pos:50%}
+figure:focus-within{outline:2px solid var(--ice);outline-offset:3px}
+img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#source{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#rule{position:absolute;left:var(--pos);height:100%;width:2px;background:#fffeee;transform:translateX(-1px);box-shadow:0 0 4px #000a}
+#rule:after{content:'‹　›';font:23px/38px system-ui,sans-serif;letter-spacing:-1px;text-align:center;white-space:nowrap;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:41px;height:41px;border:1px solid #fff;background:#071219bb;border-radius:50%}
+#drag{margin:0;width:100%;height:100%;opacity:0;position:absolute;inset:0;cursor:ew-resize;touch-action:pan-y}
+.badge{background:#0b1319dd;position:absolute;top:12px;padding:3px 9px;color:white;font-size:13px;letter-spacing:.05em;border:1px solid #abb5b830;border-radius:2px}
+#old{left:12px}#new{right:12px}
+.bar{padding:11px 0;color:var(--veil);font-size:13px}.bar .pair{gap:4px}
+.bar button{border:1px solid var(--rule);border-radius:4px;font-size:14px;padding:.3em .8em}.bar button[aria-pressed=true]{color:var(--sand);border-color:var(--sand)}
+.metadata{display:flex;align-items:center;gap:14px;color:var(--sand)}.metadata i{width:12%;height:1px;background:currentColor}
+aside{padding-top:3px}h2{margin:16px 0 5px;font-size:clamp(24px,1.86vw,31px)}#scene{color:var(--veil)}
+#note{font-size:16px;margin:19px 0;line-height:1.9}
+dl{padding:16px 0 12px;border-block:1px solid var(--rule);color:var(--veil);display:grid;grid-template-columns:1fr auto;gap:10px 16px}dd{font-size:15px;color:#f5eee4;text-align:right}
+aside .pair{margin-top:17px}#to{display:block;margin-top:20px;font-size:15px;color:var(--sand)}
+footer{justify-content:start;color:var(--veil);margin-top:17px;align-items:flex-start;border-top:1px solid var(--rule);padding:16px 0}footer p{max-width:54em}
+details{max-width:64em;margin-top:10px;color:var(--veil);font-size:14px}summary{color:var(--ice);cursor:pointer}details p{margin-top:10px}
+@media(max-width:990px){.grid{grid-template-columns:1fr;gap:12px}nav button{gap:4px}aside{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto 1fr;gap:10px 22px}h2,#note{margin:0}#note{grid-column:1/2}dl{grid-area:1/2/4/3}aside .pair{grid-area:4/2/5/3;margin:0}#to{margin:0}}
+@media(max-width:650px){main{width:94%;padding-inline:0}h1 svg{width:31px}h1{gap:9px}header{padding:12px 0;gap:7px}.brow{font-size:11px}header a{font-size:13px}nav{gap:0;padding-bottom:12px}nav button{display:block;line-height:1.6;padding:.38em 0;font-size:14px}nav small{font-size:11px;display:block}.badge{top:6px;font-size:11px;padding:2px 5px}#old{left:6px}#new{right:6px}.bar{gap:6px;justify-content:center}.bar .pair{width:100%;justify-content:space-around}aside{display:flex;flex-direction:column;align-items:stretch;gap:10px}.grid{gap:3px}#note{font-size:15px}dl{padding:12px 0}aside .pair{margin:4px 0}footer{font-size:13px}}
+@media(max-width:420px){.brow{display:none}header{flex-wrap:nowrap}header a{font-size:12px}}
+</style>
+<main>
+<header>
+<h1><svg viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="23" cy="16" r="12"/><path fill="#0b1319" d="M1 31 13 20l7 5 13-10 10 9v14H1Z" stroke="none"/><path d="M1 31 13 20l7 5 13-10 10 9M2 36c12-7 20 0 40-7M17 38l22-3"/></svg>光与空气</h1>
+<span class="brow">去往山河的路　/　学院路校区</span><a id="home" href="../index.html">返回放映厅　↗</a>
+</header>
+<nav id="chapters" aria-label="查看不同光线"></nav>
+<div class="grid">
+<section>
+<figure id="frame">
+<img id="treated" alt="同一帧应用天气和光照处理后"><img id="source" alt="异地重开工程后独立渲染的原始画面">
+<span class="badge" id="old">三维原片</span><span class="badge" id="new">光与天气</span>
+<div id="rule"></div>
+<input type="range" min="0" max="100" id="drag" value="50" aria-label="左侧三维原片所占宽度">
+</figure>
+<div class="bar"><div class="pair" id="modes"><button value="100">原片</button><button value="50">左右对照</button><button value="0">处理后</button></div><span>拖动画面分界线，也可用方向键微调</span></div>
+</section>
+<aside aria-live="polite">
+<div class="metadata num"><span id="shot"></span><i></i><time id="time"></time></div>
+<h2 id="title"></h2><p id="scene"></p><p id="note"></p>
+<dl><dt>平均亮度</dt><dd id="y"></dd><dt>平均 RGB 极差</dt><dd id="spread"></dd><dt>极差增加的像素</dt><dd id="raised"></dd></dl>
+<div class="pair"><a id="first">原片 PNG ↗</a><a id="second">处理后 PNG ↗</a></div>
+<a id="to"></a>
+</aside>
+</div>
+<footer>
+<p>左图是独立重开工程后重新渲染的画面，右图对同一份像素应用成片的光和天气处理。两侧均为 1920 × 1080 无损 PNG，保留片名与署名，尚未加地点字幕或压缩为视频。</p>
+<details><summary>怎样读这组对照</summary>
+<p>读数按原片到处理后排列。亮度使用 BT.709 权重，RGB 极差取单个像素最亮与最暗通道之差，再对全图取平均。两者都用 8 位码值表示。极差只用来检查有没有扩大通道间距，无法替代观众对色彩的感受。</p>
+<p>室外的空气层按摄影机视线、阳光方向和静态场景估算。雾中亮光的强弱与路径、遮挡相关。人物、车辆等活动物体沿用三维渲染中的明暗关系，没有为每个活动物体另算雾遮罩。室内用窗光分布调整亮度。</p>
+<p>分、秒、帧从零开始，工程帧号从 1 开始。独立渲染与正式动画可能有采样差异。可查看<a href="verification/light.json">七组原图测量</a>、<a href="verification/weather.tsv">全片逐帧亮度与极差</a>和<a href="POST.md">后期说明</a>。</p>
+</details>
+</footer>
+</main>
+<script>
+const views=/* comparisons */;
+const el=id=>document.getElementById(id), drag=el('drag'), mode=el('modes');
+const labels=views.map(({tab,frame},i)=>{
+ const b=document.createElement('button'),n=document.createElement('small');
+ n.textContent='0'+(i+1);b.append(n,tab);b.onclick=()=>location.hash='f'+frame;
+ el('chapters').append(b);return b;
+});
+function show(){
+ const i=Math.max(0,views.findIndex(v=>'#f'+v.frame===location.hash)),v=views[i];
+ labels.forEach((b,k)=>b.setAttribute('aria-current',String(k===i)));
+ const q=(id,value)=>el(id).textContent=value;
+ q('shot','镜头 '+v.shot);q('time',v.tc);for(const k of ['title','scene','note','raised'])q(k,v[k]);
+ for(const k of ['y','spread'])q(k,v[k].map(n=>n.toFixed(2)).join(' → '));
+ el('first').href=el('source').src=v.files[0];el('second').href=el('treated').src=v.files[1];
+ el('to').href='../index.html#frame-'+v.frame;q('to','在影片里看第 '+v.frame+' 帧　↗');
+ document.title=v.title+' · 光与空气';
+}
+const set=p=>{
+ drag.value=p;el('frame').style.setProperty('--pos',p+'%');
+ el('old').hidden=p<21;el('new').hidden=p>79;el('rule').hidden=p==100||p==0;
+ for(const b of mode.children)b.setAttribute('aria-pressed',String(p==b.value));
+ drag.setAttribute('aria-valuetext','原片 '+p+'%，处理后 '+(100-p)+'%');
+};
+for(const b of mode.children)b.onclick=()=>set(Number(b.value));
+drag.oninput=()=>set(Number(drag.value));
+addEventListener('hashchange',show);show();set(50);
+</script>
+</html>

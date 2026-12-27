@@ -1,0 +1,31 @@
+# Evidence tables, licensed text and downloaded inputs retain their exact bytes.
+* -text
+*.py text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.tmpl text eol=lf
+*.html text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+LICENSE text eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.gz binary
+*.npz binary
+*.pdf binary
+*.blend binary
+*.wav binary
+*.mp4 binary
+data/fonts/** linguist-vendored
+data/plates/** linguist-generated
+docs/references/*.tsv linguist-generated
+docs/verification/** linguist-generated
+# Empty final fields are significant. Preserve upstream license text.
+*.tsv whitespace=-blank-at-eol
+data/fonts/*.txt -whitespace
+docs/licenses/*.txt -whitespace

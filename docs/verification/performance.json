@@ -1,0 +1,672 @@
+{
+  "dew": {
+    "shot": "一叶 · 晨露",
+    "start": 1,
+    "end": 72,
+    "objects": 24,
+    "clip_start_m": 0.0023,
+    "radius_m": 1.7,
+    "nearest_m": [
+      [
+        0.011556,
+        1,
+        "晨露 · 叶尖"
+      ],
+      [
+        0.014216,
+        1,
+        "一叶 · 复扇"
+      ],
+      [
+        0.147518,
+        72,
+        "银杏 · 向阳枝"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "branch": {
+    "shot": "一叶 · 林间",
+    "start": 73,
+    "end": 140,
+    "objects": 24,
+    "clip_start_m": 0.0023,
+    "radius_m": 1.7,
+    "nearest_m": [
+      [
+        0.057272,
+        81,
+        "银杏 · 向阳枝"
+      ],
+      [
+        0.142683,
+        86,
+        "银杏 · 云间"
+      ],
+      [
+        0.202354,
+        73,
+        "一叶 · 复扇"
+      ],
+      [
+        0.30807,
+        90,
+        "银杏 · 叶柄"
+      ],
+      [
+        0.645649,
+        90,
+        "一叶 · 长柄"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "wind": {
+    "shot": "一叶 · 迎风",
+    "start": 141,
+    "end": 169,
+    "objects": 24,
+    "clip_start_m": 0.0023,
+    "radius_m": 1.7,
+    "nearest_m": [],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "sky": {
+    "shot": "一叶 · 学院路",
+    "start": 170,
+    "end": 332,
+    "objects": 24,
+    "clip_start_m": 0.022,
+    "radius_m": 1.7,
+    "nearest_m": [],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "route": {
+    "shot": "路线一 · 摇篮路",
+    "start": 3143,
+    "end": 3191,
+    "objects": 102,
+    "clip_start_m": 0.0008,
+    "radius_m": 0.4,
+    "nearest_m": [
+      [
+        0.024282,
+        3143,
+        "实习簿 · 弯曲内页.001"
+      ],
+      [
+        0.024922,
+        3143,
+        "实习簿 · 书口与页边.001"
+      ],
+      [
+        0.025783,
+        3143,
+        "铭 · 中国地质大学（北京）.004"
+      ],
+      [
+        0.026385,
+        3143,
+        "铭 · N.013"
+      ],
+      [
+        0.029138,
+        3143,
+        "实习簿 · 布面封皮与包边"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "letter": {
+    "shot": "野簿 · 后来",
+    "start": 5537,
+    "end": 5663,
+    "objects": 102,
+    "clip_start_m": 0.0008,
+    "radius_m": 0.4,
+    "nearest_m": [
+      [
+        0.062,
+        5537,
+        "实习簿 · 木桌"
+      ],
+      [
+        0.080954,
+        5537,
+        "铭 · G E O L O G Y     /     F I E L D   N O T E S.001"
+      ],
+      [
+        0.102722,
+        5537,
+        "铭 · G E O L O G Y     /     F I E L D   N O T E S"
+      ],
+      [
+        0.106279,
+        5537,
+        "铭 · 最常梦见的，还是这条路。"
+      ],
+      [
+        0.107627,
+        5537,
+        "铭 · F e S ₂"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "room": {
+    "shot": "科研楼九层 · 晶体光学",
+    "start": 1653,
+    "end": 1717,
+    "objects": 251,
+    "clip_start_m": 0.003,
+    "radius_m": 1.92,
+    "nearest_m": [
+      [
+        0.466259,
+        1660,
+        "教师席 · 屏幕"
+      ],
+      [
+        0.812687,
+        1700,
+        "薄片实习 · 09"
+      ],
+      [
+        0.822159,
+        1696,
+        "黑边防火板 · 实验排桌.002"
+      ],
+      [
+        0.834499,
+        1708,
+        "黑边防火板 · 实验排桌.004"
+      ],
+      [
+        0.878124,
+        1688,
+        "黑边防火板 · 实验排桌"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "ocular": {
+    "shot": "偏光显微镜 · 对光",
+    "start": 1718,
+    "end": 1764,
+    "objects": 251,
+    "clip_start_m": 0.003,
+    "radius_m": 1.92,
+    "nearest_m": [
+      [
+        0.453355,
+        1764,
+        "黑边防火板 · 实验排桌.006"
+      ],
+      [
+        0.603415,
+        1752,
+        "铭 · 17"
+      ],
+      [
+        0.74403,
+        1764,
+        "铭 · 10 ×"
+      ],
+      [
+        0.744982,
+        1764,
+        "铭 · 0.25"
+      ],
+      [
+        0.9008,
+        1718,
+        "黑边防火板 · 实验排桌.004"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "stage": {
+    "shot": "偏光显微镜 · 转台",
+    "start": 1765,
+    "end": 1793,
+    "objects": 251,
+    "clip_start_m": 0.003,
+    "radius_m": 1.92,
+    "nearest_m": [
+      [
+        0.112901,
+        1793,
+        "第17号薄片 · 观察"
+      ],
+      [
+        0.210562,
+        1792,
+        "三目头、检偏镜与物镜组"
+      ],
+      [
+        0.243265,
+        1790,
+        "铭 · 10× / 20.001"
+      ],
+      [
+        0.243707,
+        1793,
+        "照明、起偏镜、聚光镜与调焦轮"
+      ],
+      [
+        0.247367,
+        1792,
+        "铭 · ∞.001"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "polar": {
+    "shot": "正交偏光 · 消光与干涉色",
+    "start": 1794,
+    "end": 1848,
+    "objects": 2,
+    "clip_start_m": 0.003,
+    "radius_m": 0.88,
+    "nearest_m": [
+      [
+        0.525936,
+        1848,
+        "上偏光镜 · 十字丝"
+      ],
+      [
+        0.527,
+        1848,
+        "岩片 · 光程差与晶轴"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "library": {
+    "shot": "图书馆 · 秋时广场",
+    "start": 2819,
+    "end": 2927,
+    "objects": 1,
+    "clip_start_m": 0.067,
+    "radius_m": 4.0,
+    "nearest_m": [
+      [
+        1.460945,
+        2819,
+        "图书馆 · 携簿上阶"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "reading": {
+    "shot": "图书馆 · 灯下",
+    "start": 5327,
+    "end": 5428,
+    "objects": 1,
+    "clip_start_m": 0.067,
+    "radius_m": 4.0,
+    "nearest_m": [],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "court": {
+    "shot": "冬旭广场 · 秋日初飞",
+    "start": 610,
+    "end": 715,
+    "objects": 3,
+    "clip_start_m": 0.012,
+    "radius_m": 3.0,
+    "nearest_m": [
+      [
+        0.691288,
+        634,
+        "喜鹊 · 初飞"
+      ],
+      [
+        1.738129,
+        678,
+        "树麻雀 · 跳步 1"
+      ],
+      [
+        2.066779,
+        642,
+        "树麻雀 · 跳步 2"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "water": {
+    "shot": "淼园 · 一叶知秋",
+    "start": 1849,
+    "end": 2014,
+    "objects": 219,
+    "clip_start_m": 0.067,
+    "radius_m": 1.0,
+    "nearest_m": [
+      [
+        0.333826,
+        1906,
+        "飘落 · 银杏 · 水中"
+      ],
+      [
+        0.790642,
+        1939,
+        "淼园 · 岸边落叶.088"
+      ],
+      [
+        0.821252,
+        1941,
+        "淼园 · 岸边落叶.019"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "shot": {
+    "shot": "东操场 · 举球",
+    "start": 2403,
+    "end": 2442,
+    "objects": 3,
+    "clip_start_m": 0.067,
+    "radius_m": 5.2,
+    "nearest_m": [
+      [
+        1.913985,
+        2442,
+        "东场 · 投篮者"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "arc": {
+    "shot": "东操场 · 抛物线",
+    "start": 2443,
+    "end": 2463,
+    "objects": 3,
+    "clip_start_m": 0.067,
+    "radius_m": 5.2,
+    "nearest_m": [],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "swish": {
+    "shot": "东操场 · 入网",
+    "start": 2464,
+    "end": 2482,
+    "objects": 3,
+    "clip_start_m": 0.067,
+    "radius_m": 5.2,
+    "nearest_m": [
+      [
+        1.263674,
+        2482,
+        "篮球架 · 弯臂玻璃板与球网.005"
+      ],
+      [
+        1.909417,
+        2464,
+        "东场 · 篮球"
+      ],
+      [
+        4.518022,
+        2468,
+        "东场 · 投篮者"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "gates": {
+    "shot": "南门 · 越过校园",
+    "start": 4383,
+    "end": 4844,
+    "objects": 5,
+    "clip_start_m": 0.067,
+    "radius_m": 5.3,
+    "nearest_m": [
+      [
+        2.365626,
+        4844,
+        "难度壁 · 登攀者"
+      ],
+      [
+        2.619021,
+        4842,
+        "难度壁 · 保护绳"
+      ],
+      [
+        5.152988,
+        4835,
+        "难度壁 · 地面同伴"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "reach": {
+    "shot": "攀岩场 · 目光",
+    "start": 4845,
+    "end": 4877,
+    "objects": 5,
+    "clip_start_m": 0.067,
+    "radius_m": 5.3,
+    "nearest_m": [
+      [
+        1.632971,
+        4845,
+        "难度壁 · 登攀者"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "cliff": {
+    "shot": "攀岩场 · 搭档",
+    "start": 4878,
+    "end": 4988,
+    "objects": 5,
+    "clip_start_m": 0.067,
+    "radius_m": 5.3,
+    "nearest_m": [
+      [
+        1.7459,
+        4938,
+        "难度壁 · 保护绳"
+      ],
+      [
+        2.114119,
+        4944,
+        "难度壁 · 地面同伴"
+      ],
+      [
+        3.320095,
+        4907,
+        "难度壁 · 登攀者"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "summit": {
+    "shot": "攀岩场 · 向上",
+    "start": 4989,
+    "end": 5081,
+    "objects": 5,
+    "clip_start_m": 0.067,
+    "radius_m": 5.3,
+    "nearest_m": [],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "letters": {
+    "shot": "鑫园 · 留影草坪",
+    "start": 3925,
+    "end": 3993,
+    "objects": 3,
+    "clip_start_m": 0.019,
+    "radius_m": 2.163,
+    "nearest_m": [
+      [
+        0.096523,
+        3925,
+        "草坪 · 拍照的同学"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "stand": {
+    "shot": "西操场 · 弧形看台",
+    "start": 5082,
+    "end": 5165,
+    "objects": 28,
+    "clip_start_m": 0.067,
+    "radius_m": 4.2,
+    "nearest_m": [
+      [
+        3.015153,
+        5087,
+        "西场 · 训练 1-1"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "fields": {
+    "shot": "东西操场 · 亮灯",
+    "start": 5166,
+    "end": 5326,
+    "objects": 28,
+    "clip_start_m": 0.067,
+    "radius_m": 4.2,
+    "nearest_m": [],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "pedal": {
+    "shot": "摇篮路 · 第一圈",
+    "start": 2552,
+    "end": 2606,
+    "objects": 28,
+    "clip_start_m": 0.067,
+    "radius_m": 5.5,
+    "nearest_m": [
+      [
+        1.007337,
+        2552,
+        "单车 · 脚踏 · 右 · 深蓝漆"
+      ],
+      [
+        1.010934,
+        2552,
+        "骑行者 · 连帽衫 · 01"
+      ],
+      [
+        1.134093,
+        2552,
+        "单车 · 活动链条"
+      ],
+      [
+        1.160938,
+        2552,
+        "单车 · 车架 · 深蓝漆"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "poplar": {
+    "shot": "摇篮路 · 白杨",
+    "start": 2607,
+    "end": 2738,
+    "objects": 28,
+    "clip_start_m": 0.067,
+    "radius_m": 5.5,
+    "nearest_m": [
+      [
+        1.438505,
+        2615,
+        "单车 · 车架 · 深蓝漆"
+      ],
+      [
+        1.496372,
+        2714,
+        "骑行者 · 短外套 · 03"
+      ],
+      [
+        1.544941,
+        2713,
+        "单车 · 前叉与车把 · 共享黄"
+      ],
+      [
+        1.797673,
+        2716,
+        "单车 · 车架 · 共享黄"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  },
+  "evening": {
+    "shot": "摇篮路 · 晚灯",
+    "start": 5429,
+    "end": 5536,
+    "objects": 28,
+    "clip_start_m": 0.067,
+    "radius_m": 5.5,
+    "nearest_m": [
+      [
+        4.688121,
+        5536,
+        "单车 · 前叉与车把 · 深蓝漆"
+      ],
+      [
+        5.098368,
+        5536,
+        "单车 · 车架 · 深蓝漆"
+      ]
+    ],
+    "near": [],
+    "clip_rays": [],
+    "rigid_segments": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "movie": "c6096d9d30b1d8ca1a63b926e8a21d4989e0d609158d15c9f468d127da340691",
+  "pcm": "6255a75c00560fdb18bd43fecc3cf3788f2a22cf16c718e0c70f112841ca6859",
+  "rate": 48000,
+  "step_frames": 6,
+  "windows": 979,
+  "pcm_to_aac_lr": [
+    0.9999134311504099,
+    0.9998950180179773
+  ],
+  "pcm_to_aac_opposite": [
+    0.2522505084256077,
+    0.2522463871741513
+  ],
+  "decoded_correlation": 0.2523633769962459,
+  "reference_correlation": 0.2520483737307289,
+  "rms_floor_db": -50,
+  "active_windows": 975,
+  "active_median_mono_change_db": -1.676780270014934,
+  "strongest_cancellation_first": 1867,
+  "strongest_cancellation_db": -8.705807238041793,
+  "active_max_mono_level_error_db": 0.06951973271642942,
+  "active_min_filtered_mono_change_db": -8.701646139286296
+}

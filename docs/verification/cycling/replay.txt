@@ -1,0 +1,42 @@
+REPLAY 0.175 0 rear distance 572.2913 wheel arc 572.2916 max 1/4f delta mm 0.1102
+REPLAY 0.176 0 front distance 572.3909 wheel arc 572.3913 max 1/4f delta mm 0.1432
+REPLAY 0.176 tyre 0 [2128, 2128]
+REPLAY 0.302 1 rear distance 543.1264 wheel arc 543.1266 max 1/4f delta mm 0.1301
+REPLAY 0.302 1 front distance 543.1694 wheel arc 543.1697 max 1/4f delta mm 0.1301
+REPLAY 0.303 tyre 1 [1028, 1028]
+REPLAY 0.427 2 rear distance 459.5626 wheel arc 459.5626 max 1/4f delta mm 0.0969
+REPLAY 0.428 2 front distance 459.5698 wheel arc 459.5698 max 1/4f delta mm 0.0969
+REPLAY 0.428 tyre 2 [1028, 1028]
+REPLAY 0.431 0 lamp 1 0.0
+REPLAY 0.432 1 lamp 1 0.0
+REPLAY 0.433 2 lamp 1 0.0
+REPLAY 3.255 progress 720
+REPLAY 5.929 progress 1440
+REPLAY 8.506 progress 2160
+REPLAY 10.226 0 lamp 2607 0.0
+REPLAY 10.227 1 lamp 2607 0.0
+REPLAY 10.228 2 lamp 2607 0.0
+REPLAY 11.249 progress 2880
+REPLAY 13.947 progress 3600
+REPLAY 16.704 progress 4320
+REPLAY 19.27 progress 5040
+REPLAY 20.626 0 lamp 5429 83.0
+REPLAY 20.626 1 lamp 5429 83.0
+REPLAY 20.627 2 lamp 5429 83.0
+REPLAY 21.749 progress 5760
+REPLAY 22.143 0 lamp 5874 83.0
+REPLAY 22.143 1 lamp 5874 83.0
+REPLAY 22.144 2 lamp 5874 83.0
+REPLAY 22.155 BIKE 0 骑行者 · 连帽衫 · 01 max path error 0.0
+REPLAY 22.155 --- foot delta mm [0.0002 0.0981] tire mm [-0.2185  0.3983] palm radius mm [ 9.4869 10.2917] hip-seat mm [-0.5622 -0.0473]
+REPLAY 22.156 --- widths [0.     0.2421 0.3466] abs Y 0.4657 height 1.8741
+REPLAY 22.158 --- steering range [-6.1945  6.2601] palm-slip mm [0.     0.0953]
+REPLAY 22.166 BIKE 1 骑行者 · 短外套 · 02 max path error 0.0
+REPLAY 22.166 --- foot delta mm [0.0006 0.1008] tire mm [-0.1345  0.3659] palm radius mm [8.8083 9.6068] hip-seat mm [-0.0002  0.0002]
+REPLAY 22.167 --- widths [0.     0.2449 0.3275] abs Y 0.4231 height 1.7862
+REPLAY 22.168 --- steering range [-4.7323  4.7276] palm-slip mm [0.   0.14]
+REPLAY 22.176 BIKE 2 骑行者 · 短外套 · 03 max path error 0.0
+REPLAY 22.176 --- foot delta mm [0.0004 0.1067] tire mm [-0.      0.2239] palm radius mm [8.8192 9.5985] hip-seat mm [-0.0002  0.0002]
+REPLAY 22.177 --- widths [0.     0.2449 0.3263] abs Y 0.4098 height 1.7862
+REPLAY 22.178 --- steering range [-1.7199  1.7159] palm-slip mm [0.     0.1042]
+REPLAY 24.318 All assertions passed

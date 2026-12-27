@@ -1,0 +1,856 @@
+{
+  "blender": "4.5.9 LTS",
+  "bytes": 1482061291,
+  "objects": 37134,
+  "types": {
+    "MESH": 33852,
+    "EMPTY": 739,
+    "LIGHT": 758,
+    "FONT": 1406,
+    "CURVE": 233,
+    "CAMERA": 146
+  },
+  "collections": 285,
+  "groups": {
+    "00 · 地形与街道": 1764,
+    "01 · 校门与冬旭广场": 709,
+    "06 · 植物": 7066,
+    "02 · 教学与科研": 1317,
+    "05 · 四季广场与六园": 1030,
+    "03 · 图书与文化": 641,
+    "04 · 体育运动": 832,
+    "09 · 社区与配套": 3388,
+    "10 · 街景": 5430,
+    "07 · 学生公寓": 3998,
+    "08 · 会务与后勤": 463,
+    "13 · 光影与镜头": 308,
+    "11 · 城市背景": 9430,
+    "12 · 师生": 640,
+    "14 · 序与跋": 118
+  },
+  "scenes": {
+    "01 · 去往山河的路 · 学院路校区": [
+      37134,
+      "01 · 一叶 · 晨露",
+      67
+    ],
+    "02 · 取景 · 校园静帧": [
+      37134,
+      "A05 · 东门 · 两道石弧",
+      0
+    ],
+    "03 · 总图 · 正北俯视": [
+      37134,
+      "B01 · 正北向上 · 全校",
+      0
+    ]
+  },
+  "frame_count": 5874,
+  "cycles_samples": 512,
+  "shutter": 0.423,
+  "packed": {
+    "//data/fonts/DejaVuSerif.ttf": {
+      "name": "DejaVu Serif Book",
+      "bytes": 380132,
+      "sha256": "3731a19f2b50d86d81dd1a1effcd81492ed1fa44f6ea904792dd98fdae9b3dfe"
+    },
+    "//data/fonts/Iansui-Regular.ttf": {
+      "name": "Iansui Regular",
+      "bytes": 9420560,
+      "sha256": "6e6340d80d618a42b48ade9370c34fa37a8210750c6fbc8efe65f23716538a2b"
+    },
+    "//data/fonts/MaShanZheng.ttf": {
+      "name": "Ma Shan Zheng Regular",
+      "bytes": 5857936,
+      "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb"
+    },
+    "//data/fonts/NotoSansCJKsc-Medium.otf": {
+      "name": "Noto Sans CJK SC Medium",
+      "bytes": 16523632,
+      "sha256": "ca094f6b0001fb048ca39ddd797a0cdb0179e1e55c6561e111c49c3e6a61d7b7"
+    },
+    "//data/credits.png": {
+      "name": "credits.png",
+      "bytes": 167262,
+      "sha256": "c51b737c1a7f7ed62965d9865ac7918644dbe0fca42dbbe2f7d63194fed45b10"
+    },
+    "//data/steps0.png": {
+      "name": "steps0.png",
+      "bytes": 157143,
+      "sha256": "c5561554b6fef7cc495444007e1fc00bc55002462018f2b7a8a6934bfd0e5091"
+    },
+    "//data/steps2022.png": {
+      "name": "steps2022.png",
+      "bytes": 169478,
+      "sha256": "1996b93e5f2781bcb8f4b567562763c3d8be52ecddf718293b8780aac3480989"
+    },
+    "//data/title.png": {
+      "name": "title.png",
+      "bytes": 299112,
+      "sha256": "0e0bffa09132ae157ab4e29fc466f4706c005df8970c93274e389f2a0f977218"
+    }
+  },
+  "checked_against_disk": false,
+  "blocks": {
+    "actions": 1527,
+    "materials": 1126,
+    "lights": 125,
+    "meshes": 2729,
+    "cameras": 146,
+    "curves": 1639,
+    "shape_keys": 119,
+    "texts": 3,
+    "node_groups": 0
+  },
+  "motion": {
+    "animated_objects": 1221,
+    "shape_key_actions": 114,
+    "nla_objects": 15,
+    "nla_shape_keys": 3
+  },
+  "mesh": {
+    "unique_vertices": 35997631,
+    "per_object_vertices": 950508213,
+    "unique_polygons": 15509445,
+    "per_object_polygons": 318628210
+  },
+  "shots": {
+    "dew": {
+      "frame_in": 1,
+      "frame_out": 72,
+      "marker": "01 · 一叶 · 晨露",
+      "samples": 289,
+      "keys_per_channel": 74,
+      "max_position_mm": 0.04616,
+      "max_angle_degrees": 1.09e-05,
+      "max_bank_error_degrees": 7.3e-06,
+      "max_right_axis_tilt_degrees": 7.3e-06
+    },
+    "branch": {
+      "frame_in": 73,
+      "frame_out": 140,
+      "marker": "02 · 一叶 · 林间",
+      "samples": 273,
+      "keys_per_channel": 70,
+      "max_position_mm": 0.078208,
+      "max_angle_degrees": 8.5e-06,
+      "max_bank_error_degrees": 7.1e-06,
+      "max_right_axis_tilt_degrees": 7.1e-06
+    },
+    "wind": {
+      "frame_in": 141,
+      "frame_out": 169,
+      "marker": "03 · 一叶 · 迎风",
+      "samples": 117,
+      "keys_per_channel": 31,
+      "max_position_mm": 0.05172,
+      "max_angle_degrees": 9.1e-06,
+      "max_bank_error_degrees": 5.9e-06,
+      "max_right_axis_tilt_degrees": 5.9e-06
+    },
+    "sky": {
+      "frame_in": 170,
+      "frame_out": 332,
+      "marker": "04 · 一叶 · 学院路",
+      "samples": 653,
+      "keys_per_channel": 165,
+      "max_position_mm": 0.090744,
+      "max_angle_degrees": 1.07e-05,
+      "max_bank_error_degrees": 6.8e-06,
+      "max_right_axis_tilt_degrees": 6.8e-06
+    },
+    "threshold": {
+      "frame_in": 333,
+      "frame_out": 418,
+      "marker": "05 · 东门 · 两道石弧",
+      "samples": 345,
+      "keys_per_channel": 30,
+      "max_position_mm": 0.041203,
+      "max_angle_degrees": 1.48e-05,
+      "max_bank_error_degrees": 8.3e-06,
+      "max_right_axis_tilt_degrees": 8.3e-06
+    },
+    "inscribed": {
+      "frame_in": 419,
+      "frame_out": 469,
+      "marker": "06 · 东门 · 石上题字",
+      "samples": 205,
+      "keys_per_channel": 52,
+      "max_position_mm": 0.046927,
+      "max_angle_degrees": 8.04e-05,
+      "max_bank_error_degrees": 6.8e-06,
+      "max_right_axis_tilt_degrees": 6.8e-06
+    },
+    "axis": {
+      "frame_in": 470,
+      "frame_out": 537,
+      "marker": "07 · 进校 · 冬旭广场",
+      "samples": 273,
+      "keys_per_channel": 59,
+      "max_position_mm": 0.045299,
+      "max_angle_degrees": 1.33e-05,
+      "max_bank_error_degrees": 1.12e-05,
+      "max_right_axis_tilt_degrees": 1.12e-05
+    },
+    "daybreak": {
+      "frame_in": 538,
+      "frame_out": 609,
+      "marker": "08 · 冬旭广场 · 回望东门",
+      "samples": 289,
+      "keys_per_channel": 26,
+      "max_position_mm": 0.08131,
+      "max_angle_degrees": 8.7e-05,
+      "max_bank_error_degrees": 1.43e-05,
+      "max_right_axis_tilt_degrees": 1.43e-05
+    },
+    "court": {
+      "frame_in": 610,
+      "frame_out": 715,
+      "marker": "09 · 冬旭广场 · 秋日初飞",
+      "samples": 425,
+      "keys_per_channel": 89,
+      "max_position_mm": 0.045823,
+      "max_angle_degrees": 5.43e-05,
+      "max_bank_error_degrees": 1.75e-05,
+      "max_right_axis_tilt_degrees": 1.75e-05
+    },
+    "square": {
+      "frame_in": 716,
+      "frame_out": 791,
+      "marker": "10 · 冬旭广场 · 教五楼",
+      "samples": 305,
+      "keys_per_channel": 27,
+      "max_position_mm": 0.105175,
+      "max_angle_degrees": 0.0001116,
+      "max_bank_error_degrees": 3.13e-05,
+      "max_right_axis_tilt_degrees": 3.13e-05
+    },
+    "crest": {
+      "frame_in": 792,
+      "frame_out": 864,
+      "marker": "11 · 逸夫实验楼",
+      "samples": 293,
+      "keys_per_channel": 73,
+      "max_position_mm": 0.236894,
+      "max_angle_degrees": 0.0001091,
+      "max_bank_error_degrees": 5e-06,
+      "max_right_axis_tilt_degrees": 5e-06
+    },
+    "wings": {
+      "frame_in": 865,
+      "frame_out": 941,
+      "marker": "12 · 逸夫实验楼 · 博物馆所在楼翼",
+      "samples": 309,
+      "keys_per_channel": 27,
+      "max_position_mm": 0.102491,
+      "max_angle_degrees": 6.87e-05,
+      "max_bank_error_degrees": 4.4e-06,
+      "max_right_axis_tilt_degrees": 4.4e-06
+    },
+    "sunroad": {
+      "frame_in": 942,
+      "frame_out": 1037,
+      "marker": "13 · 摇篮路东段 · 雨过",
+      "samples": 385,
+      "keys_per_channel": 33,
+      "max_position_mm": 0.026917,
+      "max_angle_degrees": 5.09e-05,
+      "max_bank_error_degrees": 8.1e-06,
+      "max_right_axis_tilt_degrees": 8.1e-06
+    },
+    "brick": {
+      "frame_in": 1038,
+      "frame_out": 1090,
+      "marker": "14 · 教三楼 · 双牌南门",
+      "samples": 213,
+      "keys_per_channel": 20,
+      "max_position_mm": 0.08888,
+      "max_angle_degrees": 2.6e-05,
+      "max_bank_error_degrees": 6.2e-06,
+      "max_right_axis_tilt_degrees": 6.2e-06
+    },
+    "rain": {
+      "frame_in": 1091,
+      "frame_out": 1174,
+      "marker": "15 · 教二楼 · 雨后庭院",
+      "samples": 337,
+      "keys_per_channel": 29,
+      "max_position_mm": 0.117442,
+      "max_angle_degrees": 0.0005477,
+      "max_bank_error_degrees": 5.11e-05,
+      "max_right_axis_tilt_degrees": 5.11e-05
+    },
+    "academy": {
+      "frame_in": 1175,
+      "frame_out": 1235,
+      "marker": "16 · 教学区 · 三座旧教学楼",
+      "samples": 245,
+      "keys_per_channel": 23,
+      "max_position_mm": 0.262796,
+      "max_angle_degrees": 0.0001751,
+      "max_bank_error_degrees": 2.62e-05,
+      "max_right_axis_tilt_degrees": 2.62e-05
+    },
+    "redhall": {
+      "frame_in": 1236,
+      "frame_out": 1294,
+      "marker": "17 · 教四楼 · 红砖与梧桐",
+      "samples": 237,
+      "keys_per_channel": 22,
+      "max_position_mm": 0.055393,
+      "max_angle_degrees": 1.83e-05,
+      "max_bank_error_degrees": 7e-06,
+      "max_right_axis_tilt_degrees": 7e-06
+    },
+    "fourth": {
+      "frame_in": 1295,
+      "frame_out": 1368,
+      "marker": "18 · 教四楼 · 走向课堂",
+      "samples": 297,
+      "keys_per_channel": 76,
+      "max_position_mm": 0.022175,
+      "max_angle_degrees": 6.63e-05,
+      "max_bank_error_degrees": 1.4e-06,
+      "max_right_axis_tilt_degrees": 1.4e-06
+    },
+    "first": {
+      "frame_in": 1369,
+      "frame_out": 1473,
+      "marker": "19 · 教一楼 · 求真路",
+      "samples": 421,
+      "keys_per_channel": 89,
+      "max_position_mm": 0.02674,
+      "max_angle_degrees": 5.67e-05,
+      "max_bank_error_degrees": 7.8e-06,
+      "max_right_axis_tilt_degrees": 7.8e-06
+    },
+    "facade": {
+      "frame_in": 1474,
+      "frame_out": 1544,
+      "marker": "20 · 求真路 · 教一楼与科研楼",
+      "samples": 285,
+      "keys_per_channel": 71,
+      "max_position_mm": 0.046165,
+      "max_angle_degrees": 0.0001838,
+      "max_bank_error_degrees": 8.2e-06,
+      "max_right_axis_tilt_degrees": 8.2e-06
+    },
+    "lab": {
+      "frame_in": 1545,
+      "frame_out": 1652,
+      "marker": "21 · 科研楼 · 往九层去",
+      "samples": 433,
+      "keys_per_channel": 108,
+      "max_position_mm": 0.044815,
+      "max_angle_degrees": 8.59e-05,
+      "max_bank_error_degrees": 7.5e-06,
+      "max_right_axis_tilt_degrees": 7.5e-06
+    },
+    "room": {
+      "frame_in": 1653,
+      "frame_out": 1717,
+      "marker": "22 · 科研楼九层 · 晶体光学",
+      "samples": 261,
+      "keys_per_channel": 57,
+      "max_position_mm": 0.02885,
+      "max_angle_degrees": 6.98e-05,
+      "max_bank_error_degrees": 7.5e-06,
+      "max_right_axis_tilt_degrees": 7.5e-06
+    },
+    "ocular": {
+      "frame_in": 1718,
+      "frame_out": 1764,
+      "marker": "23 · 偏光显微镜 · 对光",
+      "samples": 189,
+      "keys_per_channel": 48,
+      "max_position_mm": 0.026233,
+      "max_angle_degrees": 0.0003434,
+      "max_bank_error_degrees": 3.6e-06,
+      "max_right_axis_tilt_degrees": 3.6e-06
+    },
+    "stage": {
+      "frame_in": 1765,
+      "frame_out": 1793,
+      "marker": "24 · 偏光显微镜 · 转台",
+      "samples": 117,
+      "keys_per_channel": 28,
+      "max_position_mm": 0.018893,
+      "max_angle_degrees": 4.46e-05,
+      "max_bank_error_degrees": 2.35e-05,
+      "max_right_axis_tilt_degrees": 2.35e-05
+    },
+    "polar": {
+      "frame_in": 1794,
+      "frame_out": 1848,
+      "marker": "25 · 正交偏光 · 消光与干涉色",
+      "samples": 221,
+      "keys_per_channel": 21,
+      "max_position_mm": 0.001958,
+      "max_angle_degrees": 5e-06,
+      "max_bank_error_degrees": 0.0,
+      "max_right_axis_tilt_degrees": 0.0
+    },
+    "water": {
+      "frame_in": 1849,
+      "frame_out": 2014,
+      "marker": "26 · 淼园 · 一叶知秋",
+      "samples": 665,
+      "keys_per_channel": 137,
+      "max_position_mm": 0.039371,
+      "max_angle_degrees": 3.21e-05,
+      "max_bank_error_degrees": 8.8e-06,
+      "max_right_axis_tilt_degrees": 8.8e-06
+    },
+    "dome": {
+      "frame_in": 2015,
+      "frame_out": 2151,
+      "marker": "27 · 教十三楼 · 求真路一带",
+      "samples": 549,
+      "keys_per_channel": 132,
+      "max_position_mm": 0.151728,
+      "max_angle_degrees": 0.0001091,
+      "max_bank_error_degrees": 8.3e-06,
+      "max_right_axis_tilt_degrees": 8.3e-06
+    },
+    "bamboo": {
+      "frame_in": 2152,
+      "frame_out": 2207,
+      "marker": "28 · 晶园 · 竹径",
+      "samples": 225,
+      "keys_per_channel": 49,
+      "max_position_mm": 0.041968,
+      "max_angle_degrees": 1.05e-05,
+      "max_bank_error_degrees": 2e-07,
+      "max_right_axis_tilt_degrees": 2e-07
+    },
+    "south": {
+      "frame_in": 2208,
+      "frame_out": 2256,
+      "marker": "29 · 教十楼 · 南翼楼",
+      "samples": 197,
+      "keys_per_channel": 50,
+      "max_position_mm": 0.090493,
+      "max_angle_degrees": 3.14e-05,
+      "max_bank_error_degrees": 5e-07,
+      "max_right_axis_tilt_degrees": 5e-07
+    },
+    "derrick": {
+      "frame_in": 2257,
+      "frame_out": 2360,
+      "marker": "30 · 现代钻探实践中心 · 露天钻塔",
+      "samples": 417,
+      "keys_per_channel": 102,
+      "max_position_mm": 0.058712,
+      "max_angle_degrees": 1.94e-05,
+      "max_bank_error_degrees": 5.6e-06,
+      "max_right_axis_tilt_degrees": 5.6e-06
+    },
+    "test": {
+      "frame_in": 2361,
+      "frame_out": 2402,
+      "marker": "31 · 教十一楼 · 测试楼",
+      "samples": 169,
+      "keys_per_channel": 17,
+      "max_position_mm": 0.290707,
+      "max_angle_degrees": 6.4e-05,
+      "max_bank_error_degrees": 6.1e-06,
+      "max_right_axis_tilt_degrees": 6.1e-06
+    },
+    "shot": {
+      "frame_in": 2403,
+      "frame_out": 2442,
+      "marker": "32 · 东操场 · 举球",
+      "samples": 161,
+      "keys_per_channel": 37,
+      "max_position_mm": 0.027227,
+      "max_angle_degrees": 3.87e-05,
+      "max_bank_error_degrees": 7.2e-06,
+      "max_right_axis_tilt_degrees": 7.2e-06
+    },
+    "arc": {
+      "frame_in": 2443,
+      "frame_out": 2463,
+      "marker": "33 · 东操场 · 抛物线",
+      "samples": 85,
+      "keys_per_channel": 21,
+      "max_position_mm": 0.020679,
+      "max_angle_degrees": 3.88e-05,
+      "max_bank_error_degrees": 1.21e-05,
+      "max_right_axis_tilt_degrees": 1.21e-05
+    },
+    "swish": {
+      "frame_in": 2464,
+      "frame_out": 2482,
+      "marker": "34 · 东操场 · 入网",
+      "samples": 77,
+      "keys_per_channel": 20,
+      "max_position_mm": 0.022565,
+      "max_angle_degrees": 0.0001213,
+      "max_bank_error_degrees": 9.5e-05,
+      "max_right_axis_tilt_degrees": 9.5e-05
+    },
+    "ore": {
+      "frame_in": 2483,
+      "frame_out": 2551,
+      "marker": "35 · 金石坪 · 斑岩型铜矿石",
+      "samples": 277,
+      "keys_per_channel": 25,
+      "max_position_mm": 0.019912,
+      "max_angle_degrees": 0.0039809,
+      "max_bank_error_degrees": 8.32e-05,
+      "max_right_axis_tilt_degrees": 8.32e-05
+    },
+    "pedal": {
+      "frame_in": 2552,
+      "frame_out": 2606,
+      "marker": "36 · 摇篮路 · 第一圈",
+      "samples": 221,
+      "keys_per_channel": 49,
+      "max_position_mm": 0.013988,
+      "max_angle_degrees": 0.0001584,
+      "max_bank_error_degrees": 6.3e-06,
+      "max_right_axis_tilt_degrees": 6.3e-06
+    },
+    "poplar": {
+      "frame_in": 2607,
+      "frame_out": 2738,
+      "marker": "37 · 摇篮路 · 白杨",
+      "samples": 529,
+      "keys_per_channel": 130,
+      "max_position_mm": 0.017845,
+      "max_angle_degrees": 0.000125,
+      "max_bank_error_degrees": 7.9e-06,
+      "max_right_axis_tilt_degrees": 7.9e-06
+    },
+    "steps": {
+      "frame_in": 2739,
+      "frame_out": 2818,
+      "marker": "38 · 中国地质图书馆 · 秋时广场",
+      "samples": 321,
+      "keys_per_channel": 28,
+      "max_position_mm": 0.340047,
+      "max_angle_degrees": 0.0004253,
+      "max_bank_error_degrees": 1.81e-05,
+      "max_right_axis_tilt_degrees": 1.81e-05
+    },
+    "library": {
+      "frame_in": 2819,
+      "frame_out": 2927,
+      "marker": "39 · 图书馆 · 秋时广场",
+      "samples": 437,
+      "keys_per_channel": 92,
+      "max_position_mm": 0.022056,
+      "max_angle_degrees": 6.35e-05,
+      "max_bank_error_degrees": 2.5e-06,
+      "max_right_axis_tilt_degrees": 2.5e-06
+    },
+    "fossil": {
+      "frame_in": 2928,
+      "frame_out": 3008,
+      "marker": "40 · 图书馆 · 书丛里的骨架",
+      "samples": 325,
+      "keys_per_channel": 83,
+      "max_position_mm": 0.027664,
+      "max_angle_degrees": 0.0001191,
+      "max_bank_error_degrees": 4.3e-06,
+      "max_right_axis_tilt_degrees": 4.3e-06
+    },
+    "annals": {
+      "frame_in": 3009,
+      "frame_out": 3075,
+      "marker": "41 · 校史馆 · 中北路",
+      "samples": 269,
+      "keys_per_channel": 67,
+      "max_position_mm": 0.048402,
+      "max_angle_degrees": 7.83e-05,
+      "max_bank_error_degrees": 7.3e-06,
+      "max_right_axis_tilt_degrees": 7.3e-06
+    },
+    "source": {
+      "frame_in": 3076,
+      "frame_out": 3142,
+      "marker": "42 · 摇篮石与学九楼",
+      "samples": 269,
+      "keys_per_channel": 24,
+      "max_position_mm": 0.075609,
+      "max_angle_degrees": 0.0009832,
+      "max_bank_error_degrees": 2.34e-05,
+      "max_right_axis_tilt_degrees": 2.34e-05
+    },
+    "route": {
+      "frame_in": 3143,
+      "frame_out": 3191,
+      "marker": "43 · 路线一 · 摇篮路",
+      "samples": 197,
+      "keys_per_channel": 44,
+      "max_position_mm": 0.001249,
+      "max_angle_degrees": 0.000104,
+      "max_bank_error_degrees": 2.6e-06,
+      "max_right_axis_tilt_degrees": 2.6e-06
+    },
+    "overview": {
+      "frame_in": 3192,
+      "frame_out": 3340,
+      "marker": "44 · 学院路校区 · 东西全览",
+      "samples": 597,
+      "keys_per_channel": 48,
+      "max_position_mm": 0.179104,
+      "max_angle_degrees": 1.22e-05,
+      "max_bank_error_degrees": 6e-07,
+      "max_right_axis_tilt_degrees": 6e-07
+    },
+    "coast": {
+      "frame_in": 3341,
+      "frame_out": 3457,
+      "marker": "45 · 成府路与教学区北沿",
+      "samples": 469,
+      "keys_per_channel": 115,
+      "max_position_mm": 0.149986,
+      "max_angle_degrees": 4.16e-05,
+      "max_bank_error_degrees": 6.8e-06,
+      "max_right_axis_tilt_degrees": 6.8e-06
+    },
+    "ginkgo": {
+      "frame_in": 3458,
+      "frame_out": 3546,
+      "marker": "46 · 中北路 · 银杏",
+      "samples": 357,
+      "keys_per_channel": 31,
+      "max_position_mm": 0.047323,
+      "max_angle_degrees": 7.65e-05,
+      "max_bank_error_degrees": 3e-06,
+      "max_right_axis_tilt_degrees": 3e-06
+    },
+    "nineteen": {
+      "frame_in": 3547,
+      "frame_out": 3601,
+      "marker": "47 · 学十九楼 · 合院",
+      "samples": 221,
+      "keys_per_channel": 55,
+      "max_position_mm": 0.026633,
+      "max_angle_degrees": 4.29e-05,
+      "max_bank_error_degrees": 4.4e-06,
+      "max_right_axis_tilt_degrees": 4.4e-06
+    },
+    "lane": {
+      "frame_in": 3602,
+      "frame_out": 3681,
+      "marker": "48 · 红砖宿舍 · 楼间小径",
+      "samples": 321,
+      "keys_per_channel": 80,
+      "max_position_mm": 0.019151,
+      "max_angle_degrees": 5.26e-05,
+      "max_bank_error_degrees": 6.5e-06,
+      "max_right_axis_tilt_degrees": 6.5e-06
+    },
+    "life": {
+      "frame_in": 3682,
+      "frame_out": 3790,
+      "marker": "49 · 学生生活区 · 红砖宿舍群",
+      "samples": 437,
+      "keys_per_channel": 105,
+      "max_position_mm": 0.10986,
+      "max_angle_degrees": 5.08e-05,
+      "max_bank_error_degrees": 7.6e-06,
+      "max_right_axis_tilt_degrees": 7.6e-06
+    },
+    "summer": {
+      "frame_in": 3791,
+      "frame_out": 3859,
+      "marker": "50 · 夏日广场 · 紫藤架",
+      "samples": 277,
+      "keys_per_channel": 25,
+      "max_position_mm": 0.025359,
+      "max_angle_degrees": 2.84e-05,
+      "max_bank_error_degrees": 3.6e-06,
+      "max_right_axis_tilt_degrees": 3.6e-06
+    },
+    "dining": {
+      "frame_in": 3860,
+      "frame_out": 3924,
+      "marker": "51 · 地大餐饮中心",
+      "samples": 261,
+      "keys_per_channel": 24,
+      "max_position_mm": 0.037301,
+      "max_angle_degrees": 0.0002178,
+      "max_bank_error_degrees": 6.1e-06,
+      "max_right_axis_tilt_degrees": 6.1e-06
+    },
+    "letters": {
+      "frame_in": 3925,
+      "frame_out": 3993,
+      "marker": "52 · 鑫园 · 留影草坪",
+      "samples": 277,
+      "keys_per_channel": 25,
+      "max_position_mm": 0.027269,
+      "max_angle_degrees": 0.0001546,
+      "max_bank_error_degrees": 1.25e-05,
+      "max_right_axis_tilt_degrees": 1.25e-05
+    },
+    "boots": {
+      "frame_in": 3994,
+      "frame_out": 4051,
+      "marker": "53 · 鑫园 · 地质工作者石雕",
+      "samples": 233,
+      "keys_per_channel": 59,
+      "max_position_mm": 0.020475,
+      "max_angle_degrees": 0.0001202,
+      "max_bank_error_degrees": 4.3e-06,
+      "max_right_axis_tilt_degrees": 4.3e-06
+    },
+    "willow": {
+      "frame_in": 4052,
+      "frame_out": 4120,
+      "marker": "54 · 春晖广场 · 国际会议中心",
+      "samples": 277,
+      "keys_per_channel": 25,
+      "max_position_mm": 0.055404,
+      "max_angle_degrees": 6.69e-05,
+      "max_bank_error_degrees": 6.2e-06,
+      "max_right_axis_tilt_degrees": 6.2e-06
+    },
+    "family": {
+      "frame_in": 4121,
+      "frame_out": 4245,
+      "marker": "55 · 家属区 · 红瓦长街",
+      "samples": 501,
+      "keys_per_channel": 120,
+      "max_position_mm": 0.207843,
+      "max_angle_degrees": 6.48e-05,
+      "max_bank_error_degrees": 7.2e-06,
+      "max_right_axis_tilt_degrees": 7.2e-06
+    },
+    "stones": {
+      "frame_in": 4246,
+      "frame_out": 4305,
+      "marker": "56 · 磊园与体育馆",
+      "samples": 241,
+      "keys_per_channel": 60,
+      "max_position_mm": 0.031961,
+      "max_angle_degrees": 6.94e-05,
+      "max_bank_error_degrees": 6.6e-06,
+      "max_right_axis_tilt_degrees": 6.6e-06
+    },
+    "vault": {
+      "frame_in": 4306,
+      "frame_out": 4382,
+      "marker": "57 · 体育馆 · 筒拱屋盖",
+      "samples": 309,
+      "keys_per_channel": 77,
+      "max_position_mm": 0.060157,
+      "max_angle_degrees": 3.19e-05,
+      "max_bank_error_degrees": 6.4e-06,
+      "max_right_axis_tilt_degrees": 6.4e-06
+    },
+    "gates": {
+      "frame_in": 4383,
+      "frame_out": 4844,
+      "marker": "58 · 南门 · 越过校园",
+      "samples": 1849,
+      "keys_per_channel": 464,
+      "max_position_mm": 1.004224,
+      "max_angle_degrees": 0.002581,
+      "max_bank_error_degrees": 1.18e-05,
+      "max_right_axis_tilt_degrees": 5.7069286
+    },
+    "reach": {
+      "frame_in": 4845,
+      "frame_out": 4877,
+      "marker": "59 · 攀岩场 · 目光",
+      "samples": 133,
+      "keys_per_channel": 31,
+      "max_position_mm": 0.019889,
+      "max_angle_degrees": 3.67e-05,
+      "max_bank_error_degrees": 3.3e-06,
+      "max_right_axis_tilt_degrees": 3.3e-06
+    },
+    "cliff": {
+      "frame_in": 4878,
+      "frame_out": 4988,
+      "marker": "60 · 攀岩场 · 搭档",
+      "samples": 445,
+      "keys_per_channel": 93,
+      "max_position_mm": 0.05584,
+      "max_angle_degrees": 0.0002242,
+      "max_bank_error_degrees": 6e-06,
+      "max_right_axis_tilt_degrees": 6e-06
+    },
+    "summit": {
+      "frame_in": 4989,
+      "frame_out": 5081,
+      "marker": "61 · 攀岩场 · 向上",
+      "samples": 373,
+      "keys_per_channel": 92,
+      "max_position_mm": 0.101464,
+      "max_angle_degrees": 0.0001814,
+      "max_bank_error_degrees": 8.2e-06,
+      "max_right_axis_tilt_degrees": 8.2e-06
+    },
+    "stand": {
+      "frame_in": 5082,
+      "frame_out": 5165,
+      "marker": "62 · 西操场 · 弧形看台",
+      "samples": 337,
+      "keys_per_channel": 29,
+      "max_position_mm": 0.133049,
+      "max_angle_degrees": 4.29e-05,
+      "max_bank_error_degrees": 1.26e-05,
+      "max_right_axis_tilt_degrees": 1.26e-05
+    },
+    "fields": {
+      "frame_in": 5166,
+      "frame_out": 5326,
+      "marker": "63 · 东西操场 · 亮灯",
+      "samples": 645,
+      "keys_per_channel": 155,
+      "max_position_mm": 0.555828,
+      "max_angle_degrees": 4.62e-05,
+      "max_bank_error_degrees": 5.5e-06,
+      "max_right_axis_tilt_degrees": 5.5e-06
+    },
+    "reading": {
+      "frame_in": 5327,
+      "frame_out": 5428,
+      "marker": "64 · 图书馆 · 灯下",
+      "samples": 409,
+      "keys_per_channel": 34,
+      "max_position_mm": 0.023175,
+      "max_angle_degrees": 6.57e-05,
+      "max_bank_error_degrees": 1.1e-05,
+      "max_right_axis_tilt_degrees": 1.1e-05
+    },
+    "evening": {
+      "frame_in": 5429,
+      "frame_out": 5536,
+      "marker": "65 · 摇篮路 · 晚灯",
+      "samples": 433,
+      "keys_per_channel": 91,
+      "max_position_mm": 0.075607,
+      "max_angle_degrees": 4.4e-05,
+      "max_bank_error_degrees": 7.1e-06,
+      "max_right_axis_tilt_degrees": 7.1e-06
+    },
+    "letter": {
+      "frame_in": 5537,
+      "frame_out": 5663,
+      "marker": "66 · 野簿 · 后来",
+      "samples": 509,
+      "keys_per_channel": 106,
+      "max_position_mm": 0.001364,
+      "max_angle_degrees": 7.87e-05,
+      "max_bank_error_degrees": 2e-07,
+      "max_right_axis_tilt_degrees": 2e-07
+    },
+    "whole": {
+      "frame_in": 5664,
+      "frame_out": 5874,
+      "marker": "67 · 西山与学院路 · 入夜",
+      "samples": 845,
+      "keys_per_channel": 200,
+      "max_position_mm": 0.363725,
+      "max_angle_degrees": 3.39e-05,
+      "max_bank_error_degrees": 8e-06,
+      "max_right_axis_tilt_degrees": 8e-06
+    }
+  }
+}

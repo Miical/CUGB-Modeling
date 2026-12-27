@@ -1,0 +1,32 @@
+{
+  "name": "CUGB-Modeling",
+  "version": "1.0.0",
+  "author": "Miical",
+  "license": "LicenseRef-MITNC-1.0",
+  "schema": 1,
+  "files": 930,
+  "bytes": 4201992749,
+  "manifest_sha256": "698761568d7aab76ef00369ae009b0f54b27c1dd4f049023f59d13af1ed574c2",
+  "assets": {
+    "CUGB-Campus.blend": {
+      "bytes": 1482061291,
+      "sha256": "0cb65ef70219761ce779a1f10a20540217d0bd8bdae83eb316ead31984d600ef"
+    },
+    "CUGB-Collections.blend": {
+      "bytes": 151279082,
+      "sha256": "739e78acefd00bfb32ab3d70575633d48855b4a64abacc0826c50a02145b0679"
+    },
+    "CUGB-Tour.mp4": {
+      "bytes": 792685696,
+      "sha256": "c6096d9d30b1d8ca1a63b926e8a21d4989e0d609158d15c9f468d127da340691"
+    },
+    "CUGB-Tour-Clean.mp4": {
+      "bytes": 786053814,
+      "sha256": "83a6551e2eb0f82ac483e3b4e12179beaccd1fa8d28e3395f143dcb21757ee72"
+    },
+    "CUGB-Resources.zip": {
+      "bytes": 856024684,
+      "sha256": "7e54b380563d3b8e8a8291f1a057672b52fc8b63c096c463580b9437221bd1cc"
+    }
+  }
+}

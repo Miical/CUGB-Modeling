@@ -1,0 +1,132 @@
+{
+  "author": "Miical",
+  "license": "LicenseRef-MITNC-1.0",
+  "projects": {
+    "campus": {
+      "path": "CUGB-Campus.blend",
+      "author": "Miical",
+      "license": "LicenseRef-MITNC-1.0",
+      "version": "1.0.0",
+      "blender": "4.5.9 LTS",
+      "scenes": [
+        "01 · 去往山河的路 · 学院路校区",
+        "02 · 取景 · 校园静帧",
+        "03 · 总图 · 正北俯视"
+      ],
+      "guide": "00 · 使用说明",
+      "sha256": "0cb65ef70219761ce779a1f10a20540217d0bd8bdae83eb316ead31984d600ef"
+    },
+    "edit": {
+      "path": "CUGB-Edit.blend",
+      "author": "Miical",
+      "license": "LicenseRef-MITNC-1.0",
+      "version": "1.0.0",
+      "blender": "4.5.9 LTS",
+      "scenes": [
+        "去往山河的路 · 画面与声音"
+      ],
+      "guide": "00 · 剪辑使用说明",
+      "sha256": "f56abe65d018ea2def254702025eba9999193a718a967d9e9492bcc05ac3a680"
+    },
+    "collections": {
+      "path": "CUGB-Collections.blend",
+      "author": "Miical",
+      "license": "LicenseRef-MITNC-1.0",
+      "version": "1.0.0",
+      "blender": "4.5.9 LTS",
+      "assets": 90,
+      "sha256": "739e78acefd00bfb32ab3d70575633d48855b4a64abacc0826c50a02145b0679"
+    },
+    "views": {
+      "path": "data/CUGB-Views.blend",
+      "author": "Miical",
+      "license": "LicenseRef-MITNC-1.0",
+      "version": "1.0.0",
+      "blender": "4.5.9 LTS",
+      "cameras": 19,
+      "sha256": "bf3690a6bb05298fe6703df8e0e676388b0332b1f107a39eb97353866d490748"
+    }
+  },
+  "movies": {
+    "main": {
+      "file": "CUGB-Tour.mp4",
+      "sha256": "c6096d9d30b1d8ca1a63b926e8a21d4989e0d609158d15c9f468d127da340691",
+      "tags": {
+        "title": "去往山河的路 | 中国地质大学（北京）学院路校区",
+        "author": "Miical",
+        "artist": "Miical",
+        "copyright": "© 2026 Miical",
+        "date": "2026",
+        "project": "CUGB-Modeling",
+        "license": "LicenseRef-MITNC-1.0 (original contributions)",
+        "comment": "Third-party notices and data credits in THIRD_PARTY_NOTICES.md"
+      },
+      "ink": {
+        "片头作者": {
+          "first": 207,
+          "last": 280,
+          "frames": 74,
+          "min_mean_gap": 109.781,
+          "min_p10_p90_gap": 76.0
+        },
+        "片尾作者": {
+          "first": 5762,
+          "last": 5874,
+          "frames": 113,
+          "min_mean_gap": 153.088,
+          "min_p10_p90_gap": 93.0
+        }
+      },
+      "ink_sha256": "6d59ee5c50c360db67fa98a5c1f7b3a4a2ba47ca01633db569652eed96b5e15f",
+      "compared_with": {
+        "film": "8d4df17f0720cc406952f34c93d504a923542ef3c34f0dc22242669b7eb715dd",
+        "different_shots": [
+          4,
+          67
+        ],
+        "unchanged_frames": 5500
+      }
+    },
+    "clean": {
+      "file": "CUGB-Tour-Clean.mp4",
+      "sha256": "83a6551e2eb0f82ac483e3b4e12179beaccd1fa8d28e3395f143dcb21757ee72",
+      "tags": {
+        "title": "去往山河的路 | 中国地质大学（北京）学院路校区 · 纯画面",
+        "author": "Miical",
+        "artist": "Miical",
+        "copyright": "© 2026 Miical",
+        "date": "2026",
+        "project": "CUGB-Modeling",
+        "license": "LicenseRef-MITNC-1.0 (original contributions)",
+        "comment": "Third-party notices and data credits in THIRD_PARTY_NOTICES.md"
+      },
+      "ink": {
+        "片头作者": {
+          "first": 207,
+          "last": 280,
+          "frames": 74,
+          "min_mean_gap": 109.781,
+          "min_p10_p90_gap": 76.0
+        },
+        "片尾作者": {
+          "first": 5762,
+          "last": 5874,
+          "frames": 113,
+          "min_mean_gap": 153.088,
+          "min_p10_p90_gap": 93.0
+        }
+      },
+      "ink_sha256": "6d59ee5c50c360db67fa98a5c1f7b3a4a2ba47ca01633db569652eed96b5e15f",
+      "compared_with": {
+        "film": "ab9fea251e6eaf0f3539640c5fa16671c354177cbd7231419856fb114776c062",
+        "different_shots": [
+          4,
+          67
+        ],
+        "unchanged_frames": 5500
+      }
+    }
+  },
+  "aac_sha256": "94c8b59b245e7fa36e5718838d9d0cc792f9c239a5301ada5193b25041302a81",
+  "unchanged_aac": true
+}
